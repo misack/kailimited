@@ -1,0 +1,770 @@
+AWSTATS DATA FILE 7.4 (build 20140726)
+# If you remove this file, all statistics for date 201510 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2013                
+POS_TIME 2692                
+POS_VISITOR 12392               
+POS_DAY 21514               
+POS_DOMAIN 3566                
+POS_LOGIN 4669                
+POS_ROBOT 4824                
+POS_WORMS 5237                
+POS_EMAILSENDER 5368                
+POS_EMAILRECEIVER 5511                
+POS_SESSION 22381               
+POS_SIDER 22589               
+POS_FILETYPES 5646                
+POS_DOWNLOADS 5882                
+POS_OS 5930                
+POS_BROWSER 6193                
+POS_SCREENSIZE 7494                
+POS_UNKNOWNREFERER 7568                
+POS_UNKNOWNREFERERBROWSER 7920                
+POS_ORIGIN 8002                
+POS_SEREFERRALS 8146                
+POS_PAGEREFS 8335                
+POS_SEARCHWORDS 8921                
+POS_KEYWORDS 9141                
+POS_MISC 2356                
+POS_ERRORS 9285                
+POS_CLUSTER 4525                
+POS_SIDER_404 9404                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20151101013402 88 19178 13734523798558
+FirstTime 20151001015159
+LastTime 20151031135050
+LastUpdate 20151101070805 88 0 87 0 0
+TotalVisits 180                 
+TotalUnique 165                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 251                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 34 285 14209452 18 24 429860
+1 24 183 10683842 18 29 813108
+2 85 452 26777295 22 27 485550
+3 19 176 10637141 19 31 523080
+4 20 107 6227569 12 21 268933
+5 50 260 15843874 33 45 596518
+6 50 532 33263374 44 52 330262
+7 38 264 14986369 52 83 1345681
+8 62 272 14269986 12 24 591167
+9 86 218 9905752 27 61 1493712
+10 26 183 10463166 17 47 1511368
+11 22 308 18198643 21 39 1790166
+12 9 101 6002577 8 15 699405
+13 52 330 22862885 15 22 336858
+14 48 490 27108331 22 42 1394318
+15 20 200 11412273 16 53 1970089
+16 30 453 26328990 13 55 2853675
+17 46 426 24387541 11 19 203759
+18 10 96 5916095 6 9 145059
+19 11 117 6458827 13 30 282121
+20 28 206 11443367 10 24 633782
+21 10 76 3577909 5 11 323202
+22 57 144 4988277 19 27 559027
+23 5 47 1754659 6 20 578900
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 58
+cn 200 355 8538711
+ru 121 394 23142651
+us 102 799 44492560
+tz 95 969 57161232
+br 66 685 43007835
+in 54 504 30443326
+dz 31 501 29744192
+gb 18 109 8310325
+ke 17 173 10780701
+ch 11 12 275240
+ie 11 155 6059862
+de 9 42 3526323
+mx 8 75 4991940
+ar 8 74 4940372
+gr 7 92 5774683
+mz 7 113 6312786
+ae 7 89 5536540
+my 6 90 5010421
+fr 5 5 69929
+ro 5 38 2484083
+za 5 41 2646203
+tw 4 37 2472481
+jm 4 76 4351127
+gh 4 55 3275961
+co 4 39 2577151
+ua 3 3 69183
+pt 2 33 1036141
+bd 0 7 368476
+sc 3 53 3247204
+rs 0 1 50786
+tr 2 28 1898173
+eg 0 3 158533
+ph 0 4 208790
+tt 0 1 14276
+kz 0 1 51568
+ec 0 1 56179
+sg 0 1 24541
+id 0 3 101171
+kh 0 1 53138
+om 0 3 55151
+al 0 1 14276
+py 1 7 231389
+be 1 13 336137
+sd 0 2 107470
+jp 1 2 52184
+do 0 1 51568
+mv 0 1 14276
+la 0 1 56684
+vn 3 56 3308326
+zw 0 3 163120
+pk 0 4 146382
+it 4 37 2470186
+pl 1 2 65895
+ca 1 3 99479
+zz 4 28 1203703
+nz 4 37 2470186
+iq 3 62 3546202
+pe 0 1 50786
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 7
+bot[\s_+:,\.\;\/\\-] 187 6961502 20151030145501 0
+googlebot 115 3394171 20151030161906 0
+spider 99 4655095 20151031231706 0
+bingpreview 36 2516118 20151026163028 0
+no_user_agent 21 424853 20151030010346 0
+googlebot\-image 10 326829 20151027042737 0
+robot 7 133404 20151023061817 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 8
+eot 37 10838130 0 0
+css 225 11546877 0 0
+png 3451 168752479 0 0
+ttf 250 80492536 0 0
+html 222 2463333 0 0
+js 1196 25321698 0 0
+jpg 212 30726593 0 0
+Unknown 333 7566548 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 14
+linuxandroid 782 58
+winxp 411 150
+winlong 366 190
+unix 40 3
+ios_iphone 180 12
+winnt 242 19
+linux 341 34
+win7 2675 288
+macosx 2 0
+win8 20 7
+Unknown 137 11
+win8.1 300 28
+ios_ipad 332 36
+macosx7 98 6
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 61
+msie6.0 147 110
+safari7.0 1 0
+chrome34.0.1847.76 57 3
+chrome40.0.2214.91 1 0
+chrome40.0.2214.115 1 1
+chrome38.0.1025.166 54 1
+android 42 4
+chrome28.0.1500.95 98 2
+chrome31.0.1650.63 23 5
+chrome31.0.1650.48 2 1
+safari6.1.6 76 4
+firefox31.0 37 4
+msie8.0 241 200
+chrome15.0.874.121 3 3
+chrome46.0.2490.76 172 16
+chrome33.0.0.0 377 29
+firefox13.0.1 38 5
+firefox6.0.2 10 10
+msie7.0 1 1
+chrome38.0.2125.122 66 13
+chrome32.0.1653.0 75 6
+chrome37.0.2062.120 5 5
+firefox41.0 203 11
+safari8.0 206 14
+msie9.0 66 13
+chrome45.0.2454.95 2 0
+firefox11.0 1 0
+chrome30.0.0.0 75 7
+chrome45.0.2454.98 40 3
+opera18.0.1284.49 49 1
+opera32.0.1948.69 54 3
+chrome42.0.0.10338 1 0
+opera12.16 33 3
+firefox40.0 144 16
+firefox42.0 8 0
+opera33.0.1990.43 1 0
+chrome46.0.2490.71 628 49
+chrome13.0.782.215 22 2
+firefox12.0 104 10
+chrome32.0.1700.107 65 6
+firefox40.0.3 1 0
+chrome38.0.2125.102 4 0
+chrome44.0.2403.107 55 3
+chrome46.0.2490.80 194 14
+chrome45.0.2454.94 165 10
+msie11.0 111 19
+firefox33.0 1 1
+safari9.0 150 10
+chrome36.0.1985.143 868 87
+chrome45.0.2454.101 455 35
+firefox39.0 81 7
+mozilla 42 9
+chrome35.0.1916.153 175 17
+chrome42.0.2311.135 61 9
+chrome37.0.0.0 138 14
+msie10.0 17 5
+safari5.1 33 3
+firefox3.6.3 17 17
+chrome45.0.2454.84 5 0
+safari8.0.3 1 0
+safari 123 21
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 3
+Mozilla/5.0_(Android;_Mobile;_rv:40.0.3)_Gecko/40.0.3_Firefox/40.0.3 20151021000627
+Mozilla/5.0_(Android;_Mobile;_rv:40.0)_Gecko/40.0_Firefox/40.0 20151021001347
+Opera/9.80_(Android;_Opera_Mini/7.5.35199/37.6781;_U;_en)_Presto/2.12.423_Version/12.16 20151021114054
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 322 412
+From1 0 0
+From2 66 172
+From3 53 53
+From4 401 5289
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 4
+google 52 158
+baidu 5 5
+yandex 6 6
+yahoo 3 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 10
+http://rankings-analytics.com/try.php 30 30
+http://tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 7 7
+http://buttons-for-website.com 6 6
+http://hvd-store.com 2 2
+http://m.tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 2 2
+http://success-seo.com/try.php 2 2
+http://pizza-tycoon.com 1 1
+http://pizza-imperia.com 1 1
+http://justprofit.xyz 1 1
+http://hundejo.com 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 3
+kailimited 5
+kai+usa+ltd+tz 1
+press+muchine+for+shirts+jeans+pent 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 11
+kailimited 5
+jeans 1
+ltd 1
+usa 1
+kai 1
+pent 1
+press 1
+muchine 1
+for 1
+shirts 1
+tz 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 3
+206 41 1433663
+400 60 70740
+404 229 243225
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 60
+/site/administrator/components/com_jinc/classes/graphics/php-ofc-library/ofc_upload_image.php 1 -
+/administrator/components/com_acymailing/inc/openflash/php-ofc-library/ofc_upload_image.php 1 -
+/robots.txt 116 -
+/wordpress/ 1 -
+/administrator/components/com_jnews/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/site/administrator/components/com_jnews/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/site/components/com_acymailing/inc/openflash/php-ofc-library/ofc_upload_image.php 1 -
+//c.txt 1 -
+/site//c.txt 1 -
+/assets/js/jquery.touchswipe.min.js 1 -
+//logx.txt 1 -
+/joomla/robots.txt 1 -
+/wp-admin/admin-ajax.php 1 -
+/blog/ 1 -
+/site//wp-includes/wp-services.php 1 -
+//wp-includes/wp-script.php 1 -
+/site//x.txt 1 -
+/components/com_jinc/classes/graphics/php-ofc-library/ofc_upload_image.php 1 -
+//wp-includes/class-wp-customize-client.php 1 -
+/wp/ 1 -
+//wp-includes/jahat.php 1 -
+//app/etc/local.xml 1 -
+/xmlrpc.php 1 -
+//wp-includes/wp-services.php 1 -
+/administrator/components/com_jnewsletter/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/blog/administrator/index.php 1 -
+/login.html 13 -
+/components/com_jnewsletter/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/site//wp-includes/class-wp-customize-client.php 1 -
+//wp-content/uploads/images.php 1 -
+/site/components/com_jinc/classes/graphics/php-ofc-library/ofc_upload_image.php 1 -
+/blog/robots.txt 2 -
+/components/com_jnews/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/site/PIE.htc 8 -
+/site/components/com_jnews/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+//thumb_editor.php 1 -
+/administrator/index.php 3 -
+/site//wp-includes/jahat.php 1 -
+/checkout.html 9 -
+/site//wp-includes/wp-script.php 1 -
+/assets/js/selectbox.js 1 -
+/site/administrator/components/com_acymailing/inc/openflash/php-ofc-library/ofc_upload_image.php 1 -
+//x.txt 1 -
+/site//thumb_editor.php 1 -
+/site/wp-admin/admin-ajax.php 1 -
+/product_page.html 12 -
+/assets/js/jpages.min.js 1 -
+/a 1 -
+/site/administrator/components/com_jnewsletter/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/joomla/administrator/index.php 1 -
+/site//logx.txt 1 -
+/administrator/components/com_jinc/classes/graphics/php-ofc-library/ofc_upload_image.php 1 -
+/site/components/com_jnewsletter/includes/openflashchart/php-ofc-library/ofc_upload_image.php 1 -
+/site//wp-content/uploads/images.php 1 -
+/wp-login.php 2 -
+/assets/js/jquery.caroufredsel-6.2.0-packed.js 1 -
+/apple-app-site-association 1 -
+/shopping_cart.html 13 -
+/site//app/etc/local.xml 1 -
+/components/com_acymailing/inc/openflash/php-ofc-library/ofc_upload_image.php 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 251
+211.100.3.43 87 91 743453 20151020092541
+219.141.170.90 66 70 519786 20151020054206
+188.143.232.19 24 24 513931 20151025025800
+194.128.253.241 18 108 8298165 20151019061822
+178.140.124.163 18 42 4814182 20151026133519
+188.143.232.24 15 15 306162 20151023205121
+197.250.50.125 14 138 7898658 20151028145528
+117.241.125.143 13 50 4904794 20151012024516
+188.143.232.15 13 13 263804 20151026144206
+176.77.63.95 13 25 3381559 20151017172711
+45.32.251.222 13 66 3830877 20151030025829
+176.10.104.234 11 11 223242 20151023012658
+188.143.232.62 11 11 223242 20151026080429
+86.40.95.158 11 155 6059862 20151023171819
+197.250.62.42 10 107 6033881 20151021141029
+65.55.217.55 10 34 2896467 20151022004439
+197.187.2.66 10 106 6554494 20151021001347
+212.22.188.213 10 104 6031959 20151012090103
+188.143.232.70 9 9 209622 20151009073823
+197.152.173.104 9 104 6044117 20151014034517
+87.167.9.163 9 42 3526323 20151031131456
+41.59.35.182 9 91 5253209 20151020064035
+23.247.100.164 9 9 195050 20151027084415
+107.179.100.165 9 9 195050 20151014003737
+66.249.93.153 9 32 2086933 20151018073806
+176.36.52.108 1 1 27643 20151022120344
+220.181.132.216 0 1 94840 
+41.66.208.162 4 54 3225175 20151027051628
+61.135.190.105 1 10 137414 20151021222437
+197.119.64.73 0 1 56684 
+152.250.165.175 0 1 51568 
+156.157.207.184 4 38 1405190 20151010231154
+188.143.232.37 4 4 112947 20151017135342
+105.107.196.223 5 91 5339866 20151016173059
+41.59.28.89 6 37 3111403 20151021050438
+196.210.48.202 0 2 112863 
+5.138.213.247 4 95 5440118 20151011014706
+151.54.51.58 4 37 2470186 20151019031409
+41.59.29.199 3 3 85388 20151002094438
+213.79.124.66 1 1 14045 20151008222123
+157.55.39.138 0 1 30596 
+79.130.14.27 3 53 3197532 20151017065259
+123.125.71.51 1 1 14045 20151008202537
+189.18.76.211 1 1 13897 20151005153206
+220.181.132.219 1 1 14045 20151008070716
+181.188.5.172 0 1 14276 
+45.210.150.11 5 54 3251704 20151027174310
+156.158.226.148 5 60 3714990 20151018062859
+52.76.94.27 1 1 14045 20151020195724
+88.200.214.170 0 1 56179 
+138.91.59.199 3 3 27563 20151012215831
+197.218.80.235 6 100 5976649 20151017115453
+179.219.188.31 1 13 336137 20151010135450
+186.46.201.76 0 1 56179 
+36.37.232.80 0 1 53138 
+37.236.224.7 3 62 3546202 20151017172248
+182.65.27.162 0 1 56179 
+105.102.85.59 3 52 3102692 20151015195852
+189.73.251.202 2 28 1696779 20151009082905
+197.186.142.157 4 37 1736221 20151005143705
+202.46.49.117 1 1 14045 20151009114417
+61.135.190.223 0 2 189680 
+23.233.182.51 0 1 24541 
+176.36.52.189 1 1 27643 20151016085203
+120.210.164.0 6 24 969811 20151008041113
+58.60.243.2 8 8 181005 20151006023731
+154.121.5.236 3 52 3196418 20151019131106
+117.199.103.20 4 37 2470334 20151002001609
+150.70.173.8 1 1 27643 20151023132938
+176.126.252.12 1 1 13897 20151028033814
+176.212.229.77 0 1 61041 
+197.200.91.41 0 5 265726 
+195.154.56.44 1 1 13897 20151003183253
+64.233.173.47 0 1 12140 
+197.250.50.143 6 59 3605094 20151028072919
+39.48.182.114 0 2 77558 
+179.191.11.152 4 37 2470186 20151007074147
+66.102.6.148 1 19 1037655 20151026205816
+116.231.209.0 1 1 14045 20151010234338
+37.187.7.74 1 1 13897 20151011120100
+118.69.94.17 0 1 61041 
+66.249.93.161 5 35 2526083 20151018070852
+202.46.58.122 1 1 14045 20151025103054
+179.176.162.151 4 37 2470186 20151022174832
+36.78.56.133 0 1 56684 
+92.83.209.12 4 37 2470186 20151017061145
+157.55.39.182 0 1 94840 
+113.189.237.246 3 54 3196499 20151013122353
+216.38.216.197 2 22 464360 20151029051321
+41.66.208.122 0 1 50786 
+190.104.176.153 1 7 231389 20151009140406
+115.160.249.158 0 1 12160 
+123.125.71.34 1 1 14045 20151019204013
+117.212.117.115 0 1 12140 
+179.186.124.131 4 37 2470186 20151019201652
+176.101.128.14 0 1 51998 
+60.53.61.27 0 1 50786 
+179.185.6.100 1 18 1440039 20151014102600
+177.92.61.169 4 37 2470186 20151021152138
+39.43.75.184 0 1 12140 
+79.130.51.57 0 2 106965 
+36.79.197.27 0 1 32347 
+177.85.12.226 2 25 1653745 20151021203749
+105.163.217.109 7 69 4748742 20151016101928
+186.7.132.48 0 1 51568 
+182.65.98.50 7 110 3166403 20151005001024
+116.14.137.135 0 1 24541 
+119.188.70.14 1 2 117512 20151008071543
+218.30.116.93 0 1 30596 
+202.46.51.24 1 1 14045 20151009022457
+218.30.116.97 0 2 39121 
+117.25.139.34 1 1 13897 20151030025126
+61.135.190.104 0 18 246738 
+187.255.207.113 4 37 2470186 20151007220203
+101.59.76.216 6 39 2977442 20151020134108
+41.138.233.59 1 13 336137 20151018104613
+197.117.26.129 0 1 56684 
+89.217.199.48 0 1 51998 
+203.147.88.86 0 1 56684 
+85.154.74.87 0 2 22804 
+117.193.248.213 0 1 56684 
+54.234.11.189 1 1 13897 20151027034622
+181.192.50.181 4 37 2470186 20151031135050
+75.66.3.192 5 99 5946859 20151011140117
+177.38.98.162 4 37 2470186 20151003160843
+95.26.4.162 1 49 2520857 20151025162202
+61.135.190.102 4 24 492598 20151029213757
+157.55.39.153 0 2 6163 
+177.9.239.236 2 23 1367749 20151014113416
+184.170.23.116 4 76 4351127 20151029160414
+179.147.238.245 2 30 1928984 20151006164404
+141.0.9.14 1 31 2089073 20151021114051
+197.117.167.57 0 1 56175 
+197.250.50.168 8 103 5986819 20151001022119
+41.59.31.90 5 99 5949006 20151012070100
+197.215.255.102 4 37 2472333 20151001143634
+176.14.144.92 1 49 2520857 20151017184355
+94.200.171.2 3 52 3064059 20151026022632
+220.181.108.161 1 1 14045 20151019214149
+69.204.223.29 3 53 3064852 20151026114759
+197.186.70.224 4 45 2345369 20151018095934
+188.143.232.35 2 2 71343 20151014194804
+187.5.45.202 2 25 1653745 20151013202546
+65.55.218.170 1 13 379538 20151022052110
+202.46.50.138 1 1 14045 20151012132757
+103.61.112.135 0 1 24541 
+195.154.146.225 3 3 42135 20151030175030
+201.68.167.90 4 37 2470186 20151001094925
+191.33.28.97 2 25 1723034 20151007183744
+197.117.71.214 3 30 2066120 20151021110534
+64.233.173.57 0 1 56684 
+179.60.230.3 4 37 2470186 20151019151413
+115.118.170.136 0 1 50257 
+86.166.197.71 0 1 12160 
+202.1.199.195 0 1 14276 
+105.108.211.212 4 54 3225175 20151008132114
+109.51.67.199 1 19 675463 20151002160925
+191.17.186.254 1 11 302609 20151020103108
+41.37.241.211 0 3 158533 
+105.235.133.47 4 54 3225175 20151004103241
+65.55.218.168 1 13 348757 20151021192202
+107.189.60.78 3 27 1189806 20151014024622
+101.78.11.203 0 1 56684 
+59.180.165.152 0 1 56684 
+116.6.206.150 0 1 54004 
+200.121.220.169 0 1 50786 
+122.178.124.129 0 1 77098 
+190.250.95.242 0 1 50786 
+202.46.49.196 1 1 14045 20151021182817
+66.249.93.157 7 52 2635200 20151018081605
+123.125.71.47 1 1 14045 20151019214105
+166.78.9.12 1 1 14045 20151026022629
+195.97.26.196 4 37 2470186 20151027065816
+187.55.154.236 4 37 2470186 20151014091749
+106.120.160.109 0 1 3107 
+85.245.72.178 1 13 336137 20151014154654
+179.176.165.21 4 37 2470186 20151014084640
+173.9.160.101 3 53 3197532 20151014161230
+223.165.3.236 0 1 51568 
+189.105.82.251 0 3 41391 
+105.105.155.144 0 3 113368 
+86.98.50.49 4 37 2472481 20151031045949
+113.210.1.13 0 1 35453 
+182.54.222.63 1 1 27643 20151020062118
+122.174.164.200 3 53 3197532 20151027113201
+189.41.119.231 4 37 2470186 20151005171905
+105.108.131.221 3 5 84836 20151029134346
+189.123.42.211 4 37 2470186 20151011175706
+107.210.152.131 3 55 3205345 20151017160645
+179.192.117.49 3 47 2857159 20151013195518
+157.55.39.181 0 1 2394 
+182.74.212.58 0 1 50786 
+105.107.193.146 3 53 3197532 20151014081321
+5.36.156.57 0 1 32347 
+65.49.68.193 0 1 50786 
+142.4.218.201 1 1 13897 20151025211858
+41.59.29.12 2 2 71343 20151003045049
+24.175.70.218 0 1 67947 
+117.215.228.244 9 61 4677424 20151029051417
+41.59.29.52 1 1 13897 20151012074802
+219.91.187.16 9 105 6059364 20151025164737
+175.144.126.223 2 23 1367749 20151017224706
+114.24.2.213 4 37 2472481 20151005041758
+181.53.104.151 4 37 2470186 20151021203749
+105.108.165.221 3 93 5432341 20151028142011
+95.107.233.185 0 1 14276 
+207.228.78.192 0 1 61041 
+37.150.128.121 0 1 51568 
+188.143.232.26 2 2 71343 20151019102822
+201.244.8.15 0 1 56179 
+162.247.73.206 1 1 13897 20151009025836
+122.167.71.88 3 40 2561361 20151019152828
+196.210.48.241 0 1 54004 
+220.181.108.157 1 1 14045 20151019204051
+220.181.132.218 0 2 7245 
+91.200.80.191 1 1 13897 20151004023109
+177.98.20.237 0 2 160633 
+218.30.116.94 0 1 2394 
+120.210.160.38 6 75 4318179 20151006025246
+66.102.6.147 0 18 694174 
+87.66.206.129 1 13 336137 20151029145004
+176.14.105.122 1 49 2520857 20151017065901
+113.185.7.5 0 1 50786 
+188.143.232.40 2 2 40562 20151015150701
+177.99.82.157 1 3 45996 20151014102551
+105.238.170.229 0 2 107470 
+187.148.95.66 0 1 51568 
+66.102.6.152 0 17 837621 
+178.212.90.45 0 1 50786 
+46.50.32.45 0 1 24541 
+187.122.143.211 1 13 336137 20151013204948
+180.234.109.57 0 6 316908 
+122.60.78.46 4 37 2470186 20151018015108
+187.57.105.213 1 11 277755 20151027222410
+196.13.105.2 5 38 2479336 20151001015324
+180.190.203.127 0 4 208790 
+203.106.157.158 0 7 358257 
+70.120.248.148 0 1 46582 
+41.96.149.43 3 56 3411635 20151009064838
+154.121.5.243 0 1 50786 
+178.217.187.39 1 1 13897 20151006085440
+201.160.132.127 4 37 2470186 20151017020353
+180.243.11.75 0 1 12140 
+58.60.248.95 8 8 181005 20151005103835
+197.117.8.58 0 2 110183 
+179.210.104.222 4 37 2470186 20151021125555
+94.79.103.26 2 28 1898173 20151009033607
+41.190.45.65 0 3 163120 
+39.34.166.7 0 1 56684 
+118.100.203.125 3 57 3170533 20151017214924
+218.30.116.96 0 1 27786 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20151001 21 216 13476621 4
+20151002 8 62 3376141 3
+20151003 8 47 2824436 4
+20151004 5 61 3454025 2
+20151005 28 231 10090979 6
+20151006 17 115 6494063 4
+20151007 18 151 10712844 4
+20151008 14 92 4559722 6
+20151009 25 147 7816899 10
+20151010 6 52 1755372 3
+20151011 14 239 14184817 4
+20151012 33 268 17413320 6
+20151013 11 151 8289839 6
+20151014 41 388 22425710 12
+20151015 5 59 3418373 2
+20151016 13 165 10285237 3
+20151017 50 557 34127220 15
+20151018 81 327 16717538 8
+20151019 36 279 18232288 12
+20151020 125 260 9596845 7
+20151021 53 501 31201807 14
+20151022 11 69 4353151 4
+20151023 34 179 6585557 4
+20151024 0 1 50786 0
+20151025 39 198 10640139 6
+20151026 43 207 12540449 7
+20151027 27 224 12773713 8
+20151028 24 292 16964266 4
+20151029 20 192 10363262 6
+20151030 15 76 4282692 3
+20151031 17 120 8700083 3
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 1
+5mn-15mn 7
+0s-30s 136
+30s-2mn 22
+2mn-5mn 6
+15mn-30mn 4
+30mn-1h 4
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 22
+/ 221 2435690 117 54
+/assets/fonts/Segoeui.ttf 96 48116712 1 27
+/assets/fonts/Bitter.ttf 86 2056656 1 10
+/site/industrialProducts 68 1796123 21 11
+/site 60 701214 5 8
+/assets/fonts/Segoeui-Bold.ttf 59 28891192 1 24
+/site/allProducts 46 2463038 11 9
+/site/domesticProducts 46 1138471 14 10
+/site/contactus 35 206409 1 7
+/site/otherProducts 35 893120 7 12
+/site/aboutus 29 171231 0 3
+/site/sendInquiry 14 196942 0 0
+/assets/fonts/Segoeui.eot 10 5175540 0 1
+/assets/fonts/Bitter.eot 10 246640 0 0
+/assets/fonts/Segoeui-Bold.eot 8 3986384 0 2
+/assets/fonts/Bitter-Bold.ttf 3 129852 0 0
+/assets/fonts/Bitter-Bold.eot 3 130368 0 0
+/assets/fonts/Segoeui-Italic.ttf 3 1159032 0 1
+/assets/fonts/Bitter-Italic.ttf 3 139092 0 0
+/assets/fonts/Segoeui-Italic.eot 3 1159578 0 0
+/assets/fonts/Bitter-Italic.eot 3 139620 0 0
+/site/industrialProducts/ 1 27643 1 1
+END_SIDER

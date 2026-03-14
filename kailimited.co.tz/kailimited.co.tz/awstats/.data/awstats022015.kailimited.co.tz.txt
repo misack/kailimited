@@ -1,0 +1,460 @@
+AWSTATS DATA FILE 7.3 (build 20140126)
+# If you remove this file, all statistics for date 201502 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 27
+POS_GENERAL 2013                
+POS_TIME 2695                
+POS_VISITOR 9810                
+POS_DAY 12489               
+POS_DOMAIN 3429                
+POS_LOGIN 3864                
+POS_ROBOT 4019                
+POS_WORMS 4367                
+POS_EMAILSENDER 4498                
+POS_EMAILRECEIVER 4641                
+POS_SESSION 13122               
+POS_SIDER 13322               
+POS_FILETYPES 4776                
+POS_DOWNLOADS 5016                
+POS_OS 5064                
+POS_BROWSER 5278                
+POS_SCREENSIZE 5756                
+POS_UNKNOWNREFERER 5830                
+POS_UNKNOWNREFERERBROWSER 6172                
+POS_ORIGIN 6254                
+POS_SEREFERRALS 6395                
+POS_PAGEREFS 6552                
+POS_SEARCHWORDS 6888                
+POS_KEYWORDS 7075                
+POS_MISC 2359                
+POS_ERRORS 7177                
+POS_CLUSTER 3720                
+POS_SIDER_404 7282                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150301021227 111 27767 11096679088220
+FirstTime 20150201092122
+LastTime 20150228155113
+LastUpdate 20150301154930 111 0 110 0 0
+TotalVisits 64                  
+TotalUnique 55                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 69                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 6 9 117882
+1 0 0 0 3 6 58231
+2 0 0 0 3 10 39381
+3 0 0 0 7 17 311054
+4 0 0 0 35 61 1495168
+5 0 0 0 5 10 591188
+6 1 1 14045 6 14 102469
+7 7 116 7402959 6 23 453297
+8 16 104 7155881 7 16 759304
+9 18 168 8855562 13 24 1039171
+10 25 281 16658260 6 14 103713
+11 8 74 4942815 6 25 620507
+12 28 295 17616572 1 3 58473
+13 18 54 2870388 12 49 2521388
+14 16 98 5003125 4 15 520015
+15 47 338 17281005 14 33 1423745
+16 25 303 17911809 3 9 155028
+17 4 42 1398986 1 4 118076
+18 6 39 2514317 5 8 153355
+19 0 0 0 1 1 57298
+20 14 47 2667004 12 18 232051
+21 0 0 0 1 2 15220
+22 0 0 0 11 18 276281
+23 0 0 0 24 38 356601
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 14
+tz 127 1028 58517144
+us 30 256 15175608
+in 26 313 18802639
+za 9 43 3527629
+hk 9 9 195050
+cn 8 8 181005
+gb 5 101 3833254
+hu 4 54 3225175
+tw 4 37 2472481
+ru 3 53 3197532
+th 3 53 3095282
+de 2 2 27942
+rw 2 2 28090
+ca 1 1 13897
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 6
+bot[\s_+:,\.\;\/\\-] 99 2657102 20150228012955 0
+googlebot 82 2397404 20150228224049 0
+bingpreview 52 4488081 20150226051214 0
+spider 14 0 20150208173117 0
+robot 5 83145 20150227032441 0
+php 4 56180 20150227050240 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 9
+eot 20 4709690 0 0
+css 61 2704242 0 0
+png 1265 62143513 0 0
+ttf 78 24031788 0 0
+php 2 28090 0 0
+html 49 687317 0 0
+js 332 6337745 0 0
+jpg 69 9474159 0 0
+Unknown 84 2176184 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 10
+linuxandroid 107 3
+blackberry 101 0
+winxp 125 15
+winlong 12 10
+ios_iphone 131 11
+winvista 170 0
+win7 1029 60
+macosx 114 0
+Unknown 117 2
+win8.1 54 4
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 22
+safari7.0 152 5
+blackberry 101 0
+chrome40.0.2214.94 74 0
+chrome40.0.2214.115 245 21
+firefox3.0.16 1 0
+chrome28.0.1500.94 53 3
+chrome40.0.2214.111 353 30
+chrome31.0.1650.63 22 0
+msie8.0 10 9
+msie11.0 68 24
+mozilla 166 2
+safari10.2.1.3442 113 0
+msie7.0 19 0
+chrome40.0.2214.89 54 0
+msie10.0 139 0
+firefox3.6.3 10 1
+chrome29.0.1547.66 1 0
+msie9.0 7 0
+chrome40.0.2214.93 151 0
+chrome30.0.1599.101 37 0
+safari 93 6
+firefox35.0 91 4
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 3
+Mozilla/5.0_(BB10;_Kbd)_AppleWebKit/537.35__(KHTML,_like_Gecko)_Version/10.2.1.3442_Mobile_Safari/537.35_ 20150207072251
+Mozilla/5.0_(compatible;_Genieo/1.0_http://www.genieo.com/webfilter.html) 20150220131528
+Mozilla/2.0_(compatible;_crw) 20150209123453
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 50 94
+From1 0 0
+From2 12 12
+From3 10 10
+From4 161 1844
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 1
+google 12 12
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 2
+http://tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 9 9
+http://www.wajageneral.com:2095/cpsess4959497788/3rdparty/squirrelmail/src/read_body.php 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 1
+kai+tanzania+ltd+sewing+machines 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 5
+ltd 1
+kai 1
+tanzania 1
+machines 1
+sewing 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+206 34 1740709
+404 133 156275
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referer
+BEGIN_SIDER_404 54
+/administrator/fckeditor1/editor/fckeditor.html 1 -
+/robots.txt 75 -
+/components/com_community/index.html 1 -
+//components/com_jdownloads/jdownloads.js 1 -
+/system/fckeditor/editor/fckeditor.html 1 -
+/login/editors/fckeditor/editor/fckeditor.html 1 -
+/kurasa/index.php 2 -
+/WebAdmin/FCKeditor/editor/fckeditor.html 1 -
+/customer/account/login 1 http://kailimited.co.tz/customer/account/login
+/admin/system/editor/fckeditor/editor/fckeditor.html 1 -
+/assets/js/jquery.touchswipe.min.js 1 -
+/kurasa/components/com_sexycontactform/assets/js/sexy-mousewheel.js 1 -
+/admin/fck/editor/fckeditor.html 1 -
+/admin/fckeditor/editor/fckeditor.html 1 -
+/admin/editors/fckeditor/editor/fckeditor.html 1 -
+/kurasa//components/com_creativecontactform/assets/js/creative-mousewheel.js 1 -
+/fckeditor_ap/editor/fckeditor.html 1 -
+/kurasa/components/com_community/index.html 1 -
+/kurasa//index.php 1 -
+/cms/fckeditor/editor/fckeditor.html 1 -
+/login.html 2 -
+/PIE.htc 1 -
+/admin/editor/fckeditor.html 1 -
+/fckeditor1/editor/fckeditor.html 1 -
+/admin/fckeditor_ap/editor/fckeditor.html 1 -
+//index.php 1 -
+/bbadmin/editors/fckeditor/editor/fckeditor.html 1 -
+/site/PIE.htc 1 -
+//components/com_creativecontactform/assets/js/creative-mousewheel.js 1 -
+/manage/editor/fckeditor.html 1 -
+/editor/fckeditor.html 1 -
+/path/fckeditor/editor/fckeditor.html 1 -
+/public/js/fckeditor/fckeditor.html 1 -
+/checkout.html 2 -
+/administrator/fckeditor/editor/fckeditor.html 1 -
+/administrator/editors/fckeditor/fckeditor.html 1 -
+/edit/editor/fckeditor.html 1 -
+/kurasa//components/com_jdownloads/jdownloads.js 1 -
+/assets/js/selectbox.js 1 -
+/FCKeditor/editor/fckeditor.html 1 -
+/admin/fckeditor1/editor/fckeditor.html 1 -
+/includes/editors/fckeditor/editor/fckeditor.html 1 -
+/editors/fckeditor/editor/fckeditor.html 1 -
+/product_page.html 2 -
+/components/com_sexycontactform/assets/js/sexy-mousewheel.js 1 -
+/assets/js/jpages.min.js 1 -
+/webmanage/fckeditor/editor/fckeditor.html 1 -
+/fck/editor/fckeditor.html 1 -
+/js/fckeditor/editor/fckeditor.html 1 -
+/shopping_cart.html 2 -
+/assets/js/jquery.caroufredsel-6.2.0-packed.js 1 -
+/manage/fckeditor/editor/fckeditor.html 1 -
+/mods/ckeditor/fckeditor.html 1 -
+/oa/fckeditor/editor/fckeditor.html 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 69
+196.41.39.126 35 123 7458838 20150223143838
+41.59.5.29 13 126 8134970 20150203123108
+124.253.86.54 13 107 6071060 20150216180259
+41.207.245.120 9 43 3527629 20150204094248
+210.209.121.213 9 9 195050 20150220135006
+41.79.185.49 9 61 3606838 20150204085951
+61.144.237.184 8 8 181005 20150206204240
+41.59.27.140 8 135 6021142 20150224154209
+156.156.238.202 7 7 164349 20150203164619
+106.192.180.221 7 113 7302080 20150207072251
+197.250.4.100 6 78 4818065 20150207170003
+124.253.167.161 6 93 5429499 20150216103559
+41.204.139.100 6 39 2485999 20150210204040
+41.59.28.132 6 100 5963051 20150228155113
+137.135.176.145 5 50 3863328 20150203163510
+41.59.30.103 5 20 149129 20150213132739
+41.59.27.26 5 98 5947892 20150220104237
+41.59.28.118 4 37 2472481 20150209113554
+41.222.181.191 4 37 2470334 20150212103217
+41.59.30.157 4 37 2472481 20150205100941
+41.59.38.232 4 37 2472481 20150209133221
+220.141.80.84 4 37 2472481 20150203092021
+84.3.168.33 4 54 3225175 20150216120105
+156.156.153.220 4 37 2472481 20150205181820
+41.59.30.185 3 3 78006 20150223102030
+178.239.82.69 0 4 71783 
+24.237.234.150 2 2 28090 20150202092814
+178.239.82.74 1 6 331172 20150203155840
+64.233.173.159 1 15 509105 20150201092122
+178.239.82.75 0 10 288600 
+178.239.82.72 0 9 174705 
+54.163.71.45 1 1 13897 20150226181030
+178.239.82.77 0 4 248072 
+41.186.56.225 1 1 14045 20150219122305
+41.222.180.125 1 1 14045 20150215090420
+41.186.56.227 1 1 14045 20150220131528
+64.233.173.167 1 18 895855 20150201092128
+64.233.173.163 1 21 1791539 20150201092128
+41.59.33.213 2 2 71343 20150225150622
+178.239.82.68 1 8 128685 20150203160503
+207.46.13.65 0 1 3107 
+178.239.82.73 1 11 336113 20150203155729
+41.59.35.190 2 2 71343 20150218150740
+41.59.31.218 2 2 71343 20150217152426
+168.63.137.102 0 3 199402 
+142.4.218.201 1 1 13897 20150204134740
+207.46.13.41 0 1 2394 
+178.239.82.67 0 7 248066 
+137.135.176.71 1 28 1652301 20150203163510
+178.239.82.71 0 5 259342 
+27.55.215.24 3 53 3095282 20150224093219
+178.239.82.65 1 9 410911 20150203160343
+207.46.13.7 0 3 36584 
+64.74.215.178 1 11 232254 20150206120709
+41.59.27.68 1 1 14045 20150207094128
+176.9.50.42 2 2 27942 20150209123453
+179.49.164.196 3 53 3197532 20150207164046
+199.30.24.119 3 36 2456289 20150211110142
+41.59.30.8 2 5 74364 20150221133821
+41.59.28.216 2 63 3490570 20150209164136
+64.74.215.162 1 11 232106 20150206105004
+157.55.39.129 0 1 94840 
+178.239.82.78 0 10 551895 
+169.252.4.21 1 1 14045 20150204122231
+54.167.182.138 1 1 13897 20150201104552
+41.59.33.201 3 21 158384 20150216170108
+178.239.82.76 1 11 438795 20150203155953
+137.135.176.175 0 8 499745 
+178.239.82.70 0 7 345115 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 24
+20150201 4 55 3210396 4
+20150202 13 57 4076939 2
+20150203 35 360 20819830 10
+20150204 20 106 7162409 4
+20150205 8 74 4944962 2
+20150206 10 36 782290 3
+20150207 18 246 15345767 5
+20150209 11 138 8449429 4
+20150210 6 39 2485999 1
+20150211 3 36 2456289 1
+20150212 18 73 4715377 2
+20150213 5 20 149129 2
+20150215 1 1 14045 1
+20150216 26 275 14884118 6
+20150217 2 2 71343 1
+20150218 2 2 71343 1
+20150219 1 1 14045 1
+20150220 15 108 6156987 4
+20150221 2 5 74364 1
+20150223 13 35 1242952 2
+20150224 11 188 9116424 3
+20150225 2 2 71343 2
+20150226 1 1 13897 1
+20150228 6 100 5963051 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 5
+30s-2mn 7
+15mn-30mn 2
+2mn-5mn 2
+0s-30s 46
+30mn-1h 2
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 15
+/ 49 687317 44 15
+/assets/fonts/Segoeui.ttf 28 12934600 2 7
+/assets/fonts/Bitter.ttf 27 636584 2 1
+/assets/fonts/Segoeui-Bold.ttf 23 10460604 0 7
+/site/allProducts 18 1031364 2 11
+/site/contactus 14 93210 0 4
+/site/domesticProducts 14 371238 4 6
+/site/aboutus 12 82260 1 2
+/site/industrialProducts 11 304073 4 4
+/site 9 126405 1 2
+/assets/fonts/Segoeui.eot 8 2070216 1 2
+/assets/fonts/Bitter.eot 6 147984 0 0
+/site/otherProducts 6 167634 2 2
+/assets/fonts/Segoeui-Bold.eot 6 2491490 0 0
+/index.php 2 28090 1 1
+END_SIDER

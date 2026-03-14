@@ -1,0 +1,694 @@
+AWSTATS DATA FILE 7.4 (build 20140726)
+# If you remove this file, all statistics for date 201505 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2013                
+POS_TIME 2688                
+POS_VISITOR 13242               
+POS_DAY 21516               
+POS_DOMAIN 3527                
+POS_LOGIN 4292                
+POS_ROBOT 4447                
+POS_WORMS 4918                
+POS_EMAILSENDER 5049                
+POS_EMAILRECEIVER 5192                
+POS_SESSION 22294               
+POS_SIDER 22496               
+POS_FILETYPES 5327                
+POS_DOWNLOADS 5575                
+POS_OS 5623                
+POS_BROWSER 5853                
+POS_SCREENSIZE 6520                
+POS_UNKNOWNREFERER 6594                
+POS_UNKNOWNREFERERBROWSER 6823                
+POS_ORIGIN 6944                
+POS_SEREFERRALS 7087                
+POS_PAGEREFS 7264                
+POS_SEARCHWORDS 7661                
+POS_KEYWORDS 7850                
+POS_MISC 2352                
+POS_ERRORS 7950                
+POS_CLUSTER 4148                
+POS_SIDER_404 8056                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150601015354 8 1200 16396000210813
+FirstTime 20150501093521
+LastTime 20150531191946
+LastUpdate 20150601151233 8 0 7 0 0
+TotalVisits 187                 
+TotalUnique 172                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 224                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 14 76 4223364 26 31 164582
+1 7 19 468049 41 50 717028
+2 3 4 148021 18 25 346017
+3 11 11 223242 37 44 344288
+4 13 69 3178783 16 46 999805
+5 1 3 29774 17 53 821820
+6 12 24 483835 34 46 1358926
+7 15 76 3387295 31 38 241664
+8 11 85 3820935 29 38 75343
+9 23 178 11605252 24 41 497632
+10 13 127 7052763 9 32 669398
+11 12 124 6079736 14 29 1324404
+12 56 223 10036187 25 30 524871
+13 16 88 2851919 20 25 122257
+14 10 72 2942682 14 52 1884861
+15 27 256 14649250 34 71 1454870
+16 9 63 3649972 14 24 114320
+17 54 365 22140937 49 61 384670
+18 26 121 6267857 54 66 541594
+19 14 26 485577 23 36 681473
+20 26 154 8874877 20 32 215874
+21 16 70 3855886 40 56 413378
+22 14 97 5432239 34 73 2096255
+23 6 48 1061137 15 32 1100513
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 39
+tz 131 1319 78268650
+cn 90 354 9181215
+us 47 165 8850315
+nl 21 74 3935265
+de 18 71 3761162
+ru 16 16 293467
+ca 10 60 3280979
+fr 8 8 112360
+gb 7 65 2885125
+zw 7 89 5231756
+za 7 7 98315
+jp 3 3 55585
+gr 3 55 3199439
+au 3 3 42135
+ro 3 3 42135
+sg 3 3 42135
+it 3 3 42135
+hu 3 53 3197532
+zz 3 3 42135
+es 2 2 28090
+br 2 2 28090
+pl 2 2 28090
+be 2 2 28090
+pt 1 1 14045
+ua 1 1 14045
+rs 1 2 46392
+no 1 1 14045
+tn 1 1 14045
+in 1 1 14045
+dk 1 1 14045
+sa 1 1 14045
+ec 1 1 14045
+id 1 1 14045
+hk 1 1 14045
+th 1 1 14045
+qa 0 1 32347
+cl 1 1 14045
+vn 1 1 14045
+cm 1 1 14045
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 9
+bot[\s_+:,\.\;\/\\-] 165 5548411 20150531181121 0
+spider 124 5049962 20150531122903 0
+googlebot 64 1697380 20150531193340 0
+php 17 687852 20150529101438 0
+no_user_agent 16 362010 20150513151904 0
+bingpreview 13 1096883 20150530112400 0
+robot 3 55733 20150529075602 0
+googlebot\-image 1 68253 20150502113046 0
+curl 1 13897 20150508111118 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 9
+css 62 3224397 0 0
+eot 8 2623250 0 0
+png 1348 66831804 0 0
+ttf 73 24094792 0 0
+php 109 1530905 0 0
+html 102 1372066 0 0
+js 488 10501722 0 0
+jpg 72 10357959 0 0
+Unknown 117 2412674 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 12
+linuxandroid 672 59
+winxp 202 78
+winlong 112 112
+ios_iphone 37 4
+linux 102 8
+win7 1010 115
+macosx 59 7
+win2003 14 14
+win8 56 5
+macosx9 1 1
+Unknown 60 2
+win8.1 54 4
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 32
+msie6.0 77 75
+chrome40.0.2214.115 1 1
+android 90 7
+chrome28.0.1500.94 82 6
+chrome39.0.2171.95 6 2
+alcatel 387 38
+chrome42.0.2311.111 113 8
+chrome31.0.1650.48 13 1
+msie8.0 13 3
+iphone 38 5
+firefox6.0.2 45 3
+chrome43.0.2357.81 53 3
+msie7.0 26 1
+chrome37.0.2062.120 1 1
+msie9.0 110 110
+chrome1.1.1.0 94 11
+chrome37.0.2062.103 1 1
+chrome42.0.2311.152 1 1
+Unknown 1 1
+chrome30.0.1599.101 79 7
+firefox11.0 4 2
+chrome43.0.2357.65 101 8
+opera12.16 59 1
+safari8.0.5 59 7
+firefox38.0 209 20
+firefox3.0.3 1 1
+msie11.0 164 21
+chrome36.0.1985.143 186 17
+mozilla 1 1
+firefox37.0 218 29
+chrome42.0.2311.135 145 16
+firefox3.6.3 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 2
+Foxmail_7,_2,_6,_40[cn] 20150512155927
+Opera/9.80_(Android;_Opera_Mini/7.5.35721/36.1982;_U;_en)_Presto/2.12.423_Version/12.16 20150513080932
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 1
+Foxmail_7,_2,_6,_40[cn] 20150512155927
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 219 289
+From1 0 0
+From2 29 29
+From3 10 10
+From4 151 2051
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+google 7 7
+baidu 19 19
+yahoo 3 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 4
+http://tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 6 6
+http://m.tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 2 2
+http://hvd-store.com 1 1
+http://l.facebook.com/l.php 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 2
+kailimited 18
+gemsy+sewing+machine 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 4
+kailimited 18
+gemsy 1
+machine 1
+sewing 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 2
+206 47 1953812
+404 499 561650
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 75
+/cms/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/cms/uploadify/uploadify.swf
+/demo/uploadTester.asp 1 -
+/robots.txt 94 -
+/Includes/Advertiser/uploadTester.asp 1 -
+/Picload/uploadTester.asp 1 -
+/files/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/files/fckeditor/editor/filemanager/connectors/uploadtest.html
+/manager/ 1 -
+/admin.php 1 -
+/admin/file_manager.php/login.php 1 -
+/includes/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/includes/fckeditor/editor/filemanager/connectors/uploadtest.html
+/lib/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/lib/uploadify/uploadify.swf
+/site/admin/categories.php/login.php 1 -
+/upload/uploadTester.asp 1 -
+/wms_admin/upload_simple/uploadTester.asp 1 -
+/support/uploadTester.asp 1 -
+/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/fckeditor/editor/filemanager/connectors/uploadtest.html
+/inc/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/inc/fckeditor/editor/filemanager/connectors/uploadtest.html
+/FileUploads/uploadTester.asp 1 -
+/eeclub/uploadTester.asp 1 -
+/login.html 4 -
+/admin/include/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/admin/include/uploadify/uploadify.swf
+/includes/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/includes/uploadify/uploadify.swf
+/levimccollum/uploadtester.asp 1 -
+/files/filebox/File/fileUpload.Html 1 http://www.kailimited.co.tz/files/filebox/File/fileUpload.Html
+/admin/include/uploadTester.asp 1 -
+/resimler/apt-014/uploadTester.asp 1 -
+/ckeditor/samples/plugins/htmlwriter/outputhtml.html 1 http://www.kailimited.co.tz/ckeditor/samples/plugins/htmlwriter/outputhtml.html
+/Test/Upload/uploadTester.asp 1 -
+/asp/freeupload/uploadTester.asp 1 -
+/js/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/js/uploadify/uploadify.swf
+/admin/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/admin/fckeditor/editor/filemanager/connectors/uploadtest.html
+/fortbildning/test/uploadTester.asp 1 -
+/administrator/ 1 -
+/ASPupload/uploadTester.asp 1 -
+/site/wp-admin/admin-ajax.php 107 -
+/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/uploadify/uploadify.swf
+/admin/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/admin/uploadify/uploadify.swf
+/wp-login.php 1 -
+/site/admin/file_manager.php/login.php 1 -
+/ContentUpload/admin/freeASPUpload/uploadTester.asp 1 -
+/plugins/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/plugins/uploadify/uploadify.swf
+/nam/uploadTester.asp 1 -
+/sell/excess/uploadTester.asp 1 -
+/FreeASPUpload/uploadTester.asp 1 -
+/admin/banner_manager.php/login.php 1 -
+/site/index.php 108 -
+/wp-admin/admin-ajax.php 108 -
+/files/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/files/uploadify/uploadify.swf
+/js/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/js/fckeditor/editor/filemanager/connectors/uploadtest.html
+/assets/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/assets/fckeditor/editor/filemanager/connectors/uploadtest.html
+/plugins/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/plugins/fckeditor/editor/filemanager/connectors/uploadtest.html
+/kj/uploadTester.asp 1 -
+/test/operator/UploadFile/uploadTester.asp 1 -
+/site/admin/banner_manager.php/login.php 1 -
+/admin/uploadTester.asp 1 -
+/aproweb/Admin/uploadTester.asp 1 -
+/assets/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/assets/uploadify/uploadify.swf
+/ceprtools/freeASPUpload/uploadTester.asp 1 -
+/automne/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/automne/fckeditor/editor/filemanager/connectors/uploadtest.html
+/fwx/vb/upload/freeaspupload/uploadTester.asp 1 -
+/admin/categories.php/login.php 1 -
+/core_main/editor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/core_main/editor/editor/filemanager/connectors/uploadtest.html
+/uploadTester.asp 1 -
+/addons/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/addons/uploadify/uploadify.swf
+/checkout.html 3 -
+/inc/uploadify/uploadify.swf 1 http://www.kailimited.co.tz/inc/uploadify/uploadify.swf
+/dev/bholaday/uploadTester.asp 1 -
+/product_page.html 4 -
+/ASP/dropbox/uploadTester.asp 1 -
+/uploadify-v2.1.4/uploadify.swf 1 http://www.kailimited.co.tz/uploadify-v2.1.4/uploadify.swf
+/cadastro/uploadTester.asp 1 -
+/addons/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/addons/fckeditor/editor/filemanager/connectors/uploadtest.html
+/egallery/uploadify.swf 1 http://www.kailimited.co.tz/egallery/uploadify.swf
+/shopping_cart.html 4 -
+/lib/fckeditor/editor/filemanager/connectors/uploadtest.html 1 http://www.kailimited.co.tz/lib/fckeditor/editor/filemanager/connectors/uploadtest.html
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 224
+118.212.117.147 46 48 392794 20150519120755
+197.250.50.222 30 238 14613585 20150507202050
+84.24.86.245 17 70 3879085 20150507200501
+188.143.232.19 11 11 223242 20150504035225
+41.73.220.117 10 104 6044623 20150530155547
+41.223.4.209 9 70 5544304 20150529094620
+197.186.138.61 9 103 5928100 20150518190254
+119.129.40.151 8 8 181005 20150518185727
+119.130.128.105 8 8 181005 20150506190321
+41.59.35.55 8 101 5975455 20150522095015
+197.149.178.83 7 101 6002186 20150512172342
+41.222.180.120 7 79 4846729 20150523211638
+41.78.76.142 7 89 5231756 20150510222928
+197.159.116.105 7 59 3593128 20150516101753
+196.44.162.32 7 39 3511883 20150526171814
+41.59.30.122 6 41 150992 20150511133931
+41.222.180.124 6 82 4735112 20150524151026
+41.59.30.118 5 99 5949006 20150509124333
+41.59.28.226 5 5 98906 20150514131137
+41.188.188.190 5 47 2855087 20150505141956
+192.99.14.173 5 55 3211050 20150512154253
+197.250.130.153 5 97 5488004 20150522111557
+82.113.121.164 5 58 3578577 20150519163505
+216.43.149.2 5 55 3739750 20150506005913
+61.135.190.219 4 42 739336 20150525235441
+74.117.156.246 1 1 14045 20150515061234
+123.125.67.152 0 1 14276 
+142.4.215.194 1 1 14045 20150511200524
+162.253.145.118 1 1 14045 20150523162558
+61.135.190.105 1 13 421934 20150507200820
+123.125.68.177 0 1 14506 
+196.22.142.55 1 1 14045 20150521174242
+81.21.67.58 1 1 14045 20150509173416
+122.183.234.125 1 1 14045 20150513093058
+209.191.185.29 1 1 14045 20150509204900
+103.25.203.40 1 1 14045 20150509212636
+109.234.161.20 1 1 14045 20150511184157
+50.87.105.59 1 1 14045 20150512002736
+162.254.167.38 1 1 14045 20150509183142
+123.125.68.145 0 1 936 
+195.128.174.142 1 1 14045 20150524093627
+184.107.143.138 1 1 14045 20150521174247
+181.211.32.252 1 1 14045 20150525171931
+173.254.41.217 1 1 14045 20150525081652
+37.140.192.97 1 1 14045 20150509195604
+220.181.38.239 0 1 35499 
+66.249.93.180 0 1 32347 
+77.222.56.203 1 1 14045 20150511221012
+123.125.71.31 1 1 14045 20150508013006
+220.181.132.219 0 1 30596 
+123.125.68.184 0 1 1147 
+89.36.89.36 1 1 14045 20150513073804
+201.238.217.202 1 1 14045 20150511205146
+67.214.126.180 1 1 14045 20150512020414
+144.76.244.245 1 1 14045 20150509184034
+185.2.128.114 1 1 14045 20150509222543
+106.184.7.164 1 1 14045 20150501093521
+62.144.206.5 1 1 14045 20150525072602
+213.133.104.45 1 1 14045 20150515070736
+197.7.188.78 1 1 14045 20150528193011
+80.172.241.37 1 1 14045 20150513044632
+122.201.80.130 1 1 14045 20150509183232
+185.21.241.14 1 1 14045 20150509232324
+220.181.38.138 0 1 49267 
+220.181.38.148 0 1 105886 
+220.181.38.229 0 1 82046 
+221.218.119.4 1 25 1420808 20150529204337
+220.181.38.243 0 1 12140 
+220.181.38.173 0 1 70895 
+162.253.145.82 1 1 14045 20150523145810
+220.181.38.171 0 1 105886 
+178.208.83.19 2 2 28090 20150514060356
+218.213.228.85 1 1 14045 20150509180718
+41.77.48.8 1 1 14045 20150513040338
+61.135.190.221 1 9 106818 20150504013651
+183.11.54.45 1 1 14045 20150523133600
+61.135.190.100 1 10 137414 20150509231738
+5.153.10.228 1 1 14045 20150529214132
+76.164.208.155 1 10 1233880 20150521040533
+54.205.114.73 1 1 13897 20150522003825
+151.236.44.13 1 1 14045 20150513065610
+69.16.243.169 1 1 14045 20150525155540
+178.208.53.54 1 1 14045 20150512000417
+91.200.40.55 1 1 14045 20150524082227
+41.79.76.33 1 1 14045 20150525155859
+220.181.108.123 1 1 14045 20150507070139
+123.125.67.153 0 1 15215 
+192.99.148.94 1 1 14045 20150514023648
+188.116.19.57 2 2 28090 20150523144709
+74.220.207.163 1 1 14045 20150514222244
+103.8.79.207 1 1 14045 20150512041623
+220.181.38.210 0 1 78880 
+109.104.94.46 1 1 14045 20150512003026
+119.147.146.189 1 3 111131 20150511064536
+37.187.149.193 1 1 14045 20150514083727
+50.87.119.130 1 1 14045 20150510011430
+197.152.228.201 1 1 14045 20150519003903
+123.125.68.154 0 1 124036 
+195.60.120.10 1 1 14045 20150514061121
+196.22.134.131 1 1 14045 20150513070605
+76.164.208.157 1 12 451119 20150521040529
+220.181.38.164 0 1 124036 
+88.150.141.43 1 1 14045 20150509213323
+198.51.75.165 1 1 13897 20150516100312
+77.43.29.115 1 1 14045 20150521172712
+198.46.82.210 1 1 14045 20150515014234
+50.87.48.94 1 1 14045 20150509195928
+218.30.116.93 0 1 13120 
+150.101.164.93 1 1 14045 20150525090955
+5.9.152.78 1 1 14045 20150511150052
+61.135.190.104 1 11 232254 20150506044438
+218.30.116.97 0 1 94840 
+220.181.38.162 0 1 15215 
+220.181.132.217 0 3 43485 
+217.73.227.20 1 1 14045 20150509185011
+85.214.63.154 1 1 14045 20150529214152
+123.125.71.13 1 1 14045 20150507065436
+84.0.186.71 3 53 3197532 20150526124950
+78.101.169.159 0 1 32347 
+216.12.221.81 1 1 14045 20150509184737
+203.151.234.15 1 1 14045 20150523162948
+61.135.190.102 2 14 435979 20150529000352
+150.70.173.42 1 1 27643 20150506010008
+92.43.16.46 1 1 14045 20150509233238
+123.125.68.169 0 1 1097 
+123.125.68.168 0 1 15215 
+173.254.126.115 1 1 14045 20150510012612
+116.25.20.254 1 2 110130 20150512155927
+81.201.128.70 1 1 14045 20150525083643
+123.125.68.152 0 2 38806 
+109.104.94.72 1 1 14045 20150509220528
+61.135.190.224 3 41 725291 20150521193512
+123.125.67.151 0 1 946 
+41.203.16.93 1 1 14045 20150515091505
+216.139.245.97 1 1 14045 20150511214942
+220.181.132.199 1 13 336285 20150529230509
+212.93.222.10 1 1 14045 20150509213425
+197.250.130.190 3 52 2903460 20150523070646
+206.72.201.57 1 1 14045 20150512021205
+220.181.38.217 0 1 58331 
+89.38.128.215 1 1 14045 20150512004519
+123.125.68.188 0 1 102168 
+198.11.175.67 2 2 85237 20150507111257
+202.157.163.88 1 1 14045 20150523150346
+156.157.119.191 4 37 2053433 20150501143014
+37.187.131.50 1 1 14045 20150530001725
+216.246.23.156 1 1 14045 20150509211224
+5.10.68.188 1 1 14045 20150515063711
+178.18.124.109 1 1 14045 20150525171746
+177.70.26.68 1 1 14045 20150509213750
+198.98.181.100 1 1 14045 20150509165947
+66.249.81.227 0 1 32347 
+74.50.21.173 1 1 14045 20150523171956
+87.253.162.5 1 1 14045 20150524084059
+212.227.89.19 1 1 14045 20150525161431
+5.135.187.77 1 1 14045 20150509174718
+76.164.208.154 1 7 198270 20150521040605
+87.106.56.30 1 1 14045 20150514091100
+50.87.207.13 1 1 14045 20150509175959
+195.154.241.109 2 2 28090 20150509045744
+218.30.116.99 0 1 2932 
+85.214.94.252 1 1 14045 20150514083629
+220.181.38.187 0 1 946 
+82.145.217.35 1 59 2800855 20150513080924
+106.120.160.109 1 1 14045 20150529230254
+220.181.38.245 0 1 1223 
+54.235.160.85 1 1 14045 20150531191946
+41.59.31.83 1 1 14045 20150519142035
+67.20.76.128 1 1 14045 20150513072822
+176.62.199.179 1 1 14045 20150514063636
+220.181.108.104 0 1 68253 
+220.181.38.234 0 1 30199 
+194.243.81.177 1 1 14045 20150509181733
+67.20.75.206 1 1 14045 20150515072800
+220.181.38.226 0 2 303586 
+220.181.38.172 0 1 226488 
+220.181.38.178 0 1 126319 
+87.238.162.70 1 1 14045 20150524082935
+203.142.24.226 1 1 14045 20150521182708
+123.125.68.190 0 1 15596 
+85.72.43.206 3 55 3199439 20150520103940
+76.164.208.156 3 10 602730 20150521040653
+27.0.14.56 1 1 14045 20150510005329
+85.25.201.87 1 1 14045 20150524074626
+108.175.159.74 1 1 14045 20150529225046
+220.181.38.182 0 1 68253 
+142.4.218.201 1 1 13897 20150530113319
+80.86.81.72 1 1 14045 20150514064251
+119.147.146.192 1 3 111131 20150518070009
+220.181.38.231 0 1 2940 
+61.135.190.222 1 11 232254 20150502061822
+123.125.67.146 0 1 24541 
+196.22.132.51 1 1 14045 20150511183704
+61.135.190.101 1 1 14045 20150505041850
+123.125.68.173 0 1 1140 
+182.248.150.15 1 1 13897 20150508082956
+220.181.132.218 0 1 3056 
+178.220.225.44 0 1 32347 
+200.233.47.2 1 1 14045 20150514112841
+50.87.99.119 1 1 14045 20150509202124
+220.181.38.149 0 1 66793 
+218.30.116.94 0 1 2394 
+70.63.189.174 1 1 14045 20150529170137
+220.181.38.167 0 1 1223 
+123.125.67.200 0 1 53138 
+5.135.182.230 1 1 14045 20150524081509
+94.23.50.44 1 1 14045 20150513062421
+41.79.148.112 1 1 14045 20150513070816
+5.9.252.140 1 1 14045 20150514044255
+161.69.192.123 1 1 14045 20150509101808
+192.249.115.59 1 1 14045 20150509203235
+41.190.226.80 1 1 14045 20150521175516
+123.125.67.203 0 1 46582 
+77.222.42.145 1 1 14045 20150514062559
+213.188.134.29 1 1 14045 20150512010746
+182.160.160.210 1 1 14045 20150509215452
+123.125.67.205 0 1 12140 
+192.183.79.20 1 1 14045 20150524074813
+123.125.68.167 0 1 936 
+85.186.88.38 1 1 14045 20150525080022
+50.87.9.153 1 1 14045 20150510052115
+108.175.159.126 1 1 14045 20150514220229
+61.135.190.103 3 35 886442 20150529120006
+218.30.116.96 0 1 27786 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 29
+20150501 5 40 2199845 2
+20150502 1 20 816250 1
+20150504 12 22 457247 2
+20150505 7 79 4036789 4
+20150506 15 76 4181598 4
+20150507 56 352 20926709 9
+20150508 3 15 276558 3
+20150509 35 144 6814910 31
+20150510 7 67 3406549 5
+20150511 15 52 374483 10
+20150512 22 177 9667980 12
+20150513 11 79 3159514 11
+20150514 18 18 281491 14
+20150515 7 18 348871 7
+20150516 8 60 3607025 2
+20150517 1 11 232254 1
+20150518 19 126 6499072 4
+20150519 53 108 3999461 4
+20150520 3 55 3199439 1
+20150521 12 55 2788478 10
+20150522 14 199 11477356 3
+20150523 18 139 7862549 10
+20150524 14 100 5065681 9
+20150525 11 22 405051 11
+20150526 10 92 6709415 2
+20150528 1 1 14045 1
+20150529 18 145 8054339 10
+20150530 12 106 6072565 3
+20150531 1 1 14045 1
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 7
+2mn-5mn 4
+15mn-30mn 2
+0s-30s 163
+30s-2mn 10
+30mn-1h 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 24
+/index.php 109 1530905 109 109
+/ 87 1024101 57 40
+/site/industrialProducts 30 800303 8 6
+/assets/fonts/Bitter.ttf 27 661068 1 3
+/assets/fonts/Segoeui.ttf 27 13969368 1 3
+/site/aboutus 20 130245 4 1
+/assets/fonts/Segoeui-Bold.ttf 19 9464356 0 1
+/site 18 210675 1 1
+/site/domesticProducts 13 317984 0 2
+/site/contactus 12 73293 1 6
+/site/allProducts 11 572592 0 5
+/site/otherProducts 11 279390 4 5
+/assets/fonts/Segoeui.eot 3 1552662 0 2
+/assets/fonts/Bitter.eot 3 73992 0 0
+/site/aboutus/ 2 13710 0 0
+/site/otherProducts/ 2 55878 0 1
+/site/contactus/ 2 13326 0 0
+/site/allProducts/ 2 114596 0 1
+/site/domesticProducts/ 2 53034 0 0
+/site/ 2 28090 0 0
+/site/industrialProducts/ 2 55286 0 0
+/assets/fonts/Segoeui-Bold.eot 2 996596 0 0
+/site/sendInquiry 2 28192 0 0
+// 1 14045 1 1
+END_SIDER

@@ -1,0 +1,1343 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202208 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/ssl/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2017                
+POS_TIME 2694                
+POS_VISITOR 23181               
+POS_DAY 40588               
+POS_DOMAIN 3616                
+POS_LOGIN 4548                
+POS_ROBOT 4703                
+POS_WORMS 6185                
+POS_EMAILSENDER 6316                
+POS_EMAILRECEIVER 6459                
+POS_SESSION 41495               
+POS_SIDER 41707               
+POS_FILETYPES 6594                
+POS_DOWNLOADS 6897                
+POS_OS 7018                
+POS_BROWSER 7564                
+POS_SCREENSIZE 11422               
+POS_UNKNOWNREFERER 11496               
+POS_UNKNOWNREFERERBROWSER 12482               
+POS_ORIGIN 13285               
+POS_SEREFERRALS 13429               
+POS_PAGEREFS 13715               
+POS_SEARCHWORDS 14037               
+POS_KEYWORDS 14189               
+POS_MISC 2358                
+POS_ERRORS 14248               
+POS_CLUSTER 4404                
+POS_SIDER_404 14417               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20220901004016 23 5058 3948694924724
+FirstTime 20220801003227
+LastTime 20220831172050
+LastUpdate 20220901165656 23 0 22 0 0
+TotalVisits 913                 
+TotalUnique 411                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 453                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavascriptDisabled 0 0 0
+TotalMisc 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+FlashSupport 0 0 0
+PDFSupport 0 0 0
+RealPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+JavaEnabled 0 0 0
+DirectorSupport 0 0 0
+QuickTimeSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 79 387 22891898 44 125 1513892
+1 63 289 14882027 62 100 452566
+2 116 187 9992784 48 109 2004072
+3 56 185 9575280 50 147 2332251
+4 168 334 12727764 100 167 3275307
+5 179 251 6371135 71 184 968178
+6 122 124 1545289 73 178 4610587
+7 51 56 817219 44 75 1068227
+8 53 91 2960314 96 261 7357779
+9 81 335 20708866 61 168 2295042
+10 72 488 33474869 35 97 2665331
+11 132 979 70278249 53 82 603425
+12 95 370 21460821 62 107 968293
+13 110 659 42398282 45 115 1872612
+14 89 573 35060419 45 93 908089
+15 56 279 17906815 73 184 6412383
+16 95 681 45192143 33 67 1352994
+17 85 288 12944836 27 175 9962583
+18 84 324 19792115 68 265 12446477
+19 63 255 14743083 48 292 13518099
+20 86 360 20595127 57 115 3226281
+21 49 157 9842695 44 110 782182
+22 50 185 11810146 59 180 3229653
+23 111 310 16385636 74 251 8705215
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 48
+us 885 1453 48964225
+ru 523 534 8179054
+tz 256 3586 253159165
+cn 116 212 7489664
+gb 67 201 9684024
+za 55 523 36693889
+ca 38 193 12103222
+in 36 321 23110963
+it 34 34 396987
+ae 14 79 4801224
+mx 13 99 7643713
+fr 12 83 5708904
+hk 11 199 14470363
+ua 8 66 3739860
+si 7 8 33722
+nz 7 137 10772961
+cl 6 6 86307
+id 6 67 4189491
+ke 5 41 2398255
+mu 5 77 6142528
+tr 5 38 2407487
+ie 4 37 2393125
+dk 4 4 12542
+bg 4 39 2395032
+nl 4 4 29333
+ng 0 3 2228
+zm 0 1 225476
+ma 1 1 2274
+co 0 3 367574
+ir 1 3 320599
+bj 1 1 3413
+pk 0 3 449179
+lv 3 69 5137024
+gh 0 1 225476
+ch 2 2 0
+ph 0 1 24541
+pl 1 1 2274
+at 1 1 9063
+md 1 1 0
+hn 1 1 3413
+ao 1 3 142266
+ro 2 2 28769
+km 0 1 108573
+de 1 1 14359
+mv 0 1 129915
+uz 0 1 90915
+se 4 4 13655
+bf 0 1 50786
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 34
+baidu 406 30775794 20220826195820 0
+AhrefsBot/ 304 15383146 20220831075141 0
+bingbot/ 304 9471152 20220831230625 0
+Googlebot/ 263 1496529 20220831223101 0
+bot[\s_+:,\.\;\/\\-] 90 438162 20220831234646 0
+Googlebot\-Image/ 76 278340 20220830030709 0
+bingpreview 69 13260371 20220830232202 0
+Sogou[\x20]web[\x20]spider/ 65 222040 20220819143456 0
+YandexImages/ 56 5211729 20220811032854 0
+360Spider 56 191215 20220830161129 0
+YandexBot/ 52 345705 20220827212154 0
+no_user_agent 47 3132561 20220831051806 0
+SemrushBot/ 43 197398 20220830160944 0
+Go\-http\-client/ 36 41289 20220829002508 0
+Mail\.RU_Bot/ 23 1437939 20220831072642 0
+facebookexternalhit/ 22 2841778 20220821175433 0
+Apache\-HttpClient/ 20 68320 20220817082919 0
+MJ12bot/ 15 51210 20220831044916 0
+link 12 60585 20220816070021 0
+DotBot/ 12 592475 20220811002740 0
+Dalvik/ 11 37546 20220830194501 0
+curl 10 0 20220828014402 0
+BLEXBot/ 9 39434 20220822212244 0
+seek 8 241360 20220810003759 0
+[\s_+:,\.\;\/\\-]bot 7 33747 20220809111851 0
+Applebot/ 6 19431 20220830094825 0
+(firefox/)([0-9]\.|[0-1][0]\.) 3 10239 20220822054526 0
+Python\-urllib/ 2 116775 20220826071830 0
+NutchCVS/ 1 3413 20220818101419 0
+yandex 2 2228 20220809061847 0
+survey 4 57954 20220811024849 0
+Baiduspider/ 6 54408 20220826195807 0
+DuckDuckGo\-Favicons\-Bot/ 4 9054 20220823234454 0
+CFNetwork 1 1114 20220829224429 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 12
+woff2 3 234588 0 0
+png 3001 172057566 0 0
+php 283 81653 0 0
+Unknown 570 7004725 0 0
+txt 1 351998 0 0
+woff 3 9912 0 0
+html 992 13027287 0 0
+js 1145 7851720 0 0
+jpg 1581 175925293 0 0
+ttf 287 95686808 0 0
+css 274 2118947 0 0
+xml 7 7315 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 1
+//wordpress/wp-content/plugins/woocommerce-jetpack/readme.txt 1 0 351998
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 33
+androidmarshmallow 2 2
+win2000 9 0
+macosx8 2 2
+androidkitkat 1 1
+win10 3017 825
+Unknown 367 366
+win8.1 77 76
+macosx 4 4
+android10 953 72
+macosx7 8 7
+macosx13 40 7
+androidnougat 111 40
+macosx9 5 5
+macosx10 17 16
+macosx15 213 174
+androidlollipop 2 0
+ios_iphone 1365 114
+macosx12 12 12
+j2me 1 1
+winme 1 1
+win8 2 2
+macosx11 53 18
+winvista 13 13
+winxp 6 5
+win2003 2 2
+androidpie 7 6
+linux 123 88
+androidoreo 381 30
+win7 290 179
+winnt 9 9
+linuxubuntu 10 10
+android 1039 53
+macosx14 5 5
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 179
+chrome75.0.3770.100 4 4
+chrome100.0.4896.127 2 2
+chrome65.0.3325.181 2 2
+netscape6.2 1 1
+chrome36.0.1985.67 4 4
+chrome74.0.3729.61 1 1
+chrome101.0.4951.67 2 2
+chrome89.0.4389.90 66 6
+chrome103.0.0.0 838 69
+safari15.3 1 0
+chrome83.0.4086.0 24 24
+firefox40.0 1 1
+chrome79.0.3945.79 108 12
+chrome57 6 6
+firefox88.0 21 19
+chrome67.0.3396.62 4 4
+chrome83.0.4103.34 50 50
+arora 1 1
+chrome64.0.3282.39 4 4
+chrome74.0.3729.157 2 2
+chrome101.0.0.0 77 5
+opera53.0.2907.99 2 2
+firefox102.0 1 1
+chrome40.0.2214.111 1 1
+chrome79.0.3945.88 1 1
+chrome83.0.4098.0 16 16
+chrome5.0.375.99 1 1
+safari12.1.2 1 1
+chrome84.0.4147.125 1 1
+msie11.0 59 7
+chrome0.2.149.30 1 1
+chrome80.0.3947.0 2 2
+chrome81.0.4044.129 5 5
+chrome83.0.4096.0 12 12
+chrome70.0.3538.80 1 0
+chrome83.0.4089.0 16 16
+chrome79.0.4101.79 2 2
+chrome90.0.4430.93 12 12
+chrome83.0.4103.14 16 16
+chrome79.0.3945.130 1 1
+chrome86.0.4217.2 2 2
+msie7.0 2 1
+chrome72.0.3597.0 2 2
+chrome87.0.4280.141 75 6
+edge18 2 2
+safari10.1.2 8 8
+chrome42.0.2311.90 3 3
+chrome100.0.4758.11 2 2
+chrome83.0.4102.0 14 14
+chrome68.0.3440.106 4 4
+chrome84.0.4147.105 1 1
+safari 608 45
+android 10 0
+chrome17.0.963.65 8 7
+opera54.0.2952.64 2 2
+msie9.0 16 9
+chrome71.0.3578.98 12 12
+chrome44.0.2403.155 1 1
+chrome66.0.3359.181 5 5
+chrome87.0.4280.88 1 1
+firefox67.0 2 2
+chrome81.0.4044.138 1 1
+chrome103.0.5060.129 221 17
+chrome67.0.3396.87 2 2
+chrome88.0.4324.96 38 4
+firefox47.0 6 6
+firefox33.0 1 1
+chrome94.0.4606.61 4 2
+msie11 1 1
+safari13.1.2 37 4
+chrome15.0.861.0 1 1
+chrome80.0.3987.132 3 3
+ibrowse 1 1
+chrome95.0.4638.54 1 1
+chrome99.0.4844.82 4 4
+firefox66.0 1 1
+safari14.1.2 109 6
+opera54.0.2952.51 2 2
+chrome39.0.2171.95 3 2
+firefox68.0 3 3
+firefox59.0 1 1
+chrome91.0.4472.124 4 3
+firefox63.0.3 1 1
+chrome96.0.4664.45 37 4
+chrome83.0.4103.0 16 16
+firefox31.0 6 6
+safari5.0 1 1
+chrome52.0.1138.98 1 1
+chrome64.0.3282.140 1 1
+chrome86.0.4240.185 310 20
+firefox85.0 4 4
+chrome102.0.5005.63 130 5
+chrome15.0.872.0 1 1
+netscape5.0 1 1
+msie8.0 13 13
+edge13 64 64
+chrome78.0.3904.108 13 13
+safari10.1.1 2 2
+chrome91.0.4472.114 52 15
+safari16.0 1 0
+chrome10.0.648.82 8 7
+iphone 271 14
+chrome99.0.4844.88 148 9
+opera69.0.3686.7 4 4
+chrome79.0 12 12
+Unknown 356 355
+chrome27.0.1453.93 1 1
+chrome65.0.3325.183 8 8
+chrome63.0.3239.132 2 0
+chrome103.0.5060.71 1 0
+chrome26.0.1410.65 1 1
+chrome78.0.3904.70 1 0
+chrome80.0.3987.149 7 7
+safari15.6 184 16
+chrome51.0.2704.84 1 1
+chrome41.0.2225.0 13 13
+chrome94.0.4606.85 130 3
+chrome70.0.3538.102 14 14
+chrome102.0.0.0 110 7
+chrome83.0.4093.3 30 30
+chrome96.0.4664.110 155 155
+chrome83.0.4103.24 38 38
+chrome74.0.3729.169 6 6
+chrome83.0.4103.97 61 61
+chrome81.0.4044.92 1 1
+chrome40.0.2214.93 13 13
+opera89.0.4447.51 2 2
+chrome83.0.4103.106 199 18
+edge16 2 1
+chrome89.0.4389.114 8 8
+safari15.5 41 5
+msie5.01 9 0
+chrome63.0.3239.26 14 14
+chrome57.0.2987.132 3 3
+chrome41.0.2227.1 13 13
+chrome104.0.5112.102 91 6
+chrome104.0.5112.97 1 0
+firefox89.0 4 3
+chrome96.0.4664.104 40 4
+chrome76.0.3809.71 180 20
+chrome60.0.3112.90 8 8
+mozilla 17 13
+chrome6.0.454.0 1 1
+chrome83.0.4100.3 12 12
+chrome104.0.5112.81 66 5
+chrome91.0.4472.77 130 28
+firefox35.0 1 1
+chrome103.0.5060.134 255 21
+chrome84.0.4147.89 1 1
+chrome59.0.3071.125 105 35
+firefox58.0 3 3
+chrome35.0.1916.47 3 3
+firefox69.0 1 1
+chrome62.0.3202.94 3 3
+chrome60.0.3112.107 2 2
+opera52.0.2871.99 4 4
+chrome67.0.3381.1 4 4
+safari13.4.1 1 1
+chrome83.0.4087.0 12 12
+safari11.0 48 12
+chrome90.0.4430.85 11 11
+chrome83.0.4099.2 18 18
+chrome83.0.4103.61 227 197
+firefox49.0 1 1
+safari15.1 1 1
+chrome83.0.4103.44 10 10
+chrome104.0.0.0 1548 124
+chrome73.0.3683.75 1 1
+firefox65.0 4 4
+safari15.2 99 13
+chrome47.0.2526.106 10 10
+chrome80.0.3987.99 59 6
+chrome90.0.4430.72 17 17
+chrome64.0.3282.186 2 2
+chrome80.0.3987.116 1 1
+wap 1 1
+firefox103.0 26 4
+chrome88.0.4324.181 2 0
+chrome80.0.3987.122 1 1
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 14
+python-requests/2.27.1 20220823013729
+IDG/EU_(http://spaziodati.eu/) 20220803110654
+WhatsApp/2.22.17.76_A 20220822130708
+WordPress/6.0.2;_https://kailimited.co.tz/wordpress 20220831061627
+WordPress/6.0.1;_https://kailimited.co.tz/wordpress 20220831051759
+Mozilla/5.0_(compatible;_Domains_Project/1.3.7;__https://domainsproject.org) 20220818045233
+Softaculous 20220830024410
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20220829002506
+python-requests/2.28.1 20220829150020
+ALittle_Client 20220804064244
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20220818021646
+httpunit/1.5 20220828171516
+python-requests/2.26.0 20220811103218
+\\\ 20220811075623
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 12
+\\\ 20220811075623
+python-requests/2.26.0 20220811103218
+httpunit/1.5 20220828171516
+Expanse,_a_Palo_Alto_Networks_company,_searches_across_the_global_IPv4_space_multiple_times_per_day_to_identify_customers&#39;_presences_on_the_Internet._If_you_would_like_to_be_excluded_from_our_scans,_please_send_IP_addresses/domains_to:_scaninfo@paloaltonetworks.com 20220818021646
+ALittle_Client 20220804064244
+python-requests/2.28.1 20220829150020
+Softaculous 20220830024410
+WordPress/6.0.2;_https://kailimited.co.tz/wordpress 20220831061627
+WordPress/6.0.1;_https://kailimited.co.tz/wordpress 20220831051759
+WhatsApp/2.22.17.76_A 20220822130708
+python-requests/2.27.1 20220823013729
+IDG/EU_(http://spaziodati.eu/) 20220803110654
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 534 609
+From1 4 4
+From2 56 92
+From3 17 18
+From4 1534 7424
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 7
+www_google_com 44 72
+www_bing_com 6 6
+www_google_co_in 0 2
+images_search_yahoo_com 0 1
+www_google_com_hk 4 4
+www_google_ru 0 5
+duckduckgo 2 2
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 5
+http://67.225.129.56:80 8 8
+http://mail.kailimited.co.tz 4 4
+https://l.instagram.com 4 4
+http://m.facebook.com 1 1
+http://tendata.mailsou.com/crawl/searchResult_card.asp 0 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 7
+403 7 150893
+404 1234 5267091
+500 10 28390
+301 118 10767
+206 27 946813
+400 1 1179
+503 1 1944
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 251
+/wordpress/wp-content/plugins/ulisting/readme.txt 1 -
+/wp-craft-report.php 1 -
+/.git/config 19 -
+/media-admin.phpups.php 1 -
+/catalog/view/javascript/common.js 3 -
+/skin/adminhtml/default/default/boxes.css 3 -
+/wp-content/plugins/simple-ads-manager/css/jslider.round.plastic.css 1 -
+/ads.txt 3 http://kailimited.co.tz/ads.txt
+//wordpress//wp-login.php 1 https://kailimited.co.tz//wordpress//wp-login.php
+/wikiindex.php 1 -
+/assets/plugins/jquery-file-upload/server/php/ 1 -
+/wordpress/wp-content/plugins/iwp-client/readme.txt 1 -
+/dev 6 -
+/ABOUT 1 -
+/asfewfefs.php 1 -
+/magento_version 3 -
+/wordpress/wp-content/plugins/wp-automatic/css/wp-automatic.css 1 -
+/admin 3 -
+/wordpress/wp-content/plugins/wp-pinterest-automatic/changelog 1 -
+/js/js.js 3 -
+/wordpress/wp-content/plugins/mstore-api/readme.txt 1 -
+/wordpress/wp-content/plugins/woocommerce-upload-files/js/wcuf-admin-menu.js 1 -
+/js/site.js 3 -
+/web.php 1 -
+/js/varien/js.js 4 -
+/login.html 23 http://www.kailimited.co.tz/
+/sites/default/files/ups.phpups.php 1 -
+/wordpress/wp-content/plugins/capabilities-pro/readme.txt 1 -
+/upload.php 1 -
+/new 6 -
+/cms 6 -
+/1660781498459442753 1 -
+/un.php 1 -
+/cache/ups.phpups.php 1 -
+/core/misc/drupal.js 3 -
+/alfacgiapi/perl.alfa 4 www.google.com
+/1659854242202823463 1 -
+/wp-content/plugins/fluid_forms/file-upload/server/php/index.php 1 -
+//wordpress/wp-admin/admin-ajax.php 1 -
+/slicemap.php 1 -
+/wordpress/wp-content/plugins/vc-tabs/readme.txt 1 -
+/.aws.yml 1 -
+/assets/colors/index3.php 1 -
+/wordpress/wp-content/plugins/wp-time-capsule/readme.txt 1 -
+/wp-content/themes/CCc.php 1 bing.com
+/.env 10 -
+/wordpress/wp-content/plugins/superstorefinder-wp/css/ssf-wp-admin.css 1 -
+/assets/global/plugins/jquery-file-upload/server/php/ 1 -
+/blog 6 -
+/wp-blog-post.php 1 -
+/js/lib/flex.js 3 -
+/a/j/volusion.js 3 -
+/data/admin/allowurl.txt 8 -
+/upl.php 1 -
+/cache/index3.php 2 -
+/static/apkloading.png 2 -
+/Catalog 1 -
+/votes.php 1 -
+/a 1 -
+/defaul1.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/content/upload.php 1 -
+//wp-includes/wlwmanifest.xml 7 -
+/assets/global/plugins/jQuery-File-Upload/server/php/ 1 -
+/windex.php 1 -
+/wp-mail.php 1 -
+/cache/accesson1.php 1 -
+/wordpress/wp-content/plugins/advanced-import/readme.txt 1 -
+/order/catalog/view/theme/default/stylesheet/stylesheet.css 3 -
+/sitemap.txt 62 -
+/shopping_cart.html 5 -
+/sitemap 62 -
+/assets/js/jquery.touchswipe.min.js 2 -
+/js/mage/adminhtml/product.js 3 -
+/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application 1 -
+/wordpress/wp-content/plugins/nd-learning/readme.txt 1 -
+/phpmyadmin/index.php 1 -
+/s_ne.php 1 -
+/js/prototype/validation.js 3 -
+/owa/auth/logon.aspx 6 -
+/get.php 1 -
+/checkout.html 6 -
+/plugins/jquery-file-upload/server/php/ 1 -
+/wp-stream.php 1 -
+/misc/drupal.js 6 -
+/defau1t.php 1 -
+/.DS_Store 1 -
+/wp-includes/customize/class-wp-customize-nav-menu.php 1 bing.com
+/_profiler/phpinfo 1 -
+/assets/js/file-uploader/server/php/index.php 1 -
+/cgi-bin/menu_settings.php 2 -
+/wp-option.php 1 -
+/ckeditor/kcfinder/upload.php 1 -
+/img/browser.png 1 -
+/images/wlw/wp-icon.png 3 -
+/template/admin/assets/img/logo2.png 3 -
+/assets/js/jquery.caroufredsel-6.2.0-packed.js 2 -
+/ups.php 3 -
+/admin/kcfinder/upload.php 1 -
+/wp/wp-login.php 1 http://kailimited.co.tz
+/outcms.php 1 -
+/nin.php 2 -
+/js/mage/cookies.js 3 -
+/INSTALL.txt 3 -
+/wordpress/wp-content/plugins/masterstudy-lms-learning-management-system/readme.txt 1 -
+/wordpress/wp-content/plugins/image-hover-effects-ultimate/readme.txt 1 -
+/assets/file-uploader/server/php/index.php 1 -
+/js/mage/adminhtml/sales.js 3 -
+/wordpress/wp-login.php 55 https://kailimited.co.tz/wordpress
+/load.php 1 -
+/server-status 1 -
+/wordpress/wp-content/uploads/woocommerce_uploads/ 2 https://kailimited.co.tz/wordpress/wp-content/uploads/woocommerce_uploads/
+/wp-clearline.php 1 -
+/assets/images/get.php 2 -
+/robots.txt 477 -
+/wordpress/ 3 -
+/js/mage/translate_inline.js 3 -
+/th3_alpha.php 1 -
+/js/locale.js 3 -
+/assets/images/ups.php 2 -
+/ckeditor/plugins/kcfinder/upload.php 1 -
+/defau11.php 1 -
+/public/assets/file-uploader/server/php/index.php 1 -
+/js/eccube.legacy.js 3 -
+/plugins/filemanager/php/connector.minimal.php 1 -
+/js/css.js 3 -
+/.well-known/traffic-advice 1 -
+/js/kcfinder/upload.php 1 -
+/assets/js/selectbox.js 2 -
+/assets/plugins/jquery-fileupload/server/php/ 1 -
+/admin/assets/plugins/jQuery-File-Upload/server/php/ 1 -
+/wordpress/wp-content/plugins/mapsvg/gm_download.php 1 -
+/accesson.php 1 -
+/config.json 1 -
+/1661579079058066771 1 -
+/2index.php 1 -
+/wp-blockdown.php 1 -
+/telescope/requests 1 -
+/infodat.php 1 -
+/humans.txt 3 http://kailimited.co.tz/humans.txt
+/wp-22.php 1 -
+/wpconfig.bak.php 1 -
+/modules/mod_ariimageslidersa/get.php 1 -
+/old 6 -
+//web/wp-includes/wlwmanifest.xml 7 -
+/s_e.php 3 -
+/simple.php 2 -
+/README.md 3 -
+//blog/wp-includes/wlwmanifest.xml 7 -
+/js/eccube.js 3 -
+/test 6 -
+/RELEASE_NOTES.txt 3 -
+/assets/images/1.php 1 -
+/old-index.php 1 -
+/ALFA_DATA/alfacgiapi/bash.alfa 1 -
+/assets/images/go.php 2 -
+/themes/Frontend/Responsive/frontend/_public/src/fonts/shopware.woff2 3 -
+/wordpress/wp-content/plugins/dzs-zoomsounds/admin/admin.css 1 -
+/images/1ndex.php 1 -
+/Temp/html/images/ga.png 1 -
+/wordpress/wp-content/plugins/e-signature/page-template/default/style.css 1 -
+/js/win_op.js 3 -
+/admin/index.php 1 -
+/plugins/kcfinder/upload.php 1 -
+/phpinf.php 1 -
+/user_data/css/common.css 3 -
+/wordpress/wp-content/plugins/wp-user-extra-fields/js/wpuef-configurator.js 1 -
+/wordpress/wp-content/plugins/wp-automatic/changelog 1 -
+/FR 1 -
+/ALFA_DATA/alfacgiapi/perl.alfa 6 www.google.com
+/.well-known/acme-challenge/menu_settings.php 2 -
+/zixjyrxf.php 1 www.google.com
+/wordpress/wp-content/plugins/shortcode-addons/readme.txt 1 -
+/feed/ 3 -
+/assets/images/accesson.php 2 -
+/wordpress/wp-content/plugins/ait-csv-import-export/changelog.txt 1 -
+/css/m-vip.css 1 -
+/assets/kcfinder/upload.php 1 -
+/wp-supports.php 1 -
+/wordpress/wp-content/plugins/angwp/__%20UPDATES.txt 1 -
+/js/mage/adminhtml/tools.js 3 -
+/css/album.css 2 -
+/wordpress/wp-content/plugins/capability-manager-enhanced/readme.txt 1 -
+/upload/server/php-directory/index.php 1 -
+/admin/assets/file-uploader/server/php/index.php 1 -
+/info.php 1 -
+/CHANGELOG.txt 3 -
+/components/com_tags/views/tag/tmpl/framework.php 1 -
+/about.php 2 -
+/static/admin/css/base.css 3 -
+/main 6 -
+/wp-content/plugins/formcraft/file-upload/server/php/index.php 1 -
+/assets/js/jpages.min.js 1 -
+/assets/plugins/file-uploader/server/php/index.php 1 -
+/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php 1 -
+/blue.php 1 -
+/ALFA_DATA/alfacgiapi/py.alfa 1 -
+/product_page.html 5 -
+/admin/ 4 -
+/credentials.php 1 -
+/wp-content/plugins/formcraft/file-upload/server/php/upload.php 1 -
+/wp-slicemap.php 1 -
+/login.action 1 -
+/local.php 1 -
+/smtphec.php 1 -
+/upload/server/php-files/index.php 2 -
+/wordpress/wp-content/plugins/superlogoshowcase-wp/css/sls-wp-admin.css 1 -
+/d2.php 1 -
+/wp-coments.php 2 -
+/webdata.php 1 -
+/wp-content/ 1 -
+/assets/images/utility.php 1 -
+/administrator/manifests/files/joomla.xml 3 -
+/wordpress/wp-content/plugins/mapsvg-lite-interactive-vector-maps/gm_download.php 1 -
+/wp-includes/wlwmanifest.xml 3 -
+/wp-content/themes/un.php 1 bing.com
+/wp 6 -
+/static/appstore2/img/0df0c_0_600_411.jpg 1 -
+/wp-content/plugins/apikey/apikey.php 2 -
+/assets/jquery-file-upload/server/php/ 1 -
+/wp-content/alfacgiapi/perl.alfa 2 www.google.com
+/doc.php 1 -
+/misc/druplicon.png 3 -
+/wp-admin 3 -
+/file-uploader/server/php/index.php 1 -
+/wordpress/wp-content/plugins/emails-verification-for-woocommerce/readme.txt 1 -
+/wp-blockup.php 1 -
+/wp-login.php 60 http://mail.kailimited.co.tz/wp-login.php
+/wp-content/ALFA_DATA/alfacgiapi/perl.alfa 2 www.google.com
+/admin/upload.php 1 -
+/accesson1.php 1 -
+/kcfinder/upload.php 1 -
+/core/CHANGELOG.txt 3 -
+/img/0df0c_0_600_411.jpg 1 -
+/wordpress/wp-content/plugins/themegrill-demo-importer/readme.txt 1 -
+/wpecho.php 1 -
+/wp-plain.php 3 -
+/.index.env 1 -
+/wordpress/wp-content/plugins/wp-file-manager/readme.txt 1 -
+/assets/plugin/kcfinder/upload.php 1 -
+/catalog/view/theme/default/stylesheet/stylesheet.css 3 -
+/upload_index.php 1 -
+/wp-commentin.php 3 -
+/assets/plugins/jQuery-File-Upload/server/php/ 1 -
+/e/data/js/ajax.js 8 -
+/vafmkcvq.php 3 www.google.com
+/phpinfo.html 1 -
+/admin/assets/plugins/jquery-file-upload/server/php/ 1 -
+/js/navi.js 3 -
+/wordpress/wp-content/plugins/super-interactive-maps/css/sim-wp-admin.css 1 -
+/blog/wp-login.php 1 http://kailimited.co.tz
+/stats.php 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 453
+67.225.129.56 342 342 5937904 20220831061627
+46.161.11.189 244 244 3509892 20220810192241
+46.161.11.208 158 158 2272700 20220827191110
+46.161.11.227 70 70 1006915 20220831120036
+164.132.202.72 20 20 287912 20220831172050
+209.141.36.112 17 17 58021 20220824053351
+14.120.119.14 16 16 239576 20220831112632
+115.201.202.207 16 16 239576 20220826062108
+105.8.7.61 16 144 9433832 20220817001152
+113.116.146.66 16 16 239576 20220829134919
+143.110.180.98 16 16 67775 20220829043134
+113.103.0.160 16 16 239576 20220829065836
+209.141.41.193 16 16 54608 20220829170726
+209.141.36.231 15 15 51195 20220829050935
+144.91.120.53 14 48 2432578 20220828170718
+88.99.161.50 14 14 40768 20220809130302
+205.185.122.184 13 13 44369 20220829140844
+41.222.57.28 13 135 9738886 20220817190754
+104.243.34.209 13 13 1112423 20220828170020
+198.199.81.170 13 13 44569 20220801204829
+189.250.33.98 13 99 7643713 20220826074020
+205.185.116.25 13 13 44369 20220828160606
+159.203.108.168 13 13 44559 20220813125437
+209.141.51.222 13 13 44369 20220829051507
+159.223.72.12 12 12 93069 20220828134348
+1.192.192.6 1 1 3413 20220811174827
+104.28.210.57 3 3 10239 20220825100533
+212.39.89.118 4 39 2395032 20220828164411
+197.250.227.144 5 69 5226540 20220815165809
+41.222.89.116 11 171 13159353 20220818112243
+205.185.121.69 11 11 37543 20220829140627
+41.59.55.130 1 1 3416 20220817111233
+103.172.116.41 1 1 3413 20220818062844
+41.222.181.180 0 7 325719 
+66.249.93.193 4 9 1054858 20220824113328
+41.222.181.209 4 39 2395035 20220818131421
+196.249.97.31 5 77 6142528 20220823190415
+66.249.93.157 3 8 1062787 20220821182048
+41.59.51.195 1 1 3416 20220813092718
+54.214.113.213 1 1 3413 20220819232451
+66.249.93.198 2 2 29666 20220825133021
+223.189.18.213 0 1 180929 
+18.237.219.97 2 2 6826 20220803232235
+194.223.160.140 5 37 2293314 20220830043421
+41.59.51.157 7 134 10770264 20220822104522
+194.36.97.105 1 1 2274 20220827052939
+217.29.140.90 1 1 5288 20220822190939
+76.72.172.171 1 1 14359 20220823005123
+41.222.180.170 0 2 279134 
+154.183.71.11 1 1 0 20220816223220
+122.60.47.56 7 137 10772961 20220817113832
+63.34.179.201 3 3 8044 20220804191539
+82.193.104.168 1 1 0 20220818045233
+205.210.31.148 1 1 14359 20220806121225
+120.92.72.99 0 1 33622 
+205.210.31.24 1 1 14507 20220817063637
+120.92.72.116 1 2 5313 20220827051419
+208.100.26.233 3 3 10247 20220826211810
+212.99.44.81 1 1 3413 20220829210159
+197.186.9.4 4 38 2393918 20220801232352
+196.249.103.52 6 59 3723336 20220811160038
+54.39.29.64 4 4 57538 20220830235500
+41.220.142.213 6 44 2405732 20220824103505
+52.41.189.60 1 1 3413 20220829000830
+197.250.96.241 3 66 4723552 20220829160029
+66.249.93.196 0 1 15917 
+120.92.72.96 0 1 5731 
+27.115.124.34 1 1 3416 20220829204800
+160.155.222.7 2 2 6826 20220828171516
+50.112.72.140 1 1 3413 20220802232536
+185.27.99.129 1 1 3413 20220820084039
+50.7.61.2 1 1 3413 20220822104844
+165.57.80.130 0 1 225476 
+40.71.74.14 4 4 31023 20220821232304
+93.159.230.89 3 3 10239 20220817170023
+197.250.198.2 6 72 5233744 20220822110833
+41.222.179.26 12 125 5399275 20220825160356
+41.73.197.195 0 5 684890 
+197.250.100.131 6 109 8975952 20220803213014
+51.81.167.146 1 1 14359 20220818045254
+1.192.195.11 1 1 3413 20220811175028
+34.212.208.129 1 1 3413 20220826234522
+54.184.175.130 1 1 3413 20220813234057
+66.102.9.89 2 9 584380 20220825133101
+41.59.51.182 1 1 3416 20220824110354
+52.35.78.150 1 1 3413 20220819231348
+66.102.9.88 0 8 44090 
+197.250.197.243 5 71 5228447 20220814053133
+198.235.24.14 1 1 14507 20220807005957
+66.249.93.195 1 6 538195 20220824113327
+209.127.17.150 1 1 3413 20220827052937
+69.164.220.126 8 8 36042 20220809144420
+198.235.24.17 1 1 14359 20220809124523
+18.236.109.7 1 1 3413 20220802232511
+41.59.112.125 9 138 9955467 20220821182137
+78.135.107.79 1 1 14359 20220830223631
+41.59.51.41 1 1 3416 20220818081717
+221.7.104.138 1 27 1345530 20220813001914
+18.188.209.74 7 44 280081 20220817012525
+197.234.223.247 1 1 3413 20220825185723
+8.142.80.115 1 1 3413 20220813200804
+54.149.197.109 2 2 6826 20220812004045
+113.207.6.244 0 1 71783 
+107.150.63.98 2 2 6832 20220812152647
+197.186.5.180 2 2 8701 20220808095403
+103.66.208.173 5 41 2398260 20220809193235
+46.101.150.34 1 1 0 20220811054330
+46.105.32.156 1 1 9063 20220828140354
+35.88.225.141 1 1 3413 20220829000900
+181.214.173.55 2 2 28769 20220812175120
+65.154.226.220 10 94 4930028 20220825045040
+38.77.197.173 1 1 9063 20220818143531
+197.250.228.193 0 1 105886 
+185.181.60.39 1 1 3413 20220815085209
+51.254.49.97 1 1 14359 20220820000100
+3.144.78.184 4 4 13658 20220825015218
+31.13.115.18 1 11 1049657 20220824013548
+79.104.53.14 1 1 3413 20220818045651
+66.249.93.90 6 11 1598524 20220821182016
+18.223.15.139 2 2 28718 20220812044715
+14.199.160.60 1 29 1808351 20220809035542
+208.100.26.244 3 3 10249 20220826211810
+197.186.3.171 4 51 3246232 20220821120534
+41.59.55.183 1 2 4530 20220811114332
+197.186.3.202 6 72 5233735 20220811101741
+191.101.31.159 2 2 28769 20220824024456
+41.59.55.186 5 69 4731838 20220831104149
+197.250.100.139 5 105 8924400 20220807225822
+212.102.33.49 2 2 5692 20220825181231
+185.39.144.147 1 1 3416 20220822032007
+34.219.119.164 1 1 3413 20220819231459
+31.13.115.12 2 13 833363 20220824013547
+144.168.227.216 1 1 3413 20220816062518
+203.122.23.75 4 37 2393125 20220817104856
+152.89.196.13 1 1 0 20220811135247
+193.186.4.116 1 1 2274 20220828221328
+8.142.165.189 1 1 3413 20220807120117
+20.193.153.103 4 4 31023 20220829214414
+188.165.87.107 1 1 14359 20220819233534
+35.90.182.97 1 1 3413 20220813233829
+5.188.62.21 3 3 10239 20220823024209
+41.222.179.24 1 13 89171 20220811141947
+41.220.139.188 4 40 2395981 20220817170210
+197.250.96.168 4 25 1205933 20220824113331
+35.208.69.188 1 1 3413 20220830054127
+35.87.23.179 1 1 3413 20220803232323
+198.235.24.151 1 1 14359 20220816062810
+195.181.170.229 4 4 12542 20220807121256
+196.249.99.223 6 66 5241041 20220814162102
+18.236.215.89 2 2 6826 20220812004022
+20.125.129.155 1 2 524375 20220814060917
+128.59.240.63 8 8 36021 20220826071828
+197.186.5.120 2 68 4188455 20220822130640
+209.141.55.120 10 10 34130 20220828080550
+54.186.91.194 1 1 3413 20220812004020
+5.188.62.140 1 1 3413 20220807195954
+35.90.220.255 1 1 3413 20220818232959
+80.87.195.117 0 9 935901 
+51.254.199.11 4 4 13652 20220825064900
+18.236.230.130 1 1 3413 20220820233524
+213.230.80.211 0 1 90915 
+66.249.93.155 0 5 20288 
+23.231.14.49 1 1 2274 20220816053155
+205.210.31.153 1 1 14507 20220817070615
+52.12.208.209 1 1 3413 20220818232958
+198.235.24.13 1 1 14507 20220808111433
+154.160.5.56 0 1 50786 
+34.220.255.189 1 1 3413 20220829001507
+27.115.124.33 1 1 3416 20220829204756
+195.88.138.84 3 61 3682322 20220828132610
+162.142.125.211 2 2 6832 20220829002506
+35.89.247.213 1 1 3413 20220820233535
+5.188.62.174 1 1 3413 20220815081231
+94.181.152.192 1 1 14507 20220809184107
+173.212.231.5 1 1 0 20220804072955
+34.220.204.154 1 1 3413 20220819231802
+35.90.143.76 1 1 3413 20220822235215
+52.43.242.174 1 1 3413 20220825232811
+51.13.170.30 2 2 28866 20220819013657
+5.101.150.198 4 4 57806 20220831140508
+54.218.145.34 1 1 3413 20220818233937
+42.236.17.124 4 16 1129160 20220802135730
+84.17.47.15 2 2 28769 20220826234339
+45.252.189.68 1 1 2274 20220816033819
+106.114.172.194 1 1 14507 20220809022047
+208.100.26.243 7 7 23901 20220825163036
+197.186.6.152 3 99 8756563 20220804165805
+205.185.116.89 9 9 30717 20220829171007
+155.12.74.42 0 1 50786 
+5.161.132.202 1 1 3413 20220826164516
+65.154.226.169 4 36 2392011 20220818172936
+208.100.26.249 3 3 10246 20220822124459
+198.235.24.147 1 1 14507 20220810104649
+37.19.217.237 2 2 28769 20220816054427
+197.186.3.42 1 1 2274 20220811053134
+102.89.46.115 1 1 2274 20220809184135
+207.46.13.120 0 2 34789 
+88.243.67.113 4 37 2393128 20220826113949
+41.222.181.215 5 223 18356780 20220828144326
+41.59.55.28 4 36 2392014 20220810094516
+41.138.104.230 0 1 50786 
+89.144.134.8 0 2 317186 
+197.250.101.139 0 1 108573 
+194.38.20.161 1 1 14359 20220804064244
+113.31.104.86 3 3 10242 20220825101825
+54.203.59.169 1 1 3413 20220815234741
+223.196.198.46 0 1 50786 
+35.88.23.49 1 1 3413 20220818233747
+66.102.9.93 3 5 567054 20220825133101
+52.48.159.251 1 1 3413 20220803110654
+58.214.35.170 8 8 30371 20220809092558
+46.161.11.182 10 10 143845 20220815223420
+198.235.24.15 1 1 14359 20220816203241
+190.60.199.98 0 3 367574 
+66.249.93.153 3 7 113157 20220821182048
+66.249.93.194 1 2 517632 20220825133021
+205.210.31.133 2 2 29051 20220815194021
+1.192.195.5 1 1 3416 20220824221458
+76.236.30.200 1 1 3413 20220811075623
+39.103.168.88 2 2 3413 20220813121850
+34.222.213.60 1 1 3413 20220819232138
+197.186.1.200 8 199 16305291 20220819160223
+197.250.96.124 7 194 15372571 20220825133341
+34.210.174.33 1 1 3413 20220822235213
+5.30.32.132 4 36 2392011 20220803095350
+24.244.66.19 6 102 7932813 20220801013454
+103.127.158.166 4 4 13660 20220819010854
+207.46.13.7 0 2 1984 
+95.153.90.99 1 1 0 20220819122645
+158.115.228.91 3 4 10214 20220826075812
+162.243.4.24 1 1 3416 20220814110017
+167.248.133.117 2 2 6826 20220825005439
+208.100.26.235 2 2 6826 20220831033225
+185.246.154.221 1 1 3413 20220812103550
+173.212.236.106 2 2 0 20220823015304
+197.184.176.51 7 8 33722 20220824190648
+184.94.240.88 3 3 107854 20220829145117
+197.250.227.80 4 39 2395032 20220817205246
+103.205.232.87 0 1 50786 
+52.24.152.61 1 1 3413 20220812004029
+197.186.6.250 2 2 10467 20220809113700
+42.236.12.254 4 16 1129163 20220803163703
+188.162.0.130 1 1 0 20220815144720
+120.92.72.144 0 1 14167 
+66.249.93.88 1 2 523562 20220821182016
+209.141.34.187 11 11 37543 20220825051428
+165.22.45.9 1 1 3413 20220826231305
+176.53.217.56 1 2 4527 20220818210126
+119.160.97.137 0 3 449179 
+197.210.54.127 0 1 1114 
+52.39.181.80 1 1 3413 20220819232647
+51.159.36.128 1 1 3413 20220816215745
+196.200.236.58 5 77 6142528 20220818113625
+185.225.73.129 1 1 3416 20220823013729
+197.186.9.190 2 3 6719 20220822151634
+54.245.48.180 1 1 3413 20220813233808
+106.111.183.189 1 1 3413 20220823200256
+35.92.12.209 1 1 3413 20220820233606
+197.250.15.14 11 136 10328551 20220805104503
+66.249.93.86 2 10 70093 20220821182016
+18.223.136.232 1 1 14359 20220803201055
+162.253.131.132 3 3 10291 20220824143909
+65.108.12.57 3 3 43077 20220826045346
+120.92.72.50 1 1 3413 20220827051417
+54.184.255.118 2 2 6826 20220829001920
+34.223.225.77 1 1 3413 20220826234507
+197.186.7.66 2 2 8447 20220809113848
+20.84.144.98 5 5 37275 20220821224754
+209.141.49.169 10 10 34130 20220829051038
+46.161.11.6 1 1 42315 20220818101046
+197.186.9.186 1 1 5288 20220822130708
+54.212.247.53 1 1 3413 20220807231505
+209.127.28.253 1 1 3413 20220816033816
+106.115.107.16 0 1 161031 
+197.186.6.219 2 65 5539681 20220808095836
+77.74.177.119 2 2 6826 20220818020121
+172.98.185.197 3 4 10214 20220805060932
+197.186.9.144 1 33 2834529 20220801232418
+199.244.88.230 1 1 3413 20220819010707
+8.31.2.47 5 5 17065 20220812045033
+208.100.26.246 6 6 20489 20220811134326
+52.40.227.190 1 1 3413 20220802232213
+5.44.174.110 2 2 28769 20220806093455
+154.160.27.58 0 1 91480 
+54.188.205.127 1 1 3413 20220822235240
+52.25.100.104 1 1 3413 20220829000912
+195.178.120.37 7 8 33722 20220831045244
+205.210.31.161 1 1 14507 20220815191905
+23.105.110.208 4 4 12533 20220824020525
+14.199.110.106 4 37 2393128 20220809032435
+81.68.184.143 2 2 14974 20220820233312
+212.102.33.46 2 2 5692 20220826203658
+34.220.161.82 1 1 3413 20220825232742
+52.12.92.184 1 1 3413 20220819232551
+197.210.55.88 0 1 1114 
+208.100.26.237 3 3 10242 20220822124459
+37.19.217.195 2 2 28769 20220805060508
+59.153.103.247 4 131 10263197 20220807001449
+52.43.117.139 1 1 3413 20220807231112
+34.78.6.216 1 1 3413 20220829150020
+35.90.170.205 1 1 3413 20220825232803
+175.176.76.250 0 1 24541 
+194.36.96.111 1 1 2274 20220816062520
+13.68.196.159 4 4 31023 20220813144459
+27.115.124.5 3 3 10245 20220829204759
+198.235.24.139 1 1 14507 20220802015758
+172.102.209.22 3 4 10214 20220819010434
+157.55.39.35 0 1 1220 
+212.102.33.43 2 2 5692 20220806085829
+54.218.73.8 1 1 3413 20220826234453
+216.24.213.87 2 2 28769 20220819215621
+109.169.85.38 10 44 2404157 20220827084443
+34.218.252.107 1 1 3413 20220829001727
+35.91.153.158 1 1 3413 20220807231425
+197.186.1.112 0 1 76792 
+65.21.206.44 1 1 5179 20220823133447
+41.222.179.252 1 1 3416 20220826234232
+198.235.24.28 1 1 14507 20220816120631
+58.152.191.20 1 1 3413 20220805104515
+172.94.23.221 4 4 11374 20220808193716
+205.210.31.130 1 1 14507 20220807013414
+205.210.31.147 1 1 14507 20220806233839
+109.167.158.74 2 2 28769 20220816091809
+176.113.42.43 1 2 4527 20220819210142
+84.17.60.175 2 2 28769 20220804033606
+173.249.58.188 1 1 0 20220808231151
+64.135.127.68 1 1 14359 20220810112256
+205.210.31.6 1 1 14544 20220816182135
+157.55.39.126 0 1 5731 
+101.33.33.201 1 1 3416 20220819050318
+35.88.77.199 1 1 3413 20220807231138
+162.39.190.166 3 74 5741638 20220818021447
+24.114.109.250 3 62 3801492 20220830040820
+5.188.62.26 1 1 3413 20220805003212
+185.181.61.24 2 2 6826 20220824042831
+162.142.125.221 2 2 6832 20220827230503
+65.21.206.43 1 1 5034 20220819223424
+34.219.16.20 1 1 3413 20220827051108
+41.222.181.210 12 104 3205547 20220829144210
+139.162.39.160 1 1 14359 20220818045256
+196.249.98.218 5 77 6142528 20220812110404
+66.102.9.90 3 5 553873 20220825133021
+154.0.155.112 4 68 4729954 20220822133050
+84.17.60.7 2 2 28769 20220824055924
+197.186.5.228 4 38 2393921 20220804165440
+18.222.6.231 1 1 14359 20220803205743
+65.154.226.170 8 72 4784022 20220825035153
+20.237.33.87 1 2 4527 20220831083551
+106.206.226.87 0 1 180929 
+209.127.17.189 1 1 3413 20220827065411
+66.102.9.86 0 2 34842 
+212.102.33.44 2 2 5692 20220805112445
+41.59.51.144 4 4 13664 20220826151111
+41.222.181.67 4 37 2393128 20220817120758
+51.255.62.2 1 1 14359 20220819221430
+192.145.168.64 3 74 5639699 20220814110019
+45.153.240.64 1 1 14507 20220810193128
+41.222.181.168 4 38 2393918 20220829224413
+3.142.82.202 1 1 14359 20220810220138
+152.89.196.102 1 1 0 20220803164333
+221.178.50.204 1 27 1345530 20220813005124
+104.28.242.55 3 3 10239 20220821053419
+167.248.133.60 2 2 6834 20220803050231
+172.94.53.35 4 4 12533 20220813023414
+65.154.226.171 4 36 2392011 20220801110811
+109.169.15.87 9 43 2404157 20220818031143
+124.220.171.34 1 1 3413 20220818180542
+61.147.15.67 4 4 13652 20220808191448
+41.59.51.231 1 1 3416 20220824161647
+208.100.26.247 5 5 17069 20220829152409
+37.120.133.158 2 2 28769 20220816002413
+93.159.230.88 4 4 13652 20220818010145
+198.235.24.152 1 1 14359 20220817041552
+184.55.178.69 3 60 3681530 20220802015528
+94.181.184.61 2 2 29014 20220817071627
+61.147.15.65 1 1 3413 20220808192507
+54.149.136.105 1 1 3413 20220822235231
+107.174.239.181 1 1 3413 20220816053153
+93.159.230.83 2 2 6826 20220818000128
+209.141.35.128 6 6 20478 20220825092229
+135.181.17.151 2 2 11420 20220824150645
+204.12.255.58 1 1 3416 20220816170607
+197.210.55.51 0 1 0 
+35.244.6.175 1 1 3413 20220803082650
+52.39.99.59 1 1 3413 20220815235309
+49.156.65.182 12 151 11658688 20220808115201
+207.46.13.139 0 1 892 
+2.50.165.167 10 43 2409213 20220803095320
+52.26.189.114 1 1 3413 20220803232256
+197.255.224.151 0 1 108573 
+113.31.105.72 3 3 10239 20220830195244
+198.235.24.22 1 1 14507 20220806071524
+181.214.173.94 2 2 28769 20220812142842
+198.235.24.128 1 1 14507 20220802052938
+93.158.91.233 1 1 3413 20220803191402
+54.185.59.162 1 1 3413 20220815235234
+34.214.145.116 1 1 3413 20220826234454
+147.78.141.81 4 4 12533 20220804222638
+41.216.202.180 1 1 2274 20220825202507
+35.91.91.140 1 1 3413 20220802232232
+101.68.211.2 2 4 30946 20220807032051
+27.255.221.143 8 81 6151521 20220802140055
+197.186.4.77 2 33 2833415 20220819160615
+102.218.244.34 5 66 4187217 20220822195005
+43.231.30.193 0 1 129915 
+176.124.205.197 2 2 28769 20220808072523
+34.217.122.247 1 1 3413 20220813234111
+94.181.152.70 1 1 14507 20220826060625
+208.100.26.236 2 2 6829 20220831033229
+197.250.100.250 1 18 497909 20220811165854
+198.235.24.155 1 1 14359 20220808221817
+66.102.9.91 1 6 44798 20220825133101
+54.203.52.175 1 1 3413 20220825232741
+85.239.61.198 2 2 6826 20220819110849
+77.83.6.128 2 2 28769 20220811044730
+116.203.244.224 1 1 14359 20220810090348
+41.59.44.197 5 40 2411564 20220819142850
+35.89.121.60 1 1 3413 20220819231402
+88.150.240.193 9 43 2400744 20220807093726
+147.78.47.233 2 2 6826 20220831075937
+196.249.103.253 9 91 5974628 20220829181851
+223.29.254.51 1 1 2274 20220816044303
+191.102.153.127 1 1 3413 20220816044258
+41.59.55.217 1 1 3416 20220804091741
+1.192.192.8 1 1 3413 20220802131651
+41.93.41.66 0 2 289502 
+31.13.115.119 1 13 510105 20220824013548
+35.188.46.220 3 4 10214 20220812142800
+154.74.127.84 6 75 5267314 20220804164137
+198.235.24.134 1 1 14507 20220817123146
+205.210.31.5 1 1 14359 20220807140127
+5.62.23.19 4 4 12533 20220811024823
+205.210.31.14 1 1 14507 20220818021646
+197.250.225.28 3 130 10239308 20220807201205
+66.249.93.223 3 7 593399 20220824113329
+212.49.81.249 5 41 2398255 20220823090637
+34.221.110.146 1 1 3413 20220815234819
+130.255.166.98 1 1 3413 20220812035348
+205.169.39.54 4 36 2392011 20220818045240
+155.12.110.179 4 23 1205140 20220824125053
+205.169.39.85 5 47 2465014 20220801123427
+155.12.79.10 4 129 10261298 20220829151438
+54.189.0.95 1 1 3413 20220819231626
+107.150.70.176 1 1 2274 20220827065415
+45.215.238.55 0 1 225476 
+92.223.103.137 1 1 9063 20220818122306
+8.142.168.136 2 2 3416 20220810073227
+154.74.127.168 4 39 2395035 20220826205717
+62.85.14.12 3 69 5137024 20220825001243
+41.222.180.184 9 91 3018220 20220821175928
+54.241.85.185 1 1 3413 20220811171822
+167.94.138.63 2 2 6832 20220812092447
+42.236.17.236 4 16 1129160 20220801170912
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20220801 81 455 29979673 29
+20220802 68 316 20308906 29
+20220803 76 262 15481097 34
+20220804 84 303 18223441 38
+20220805 50 53 509178 23
+20220806 40 44 1044255 21
+20220807 77 469 32660907 35
+20220808 69 273 18063933 30
+20220809 77 208 9584712 33
+20220810 57 90 2994721 28
+20220811 41 191 9770155 20
+20220812 37 110 6354643 19
+20220813 40 93 2960841 15
+20220814 31 229 16747957 9
+20220815 26 91 5366219 14
+20220816 53 120 5688576 33
+20220817 100 490 27136810 44
+20220818 107 546 35464547 52
+20220819 92 352 22882781 47
+20220820 62 137 5555500 35
+20220821 106 393 20381707 33
+20220822 83 470 29728467 37
+20220823 58 232 14615117 22
+20220824 91 223 12306556 35
+20220825 84 556 34220098 39
+20220826 78 151 6347000 30
+20220827 40 78 2816243 19
+20220828 75 394 26460211 25
+20220829 149 548 28133848 46
+20220830 51 142 7065822 20
+20220831 62 128 5503891 19
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+5mn-15mn 13
+15mn-30mn 28
+1h+ 1
+0s-30s 796
+30s-2mn 34
+2mn-5mn 23
+30mn-1h 18
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 32
+/ 870 6653992 774 401
+/site/sendInquiry 283 3891676 3 272
+/wordpress/wp-cron.php 212 0 53 36
+/wordpress/ 106 6188628 8 23
+/assets/fonts/Bitter.ttf 104 2546336 2 15
+/assets/fonts/Segoeui.ttf 103 53290552 5 19
+/assets/fonts/Segoeui-Bold.ttf 80 39849920 2 33
+/site/contactus 64 167454 16 33
+/site/industrialProducts 42 216844 11 23
+/site/allProducts 38 1416094 19 15
+/wordpress/wp-admin/admin-ajax.php 35 0 0 2
+/wordpress/wp-login.php 34 75380 0 3
+/site/aboutus 31 87811 0 4
+/site/domesticProducts 29 187363 10 9
+/site 24 112050 2 4
+/site/otherProducts 23 115789 8 9
+/site/domesticproducts 9 173274 0 0
+/site/otherproducts 9 129851 0 5
+/site/industrialproducts 9 155167 0 0
+/site/allproducts 9 351352 0 0
+//wordpress/wp-includes/wlwmanifest.xml 7 7315 0 0
+//wordpress/wp-json/wp/v2/users/ 7 8820 0 3
+/wordpress/author/admin/ 4 81523 0 1
+/wordpress/wp-content/themes/astra/assets/fonts/astra.woff 3 9912 0 0
+/wordpress/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 3 234588 0 0
+/wordpress/about/ 1 23015 0 1
+/wordpress/enquiries/ 1 23403 0 0
+/site/ 1 3413 0 0
+/wordpress/contact-us/ 1 24042 0 0
+//wordpress/wp-login.php 1 6252 0 0
+/wordpress/wp-admin/upgrade.php 1 21 0 0
+/wordpress/product-category/domestic-sewing-machines/ 1 20451 0 0
+END_SIDER

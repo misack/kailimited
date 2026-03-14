@@ -1,0 +1,1021 @@
+AWSTATS DATA FILE 7.4 (build 20140726)
+# If you remove this file, all statistics for date 201601 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2013                
+POS_TIME 2695                
+POS_VISITOR 12616               
+POS_DAY 22873               
+POS_DOMAIN 3609                
+POS_LOGIN 4787                
+POS_ROBOT 4942                
+POS_WORMS 5492                
+POS_EMAILSENDER 5623                
+POS_EMAILRECEIVER 5766                
+POS_SESSION 23746               
+POS_SIDER 23957               
+POS_FILETYPES 5901                
+POS_DOWNLOADS 6176                
+POS_OS 6224                
+POS_BROWSER 6519                
+POS_SCREENSIZE 7749                
+POS_UNKNOWNREFERER 7823                
+POS_UNKNOWNREFERERBROWSER 8667                
+POS_ORIGIN 8902                
+POS_SEREFERRALS 9048                
+POS_PAGEREFS 9242                
+POS_SEARCHWORDS 9860                
+POS_KEYWORDS 10215               
+POS_MISC 2359                
+POS_ERRORS 10467               
+POS_CLUSTER 4643                
+POS_SIDER_404 10605               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20160201000340 241 62333 17231379462146
+FirstTime 20160101013554
+LastTime 20160131110342
+LastUpdate 20160201072255 241 0 240 0 0
+TotalVisits 196                 
+TotalUnique 165                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 294                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 64 680 23479361 24 59 1664371
+1 86 890 43334270 36 137 4338534
+2 75 1037 23873117 29 90 2047997
+3 146 2019 63173260 37 92 2133479
+4 120 1423 21884632 67 115 2691463
+5 164 1935 37676510 65 129 3994763
+6 89 760 26529199 37 73 2063551
+7 184 1122 29160458 42 66 2367569
+8 104 486 19987059 28 102 4870246
+9 31 321 16086504 20 42 672409
+10 16 238 14335112 15 30 547022
+11 47 276 16069921 40 62 1198113
+12 53 528 15940574 40 171 5563241
+13 63 839 23238854 12 74 1383064
+14 8 113 7114961 26 54 999174
+15 13 132 7477202 11 53 2982833
+16 16 213 11724161 25 54 1039501
+17 73 981 23301572 30 77 3420867
+18 134 2121 13819898 33 74 1126997
+19 95 1710 17590479 33 62 1137553
+20 73 1033 12594681 24 32 410233
+21 8 43 2628554 19 45 620280
+22 7 42 2721983 33 43 698218
+23 24 218 12830339 31 110 2838463
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 64
+tz 1273 15311 252874526
+us 66 865 54926534
+cn 56 116 2756883
+ru 49 90 3461461
+fr 44 44 1065662
+br 32 308 20440550
+mz 26 304 19442392
+dz 20 383 22346361
+gb 17 191 11908884
+in 14 220 16216586
+nl 10 66 4698153
+ng 10 161 9230412
+ae 10 222 16164154
+cu 8 77 4880251
+de 6 6 138185
+my 5 170 9280228
+bd 4 67 3709318
+jp 4 23 1285597
+tn 4 99 5713424
+th 4 38 2553742
+kw 4 37 2470186
+ar 4 39 2583554
+rs 3 42 2633066
+co 3 43 2236726
+ke 3 28 1749898
+tr 0 1 70895
+mx 0 1 53138
+sy 0 1 56179
+ro 1 1 13897
+ec 0 1 54004
+al 0 1 51975
+np 0 2 109317
+gr 0 3 196154
+bg 0 1 82046
+it 0 1 61041
+gy 0 1 58331
+pl 1 3 68297
+za 3 31 1420884
+se 1 2 70581
+iq 0 12 716643
+na 3 53 3245235
+il 0 1 50786
+ua 1 3 121792
+pt 1 1 13897
+ph 0 1 68362
+kg 0 2 110256
+es 0 5 328438
+ma 0 11 598790
+sa 0 1 61041
+id 0 1 104831
+et 3 47 2828246
+om 0 1 24541
+cz 0 1 51998
+mk 0 2 133677
+py 0 1 56684
+ir 0 3 160751
+cl 0 1 56684
+gh 0 3 152358
+vn 0 3 219469
+ee 0 1 56179
+pk 0 1 51998
+bw 0 1 15596
+mn 0 1 51998
+lk 0 3 158939
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 10
+googlebot 388 9575235 20160131230124 0
+bot[\s_+:,\.\;\/\\-] 260 8652644 20160131222646 0
+googlebot\-image 172 5022833 20160131151741 0
+google[_+\s]web[_+\s]preview 88 5838276 20160129053101 0
+spider 65 3655708 20160131192424 0
+bingpreview 36 2974706 20160121013254 0
+no_user_agent 10 209095 20160120042037 0
+[\s_+:,\.\;\/\\-]bot 6 613008 20160131031923 0
+robot 4 125638 20160128221808 0
+php 1 124036 20160111135156 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 10
+eot 37 11856502 0 0
+css 516 11077317 0 0
+png 14357 265772984 0 0
+ttf 372 65321836 0 0
+woff 8 311024 0 0
+html 156 2182288 0 0
+js 1957 25055816 0 0
+jpg 617 40237735 0 0
+Unknown 1120 64727927 0 0
+gif 20 29232 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 16
+linuxandroid 729 47
+winxp 679 162
+winlong 157 28
+ios_iphone 428 28
+winunknown 3 1
+win2003 1 1
+j2me 1 0
+win8 248 23
+macosx9 1 0
+ios_ipad 394 18
+winnt 2002 236
+linux 116 22
+win7 3004 326
+macosx 27 3
+win8.1 10989 781
+Unknown 381 17
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 60
+msie6.0 85 85
+safari7.0 52 3
+chrome34.0.1847.76 1 0
+firefox44.0 51 5
+chrome38.0.1025.166 35 1
+chrome43.0.2357.124 41 6
+android 182 14
+chrome36.0.1985.125 1 1
+chrome31.0.1650.48 13 1
+chrome46.0.2480.0 1 0
+firefox31.0 4 4
+chrome46.0.2490.76 35 2
+chrome15.0.874.121 1 0
+msie8.0 81 39
+chrome33.0.0.0 110 9
+chrome39.0.0.0 80 5
+firefox6.0.2 11 7
+chrome24.0.1312.56 2 0
+chrome47.0.2526.111 8544 668
+firefox43.0 312 16
+msie7.0 66 15
+chrome37.0.2062.120 13 13
+firefox41.0 41 8
+safari8.0 215 15
+chrome46.17.2490.86 136 7
+msie9.0 3 0
+chrome45.0.2454.95 1 0
+Unknown 4 1
+firefox27.0 1 1
+chrome47.0.2526.83 371 25
+firefox11.0 9 0
+chrome30.0.0.0 14 0
+firefox32.0 82 7
+safari9.0.3 2 0
+opera12.16 242 5
+opera33.0.1990.43 1 0
+chrome48.0.2564.82 38 4
+samsung 1 0
+firefox29.0 1 1
+chrome35.0.1916.141 1 0
+chrome32.0.1700.107 37 4
+msie11.0 393 68
+chrome36.0.1985.143 508 51
+firefox33.0 2 1
+safari9.0 426 19
+mozilla 1 0
+chrome47.0.2526.106 759 46
+firefox37.0 77 8
+chrome42.0.2311.135 1 0
+chrome46.0.2486.0 1 0
+safari5.1 1 1
+firefox6.0 4 2
+firefox3.6.3 20 20
+firefox41.0.2 1 0
+chrome44.0.2403.133 1 0
+chrome3.0.195.27 45 2
+opera34.0.2036.25 1 0
+safari 128 8
+safari9.0.2 24 3
+chrome48.0.2564.97 5846 492
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 9
+Opera/9.80_(Android;_Opera_Mini/7.6.40234/37.7708;_U;_en)_Presto/2.12.423_Version/12.16 20160120024935
+Qwantify/1.0 20160128090529
+Mozilla/5.0_(compatible;_GWPImages/1.0) 20160108035020
+Mozilla/5.0_(Android_4.2.2;_Mobile;_rv:41.0.2)_Gecko/41.0.2_Firefox/41.0.2 20160113085819
+Opera/9.80_(Android;_Opera_Mini/7.5.33361/37.7751;_U;_en)_Presto/2.12.423_Version/12.16 20160127074220
+Opera/9.80_(MAUI_Runtime;_Opera_Mini/4.4.31998/37.7549;_U;_en)_Presto/2.12.423_Version/12.16 20160102030909
+Mozilla/5.0_(Android_4.2.2;_Mobile;_rv:41.0)_Gecko/41.0_Firefox/41.0 20160113091407
+Mozilla/5.0_(Android_4.4.2;_Tablet;_rv:43.0)_Gecko/43.0_Firefox/43.0 20160122115503
+Opera/9.80_(Android;_Opera_Mini/9.0.1829/37.7751;_U;_en)_Presto/2.12.423_Version/12.16 20160127160730
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 2
+UCWEB/2.0_(Windows;_U;_wds_8.10;_ru-RU;_Microsoft;_RM-1092_1008)_U2/1.0.0_UCBrowser/4.2.1.541_U2/1.0.0_Mobile 20160131023115
+Qwantify/1.0 20160128090529
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 274 355
+From1 0 0
+From2 71 194
+From3 40 42
+From4 1308 18569
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 4
+google 67 186
+baidu 1 1
+bing 1 1
+google_image 2 6
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 11
+http://top1-seo-service.com/try.php 11 11
+http://tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 8 8
+http://buttons-for-website.com 7 7
+http://m.tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 5 5
+http://burger-imperia.com 4 4
+https://www.qwant.com 1 2
+http://pizza-imperia.com 1 1
+http://hvd-store.com 1 1
+http://www.usatoday.com/search/results 1 1
+http://hundejo.com 1 1
+http://hdpixion.com 0 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 9
+super+zigzag+878 2
+gem+20+i+43+zigzag 1
+industrial+sewing+machine+kailimited.com 1
+singer+20u43 1
+kai+company-tanzamia 1
+kae+limited 1
+gemsy+industrial+sewing+machine 1
+kailimited 1
+www.kailimited.com 1
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 20
+zigzag 3
+industrial 2
+878 2
+machine 2
+super 2
+sewing 2
+limited 1
+20u43 1
+kai 1
+gemsy 1
+gem 1
+company-tanzamia 1
+i 1
+kailimited.com 1
+20 1
+singer 1
+kailimited 1
+www.kailimited.com 1
+43 1
+kae 1
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 5
+302 68 0
+206 360 13548982
+500 16 56180
+301 1 0
+404 352 413600
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 43
+/assets/backend/fonts/fontawesome-webfont.ttf 5 http://www.kailimited.co.tz/assets/backend/css/font-awesome.min.css
+/robots.txt 201 -
+/site/components/com_content/metadata.xml 6 -
+/wordpress/ 1 -
+/site/backend/product 1 -
+/assets/backend/fonts/fontawesome-webfont.woff 5 http://www.kailimited.co.tz/assets/backend/css/font-awesome.min.css
+/assets/backend/css/plugins/images/sort_asc.png 29 http://www.kailimited.co.tz/assets/backend/css/plugins/dataTables/dataTables.bootstrap.css
+/fckeditor//editor/filemanager/connectors/php/connector.php 1 -
+/fckeditor//editor/filemanager/connectors/aspx/connector.aspx 1 -
+/assets/js/jquery.touchswipe.min.js 1 -
+/blog/ 1 -
+/kaibackend 7 -
+/wp/ 1 -
+/site/tmp/kurd.php 1 -
+/fckeditor//editor/filemanager/connectors/asp/connector.asp 1 -
+/xmlrpc.php 6 -
+/browserconfig.xml 1 -
+/includes/fckeditor/editor/ 2 -
+/assets/js/jquery.selectbox.min.js 1 -
+/fckeditor//editor/filemanager/browser/default/connectors/asp/connector.asp 1 -
+/fckeditor//editor/filemanager/browser/default/connectors/aspx/connector.aspx 1 -
+/fckeditor//editor/filemanager/browser/default/connectors/php/connector.php 1 -
+/assets/js/jquery.selectbox.min.css 1 -
+/login.html 7 -
+/module/fckeditor/editor/ 1 -
+/backend 17 -
+/site/backend 7 -
+/blog/robots.txt 1 -
+/js/fckeditor/editor/ 1 -
+/site/PIE.htc 3 -
+/administrator/index.php 2 -
+/fckeditor/editor/ 2 -
+/components/com_content/metadata.xml 6 -
+/checkout.html 6 -
+/tmp/kurd.php 1 -
+/fckeditor//editor/filemanager/connectors/jsp/connector.jsp 1 -
+/product_page.html 7 -
+/assets/images/content/slide10.png 1 -
+/site/xmlrpc.php 6 -
+/login 1 -
+/assets/js/jquery.caroufredsel-6.2.0-packed.js 1 -
+/shopping_cart.html 4 -
+/admin/fckeditor/editor/ 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 294
+41.222.181.175 339 5300 30773029 20160131110342
+41.59.34.147 130 1954 19152774 20160130043007
+41.59.31.182 114 1241 12004343 20160130062313
+41.222.179.160 86 895 11482715 20160128134115
+41.59.26.147 70 1029 5826167 20160130052820
+41.59.26.95 64 178 4305920 20160130070954
+41.59.31.137 62 622 4286027 20160130072402
+188.143.232.15 46 46 1337345 20160101072332
+195.154.146.225 39 39 1003071 20160112081524
+197.215.244.151 28 144 8229154 20160126084110
+197.215.252.177 27 588 10511048 20160129091347
+41.59.28.84 24 364 16828501 20160129032855
+156.156.21.92 23 282 6152234 20160126015944
+197.215.253.208 23 148 7252032 20160125041950
+41.188.137.194 22 77 8877656 20160114081335
+41.222.180.161 19 302 18485986 20160129031119
+197.215.255.158 17 30 833830 20160126062517
+196.45.131.106 16 118 5317993 20160127034323
+41.59.12.154 16 102 8528939 20160128083726
+45.43.237.201 14 66 5608342 20160106040947
+197.218.71.242 13 107 7128033 20160109114317
+197.215.255.147 13 23 599915 20160127004124
+197.219.38.215 13 196 12257675 20160129020421
+197.215.254.140 12 97 904671 20160127015748
+197.215.251.40 12 44 1668648 20160128005358
+41.73.90.5 6 88 4762152 20160118174931
+41.96.163.61 0 2 112863 
+196.43.84.5 6 134 9663878 20160129054924
+202.46.57.126 0 1 30596 
+91.218.91.236 0 1 56179 
+82.12.169.120 1 19 1131293 20160107133533
+91.109.247.173 1 1 13897 20160109164915
+213.55.104.230 3 47 2828246 20160125012239
+197.215.248.65 5 38 2535576 20160124111828
+105.55.113.218 3 28 1749898 20160121051154
+77.46.128.108 1 9 271767 20160104014101
+66.249.82.226 0 1 83556 
+194.187.171.58 1 1 14045 20160128090529
+197.235.36.46 0 1 56684 
+109.127.70.141 0 2 112863 
+220.181.132.219 2 2 34602 20160106041411
+178.79.14.6 2 32 2310513 20160119144259
+213.140.59.139 0 4 253698 
+183.13.158.47 8 8 181005 20160104050145
+202.46.48.193 1 1 14045 20160105221624
+66.249.93.111 1 1 13897 20160129053055
+86.90.39.57 0 1 24541 
+162.209.84.156 1 1 13897 20160111214306
+196.20.107.183 0 1 56179 
+181.49.188.4 0 1 48934 
+154.66.63.151 0 1 51975 
+64.233.173.47 0 2 268250 
+105.101.144.124 0 1 56179 
+202.46.52.118 0 1 103467 
+179.217.23.202 4 37 2470186 20160107093836
+125.212.132.194 0 1 53138 
+105.106.179.174 0 1 171523 
+197.114.70.178 1 27 1377350 20160123172113
+203.91.115.39 0 1 51998 
+136.243.48.86 3 3 46785 20160116230601
+66.249.93.32 2 28 1618361 20160118104300
+73.191.215.117 0 1 50786 
+197.215.248.220 6 79 281632 20160127005029
+103.244.13.206 0 1 51975 
+24.91.17.201 0 1 24541 
+112.135.80.242 0 2 102255 
+64.233.173.52 0 1 12140 
+197.187.46.70 4 41 1145140 20160118062725
+105.155.14.244 0 1 10170 
+149.202.194.55 2 2 20900 20160118215841
+223.227.98.41 0 1 50786 
+113.210.128.163 0 1 61041 
+157.55.39.243 0 1 3056 
+1.39.61.253 0 2 76637 
+196.206.124.49 0 1 51998 
+162.207.3.131 2 99 6148440 20160110180213
+202.46.50.80 0 1 2932 
+161.69.163.20 1 1 13897 20160126201439
+186.241.30.206 2 27 1883667 20160106100923
+181.109.111.251 0 1 56684 
+197.215.242.7 2 30 1513759 20160121155734
+31.148.246.220 0 1 51998 
+202.46.58.90 1 1 14045 20160109174658
+197.210.225.40 7 103 6003082 20160110031308
+196.210.75.10 3 30 1370098 20160122072804
+41.220.68.243 0 1 50786 
+116.226.109.254 10 10 209095 20160107202341
+115.164.181.76 0 1 74740 
+188.163.75.7 1 1 14045 20160114225035
+180.234.146.213 0 1 56684 
+41.190.2.123 3 55 3110293 20160125135014
+158.181.204.220 0 2 110256 
+197.186.79.68 2 17 137603 20160130015201
+182.191.73.79 0 1 51998 
+219.130.217.0 4 4 106137 20160125045802
+183.171.16.35 0 43 2125309 
+197.215.244.152 8 77 1693760 20160130020641
+105.103.197.47 0 1 56684 
+175.101.67.32 0 1 56179 
+171.25.193.20 1 1 13897 20160114232613
+196.206.126.138 0 1 56179 
+105.232.25.81 3 52 3194449 20160113061711
+183.171.170.230 2 25 1255952 20160116192025
+172.56.16.203 0 1 74740 
+197.187.74.230 1 31 1046419 20160122115212
+88.240.168.53 0 1 70895 
+41.59.35.65 6 18 719091 20160127083647
+105.108.252.101 0 1 56179 
+65.49.68.194 3 13 959966 20160101034459
+197.251.241.1 0 1 50786 
+169.255.184.250 7 41 3008101 20160113091407
+92.55.87.41 0 1 58054 
+180.153.201.79 1 11 225064 20160101034913
+194.187.171.123 0 1 1114 
+178.161.89.118 4 37 2470186 20160111214310
+117.199.98.36 6 118 9808075 20160131063415
+41.108.76.85 0 1 56179 
+41.59.28.143 3 128 80113 20160129083828
+41.105.31.107 0 3 163649 
+37.77.49.210 0 1 56179 
+197.187.100.219 6 149 4768052 20160114011234
+136.243.48.85 1 1 56910 20160116155313
+171.8.167.71 1 13 350179 20160106041507
+66.249.93.26 4 49 1837215 20160120051255
+41.59.27.200 1 1 14045 20160114021009
+41.189.95.12 0 1 50786 
+41.189.163.49 0 1 50786 
+154.120.122.125 0 1 14276 
+197.215.255.52 5 11 204557 20160127071054
+171.8.167.63 1 13 350179 20160106041210
+83.183.66.168 0 1 56684 
+149.202.98.160 1 1 13897 20160108213517
+105.106.121.254 6 40 2628523 20160108135644
+182.160.113.60 0 1 104831 
+178.32.53.94 1 1 13897 20160111033053
+1.39.60.51 0 1 50786 
+211.123.208.17 1 1 14045 20160112181324
+5.78.115.89 0 3 160751 
+189.202.24.151 0 1 53138 
+42.118.160.217 0 2 166331 
+41.102.240.33 3 92 5797264 20160128052034
+125.94.85.234 10 10 230068 20160123111000
+43.248.73.6 2 25 1677296 20160130012528
+197.187.155.1 3 54 2043415 20160110005748
+5.156.37.186 0 1 61041 
+27.34.19.138 0 1 53138 
+111.119.37.147 0 1 56179 
+95.107.243.239 0 1 51975 
+46.19.85.164 0 1 50786 
+41.204.145.210 2 24 1630508 20160130014814
+197.2.138.152 4 98 5661449 20160115190049
+103.52.137.239 0 1 37583 
+91.73.56.160 0 2 394072 
+186.118.61.6 2 29 1804948 20160111164342
+41.59.27.80 4 12 373539 20160126014157
+41.100.147.145 2 45 2064945 20160112132807
+125.27.146.191 0 1 83556 
+191.5.17.60 2 22 1265581 20160104082719
+203.109.73.161 0 1 38779 
+41.222.179.153 3 28 1769352 20160122105357
+190.246.216.76 4 37 2470186 20160105132438
+96.251.178.229 3 24 1847435 20160113232952
+41.59.26.23 3 5 130548 20160122084627
+41.142.188.121 0 7 423759 
+141.0.15.188 1 102 6348141 20160127074214
+199.91.179.1 0 1 55128 
+41.101.124.218 0 1 74740 
+182.37.214.19 8 8 222831 20160129115100
+141.0.11.23 2 55 3592290 20160102030909
+213.140.59.128 0 1 74740 
+212.5.158.20 0 1 82046 
+31.9.153.78 0 1 56179 
+176.61.147.146 1 1 13897 20160114200121
+41.59.35.156 3 3 128641 20160123012106
+191.33.63.17 4 37 2470186 20160112145220
+176.126.252.12 1 1 13897 20160117040303
+117.239.58.226 0 1 104831 
+105.235.128.31 0 1 171523 
+86.62.90.174 3 44 2124116 20160117233319
+200.55.145.13 2 37 2068518 20160109155647
+81.134.197.114 7 40 3512997 20160108091910
+186.170.233.219 0 2 113368 
+162.237.209.142 6 102 6136248 20160110101337
+66.102.6.148 0 5 308952 
+105.106.150.121 3 55 3199439 20160107122517
+197.215.249.178 8 102 5976569 20160115032021
+139.162.155.166 0 1 11017 
+41.59.29.114 6 63 475158 20160123035426
+92.96.86.10 3 52 3061912 20160114233433
+197.221.198.24 4 29 2176524 20160117050007
+202.46.58.92 0 1 3056 
+41.143.137.46 0 1 56684 
+178.213.173.171 0 1 51568 
+197.117.220.172 0 3 187603 
+115.132.64.81 0 1 24541 
+197.215.248.160 3 78 187916 20160127005656
+83.110.221.127 3 53 3367947 20160127050642
+36.82.105.91 0 1 104831 
+101.226.33.238 1 11 224872 20160101034607
+185.27.216.226 0 3 164154 
+178.223.164.148 0 1 50786 
+41.188.167.7 5 40 2651717 20160127012736
+197.215.243.228 3 13 725635 20160123063244
+117.223.242.97 0 1 56684 
+181.139.147.57 1 11 269476 20160103155718
+175.137.23.207 0 2 109822 
+62.133.131.29 0 1 53138 
+82.26.26.135 0 1 61041 
+82.145.223.101 1 28 1146950 20160120024930
+191.32.2.89 4 37 2470186 20160108131533
+41.109.178.26 0 1 56179 
+37.239.166.64 0 1 51998 
+103.242.216.98 1 10 299553 20160101013554
+175.139.221.248 3 94 5433455 20160104030619
+37.237.208.86 0 1 50786 
+41.59.26.117 3 11 99341 20160130073950
+157.55.39.158 0 1 2394 
+208.90.57.196 4 4 85053 20160123080050
+136.243.48.82 2 2 34490 20160113032405
+181.113.153.191 0 1 54004 
+202.46.53.58 1 1 14045 20160104151133
+45.46.219.176 0 1 24541 
+85.117.124.32 0 1 56179 
+65.49.68.190 12 43 3880525 20160101034911
+202.46.51.169 1 1 27643 20160102044256
+186.251.216.36 4 37 2470186 20160104081854
+177.17.82.3 4 37 2470186 20160112174335
+182.70.29.154 0 1 56179 
+64.233.173.57 0 2 156829 
+105.110.19.217 0 1 50786 
+156.156.181.181 9 104 5150858 20160103030426
+146.255.79.70 0 1 75623 
+109.127.67.96 0 4 280663 
+117.206.250.217 4 36 2364300 20160110035148
+41.59.27.214 9 81 5021237 20160113065032
+86.131.211.141 7 101 5989568 20160107192123
+94.67.207.67 0 3 196154 
+154.121.251.50 0 1 56179 
+41.227.42.91 0 1 51975 
+27.221.19.14 1 1 27939 20160106041055
+105.103.6.201 3 65 3874546 20160117120456
+49.146.193.81 0 1 68362 
+202.46.50.198 1 1 14045 20160103120300
+60.48.93.19 0 1 55128 
+181.197.213.222 0 1 56684 
+203.147.54.97 4 37 2470186 20160110225751
+201.246.195.153 0 1 56684 
+182.160.124.42 3 54 3196275 20160125121934
+129.45.125.32 0 1 171523 
+41.96.143.176 0 1 74740 
+66.102.9.22 0 1 75623 
+82.145.221.69 0 1 53138 
+218.231.183.151 3 22 1271552 20160119042515
+186.222.107.2 4 37 2470186 20160101173027
+66.249.93.29 2 36 1760582 20160120050937
+202.46.58.12 1 1 14045 20160101225511
+216.163.188.226 1 1 13897 20160113214452
+41.59.30.59 5 99 5949006 20160107075409
+5.135.66.213 1 1 13897 20160109000725
+202.46.54.142 1 1 14045 20160108231654
+152.206.128.178 6 40 2811733 20160109155547
+105.107.68.244 2 36 1730014 20160118144922
+62.61.170.9 0 1 24541 
+41.59.29.12 2 13 71343 20160122021141
+97.103.75.208 4 129 9090000 20160128205025
+105.100.62.83 0 1 50786 
+61.135.190.222 1 1 14045 20160115165507
+123.136.106.114 0 1 56684 
+210.195.171.194 0 1 83556 
+179.105.137.76 4 37 2470186 20160107082351
+66.249.93.107 1 3 16125 20160130055131
+190.80.72.30 0 1 58331 
+197.187.206.208 2 12 275353 20160125042545
+41.189.161.35 0 1 50786 
+171.8.167.73 1 13 328903 20160106041236
+123.231.125.64 0 1 56684 
+66.102.6.147 1 21 787435 20160113032728
+141.0.12.151 1 56 3398708 20160127160726
+172.58.153.70 0 1 51998 
+41.205.135.136 0 1 50786 
+1.186.38.4 2 31 1838471 20160102100018
+105.104.111.136 0 1 171523 
+168.167.207.154 0 1 15596 
+66.102.6.152 0 9 336895 
+181.124.114.145 0 1 56684 
+41.59.26.213 4 21 384189 20160128080318
+70.119.14.221 0 1 55128 
+41.59.35.22 3 68 2296693 20160122020551
+41.59.28.208 2 2 40562 20160125091849
+94.212.23.145 10 64 4662595 20160112113255
+41.59.27.136 2 28 1720962 20160128013853
+105.102.202.209 0 1 50786 
+62.211.233.3 0 1 61041 
+109.177.220.118 4 115 9340223 20160131094153
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20160101 69 177 9802361 8
+20160102 12 198 11118341 4
+20160103 6 23 902446 5
+20160104 19 176 9875445 6
+20160105 5 44 2764597 2
+20160106 24 143 9150001 8
+20160107 39 403 25045439 8
+20160108 19 124 8909682 6
+20160109 33 221 15646491 8
+20160110 26 439 25766755 6
+20160111 11 75 5533728 5
+20160112 60 234 13350087 6
+20160113 25 239 14771834 7
+20160114 18 211 8996100 8
+20160115 13 212 12451542 3
+20160116 7 80 3897172 4
+20160117 11 139 8189083 4
+20160118 16 203 9740558 7
+20160119 5 56 3679200 2
+20160120 6 103 4029616 3
+20160121 5 63 3565725 2
+20160122 28 248 10334174 8
+20160123 26 155 5343864 8
+20160124 5 42 2724571 1
+20160125 37 310 16760867 9
+20160126 71 398 10857752 8
+20160127 69 731 28879069 13
+20160128 120 1261 34382552 9
+20160129 101 1725 68198243 12
+20160130 791 10418 81549654 12
+20160131 16 309 20355712 4
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 7
+1h+ 7
+5mn-15mn 19
+2mn-5mn 21
+0s-30s 101
+30s-2mn 26
+15mn-30mn 16
+30mn-1h 6
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 209
+/site/allProducts 173 12368411 22 32
+/assets/fonts/Segoeui.ttf 158 37251648 2 14
+/ 156 2182288 101 41
+/assets/fonts/Bitter.ttf 152 1713880 7 13
+/site/domesticProducts 58 1913128 8 16
+/assets/fonts/Segoeui-Bold.ttf 56 25404324 1 15
+/site/industrialProducts 53 1487578 15 14
+/backend/addProduct 51 136138 0 0
+/backend/newProduct 48 5761125 1 0
+/backend/product 42 5023296 1 4
+/site 42 589150 4 3
+/site/kaibackend 40 157520 12 4
+/site/otherProducts 40 1115629 9 11
+/site/contactus 21 139707 4 8
+/site/aboutus 18 123174 4 7
+/backend/updateProduct/37 15 1642933 2 3
+/backend/editProduct/37 14 39470 0 1
+/backend/editProduct/35 11 31388 0 0
+/assets/fonts/Segoeui-Bold.eot 11 5481278 0 2
+/assets/fonts/Segoeui.eot 10 5175540 0 0
+/backend/updateProduct/35 10 1194450 0 2
+/backend/updateProduct/34 10 1286857 1 0
+/backend/editProduct/34 10 28720 0 0
+/backend/editProduct/36 10 27570 1 0
+/assets/fonts/Bitter.eot 10 246640 1 0
+/backend/editProduct/60 1 2799 0 0
+/backend/editProduct/71 1 2741 0 0
+/backend/editProduct/44 2 5579 0 0
+/backend/updateProduct/130 3 413986 0 0
+/backend/editProduct/76 1 2748 0 0
+/backend/updateProduct/125 4 554626 0 0
+/backend/editProduct/113 2 5558 0 0
+/backend/updateProduct/52 1 141669 0 0
+/backend/updateProduct/92 1 141933 0 0
+/backend/updateProduct/108 3 417919 0 0
+/backend/updateProduct/63 1 141556 0 0
+/backend/editProduct/127 4 11077 0 0
+/backend/updateProduct/74 1 141748 0 0
+/backend/updateProduct/111 2 275376 0 0
+/backend/updateProduct/132 2 283076 0 0
+/backend/updateProduct/113 2 277740 0 0
+/site/allProducts/backend 4 333293 0 0
+/backend/editProduct/49 1 2809 0 0
+/backend/updateProduct/117 3 422104 0 0
+/backend/editProduct/81 1 2811 0 0
+/backend/editProduct/106 3 8290 0 0
+/backend/editProduct/51 1 2772 0 0
+/backend/updateProduct/87 9 1276523 0 0
+/backend/editProduct/46 1 2723 0 0
+/backend/updateProduct/90 2 283868 0 0
+/backend/updateProduct/85 1 142266 0 0
+/backend/confirmDelete/80 1 1 0 0
+/backend/updateProduct/78 1 141492 0 0
+/backend/updateProduct/40 5 583680 0 0
+/backend/updateProduct/71 1 141556 0 0
+/backend/confirmDelete/112 1 1 0 0
+/backend/updateProduct/100 3 409948 0 0
+/backend/deleteProduct/102 1 746 0 0
+/backend/updateProduct/44 2 283307 0 0
+/backend/updateProduct/49 1 141572 0 0
+/backend/updateProduct/50 2 283180 0 0
+/backend/editProduct/109 4 11120 0 0
+/backend/editProduct/102 4 10720 0 0
+/backend/editProduct/97 5 13552 0 0
+/backend/updateProduct/97 6 816244 0 0
+/backend/updateProduct/99 9 1221152 0 0
+/backend/editProduct/117 3 8102 0 0
+/backend/updateProduct/102 2 275865 0 0
+/backend/updateProduct/33 5 646857 0 0
+/backend/editProduct/119 3 8252 0 0
+/backend/updateProduct/104 1 133626 0 0
+/backend/updateProduct/101 2 275013 0 0
+/backend/editProduct/128 4 11121 0 0
+/backend/editProduct/123 3 8305 0 0
+/backend/updateProduct/122 3 423992 0 0
+/backend/updateProduct/47 2 283132 0 0
+/backend/editProduct/103 5 13675 0 0
+/backend/updateProduct/77 1 141821 0 0
+/backend/editProduct/130 3 8323 0 0
+/backend/confirmDelete/98 1 1 0 0
+/backend/updateProduct/55 1 141720 0 0
+/backend/updateProduct/124 4 554414 0 0
+/backend/editProduct/111 2 5444 0 0
+/backend/editProduct/83 2 5476 0 0
+/backend/editProduct/101 2 5502 0 0
+/backend/updateProduct/43 6 850709 0 0
+/assets/fonts/Segoeui-Italic.eot 2 773052 0 0
+/backend/editProduct/64 1 2811 0 0
+/site/sendInquiry 8 112884 0 2
+/backend/updateProduct/51 1 141601 0 0
+/backend/editProduct/42 4 11098 0 0
+/backend/updateProduct/73 1 141758 0 0
+/backend/updateProduct/88 1 142271 0 0
+/backend/editProduct/90 2 5440 0 0
+/backend/updateProduct/134 2 280657 0 0
+/backend/editProduct/62 2 5476 0 0
+/backend/editProduct/87 6 16872 0 0
+/backend/updateProduct/119 3 423765 0 0
+/backend/updateProduct/103 4 557927 0 0
+/backend/editProduct/78 1 2787 0 0
+/backend/updateProduct/106 3 411106 0 0
+/backend/editProduct/121 5 13583 0 0
+/backend/editProduct/88 1 2838 0 0
+/backend/editProduct/125 4 11110 0 0
+/backend/updateProduct/95 1 141559 0 0
+/backend/editProduct/134 2 5481 0 0
+/backend/editProduct/40 4 11198 0 0
+/backend/updateProduct/48 3 425456 0 0
+/backend/updateProduct/120 3 423844 0 0
+/backend/editProduct/91 1 2684 0 0
+/backend/updateProduct/114 4 546341 0 0
+/assets/fonts/Bitter-Italic.eot 2 93080 0 0
+/backend/editProduct/132 2 5523 0 0
+/backend/updateProduct/127 4 555052 0 0
+/backend/updateProduct/75 2 283569 0 0
+/backend/updateProduct/110 2 278491 0 0
+/backend/editProduct/45 2 5577 0 0
+/backend/editProduct/47 2 5615 0 0
+/backend/updateProduct/56 1 141751 0 0
+/backend/deleteProduct/98 1 745 0 0
+/backend/updateProduct/116 3 422022 0 0
+/backend/updateProduct/93 1 142003 0 0
+/backend/editProduct/72 2 5328 0 0
+/backend/editProduct/96 2 5370 0 0
+/assets/backend/font-awesome-4.0.3/fonts/fontawesome-webfont.woff 8 311024 0 0
+/backend/updateProduct/60 1 141556 0 0
+/backend/updateProduct/94 1 142045 0 0
+/backend/editProduct/50 2 5585 0 0
+/backend/editProduct/70 1 2794 0 0
+/backend/editProduct/120 3 8125 0 0
+/backend/editProduct/105 3 8167 0 0
+/backend/updateProduct/105 3 409391 0 0
+/backend/editProduct/115 2 5453 0 0
+/backend/editProduct/129 5 13758 0 0
+/backend/deleteProduct/112 1 746 0 0
+/assets/fonts/Segoeui-Italic.ttf 2 772688 0 0
+/backend/updateProduct/81 1 141811 0 0
+/backend/updateProduct/62 2 283112 0 0
+/backend/editProduct/52 1 2746 0 0
+/backend/updateProduct/70 1 141553 0 0
+/backend/deleteProduct/80 1 749 0 0
+/backend/updateProduct/128 5 691104 0 0
+/backend/editProduct/54 1 2784 0 0
+/backend/updateProduct/83 2 283622 0 0
+/backend/updateProduct/41 2 226049 0 0
+/backend/editProduct/124 4 11110 0 0
+/backend/editProduct/61 1 2836 0 0
+/backend/updateProduct/53 1 141684 0 0
+/backend/updateProduct/96 2 283630 0 0
+/backend/editProduct/126 4 11113 0 0
+/backend/updateProduct/133 4 566139 0 0
+/assets/fonts/Bitter-Bold.eot 2 86912 0 0
+/backend/updateProduct/118 4 560096 0 0
+/backend/updateProduct/91 2 283118 0 1
+/backend/updateProduct/46 1 141549 0 0
+/backend/editProduct/74 1 2804 0 0
+/backend/updateProduct/131 2 282899 0 0
+/backend/editProduct/63 1 2655 0 0
+/backend/editProduct/99 5 13910 0 0
+/backend/editProduct/86 1 2746 0 0
+/backend/updateProduct/76 1 141821 0 0
+/backend/editProduct/118 5 13740 0 0
+/backend/editProduct/48 3 8482 0 0
+/backend/updateProduct/121 5 706077 0 0
+/backend/editProduct/107 4 10980 0 0
+/backend/editProduct/104 2 5290 0 0
+/backend/editProduct/116 3 8111 0 0
+/backend/editProduct/93 1 2711 0 0
+/backend/editProduct/95 1 2744 0 0
+/backend/updateProduct/64 1 141556 0 0
+/backend/editProduct/55 1 2778 0 0
+/backend/updateProduct/115 2 275567 0 0
+/assets/fonts/Bitter-Bold.ttf 2 86568 0 0
+/backend/updateProduct/72 2 283640 0 0
+/backend/updateProduct/107 3 411453 0 0
+/site/validate 1 3973 0 0
+/backend/editProduct/131 2 5523 0 0
+/backend/updateProduct/123 3 424794 0 0
+/backend/editProduct/89 3 8295 0 0
+/backend/editProduct/100 2 5406 0 0
+/backend/editProduct/110 3 8297 0 1
+/backend/editProduct/122 4 10810 0 0
+/backend/editProduct/75 2 5622 0 0
+/backend/editProduct/39 7 19407 0 0
+/backend/editProduct/108 3 8299 0 0
+/backend/editProduct/41 3 8256 0 0
+/backend/updateProduct/89 3 426071 0 0
+/backend/updateProduct/129 4 555478 0 0
+/assets/fonts/Bitter-Italic.ttf 2 92728 0 0
+/backend/editProduct/77 1 2821 0 0
+/backend/editProduct/73 1 2778 0 0
+/backend/updateProduct/39 7 956947 0 0
+/backend/updateProduct/36 9 1050614 0 1
+/backend/editProduct/33 6 16957 0 0
+/backend/editProduct/56 1 2765 0 0
+/backend/editProduct/92 1 2720 0 0
+/backend/editProduct/133 4 11280 0 0
+/backend/updateProduct/54 1 141695 0 0
+/backend/editProduct/94 1 2741 0 0
+/backend/editProduct/114 3 8279 0 0
+/backend/updateProduct/45 2 283317 0 0
+/backend/updateProduct/42 4 459161 0 1
+/backend/updateProduct/109 5 687800 0 0
+/backend/updateProduct/61 1 141556 0 0
+/backend/updateProduct/126 4 554839 0 0
+/backend/editProduct/85 1 2781 0 0
+/backend/editProduct/53 1 2788 0 0
+/backend/updateProduct/86 1 141552 0 0
+/backend/editProduct/43 6 16868 0 0
+END_SIDER

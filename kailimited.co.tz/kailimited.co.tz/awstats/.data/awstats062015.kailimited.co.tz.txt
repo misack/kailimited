@@ -1,0 +1,615 @@
+AWSTATS DATA FILE 7.4 (build 20140726)
+# If you remove this file, all statistics for date 201506 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2013                
+POS_TIME 2695                
+POS_VISITOR 14728               
+POS_DAY 18541               
+POS_DOMAIN 3530                
+POS_LOGIN 4188                
+POS_ROBOT 4343                
+POS_WORMS 4778                
+POS_EMAILSENDER 4909                
+POS_EMAILRECEIVER 5052                
+POS_SESSION 19319               
+POS_SIDER 19520               
+POS_FILETYPES 5187                
+POS_DOWNLOADS 5431                
+POS_OS 5479                
+POS_BROWSER 5736                
+POS_SCREENSIZE 6355                
+POS_UNKNOWNREFERER 6429                
+POS_UNKNOWNREFERERBROWSER 6619                
+POS_ORIGIN 6701                
+POS_SEREFERRALS 6843                
+POS_PAGEREFS 7019                
+POS_SEARCHWORDS 7475                
+POS_KEYWORDS 7654                
+POS_MISC 2359                
+POS_ERRORS 7742                
+POS_CLUSTER 4044                
+POS_SIDER_404 7867                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20150701010325 266 57315 10262767800554
+FirstTime 20150601132048
+LastTime 20150630212323
+LastUpdate 20150701151743 266 0 265 0 0
+TotalVisits 94                  
+TotalUnique 79                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 99                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+QuickTimeSupport 0 0 0
+JavaEnabled 0 0 0
+JavascriptDisabled 0 0 0
+PDFSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 0 0
+RealPlayerSupport 0 0 0
+TotalMisc 0 0 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 3 13 260344 22 31 490431
+1 3 4 110388 11 18 376620
+2 2 4 116468 18 30 660855
+3 2 2 28090 20 31 726724
+4 7 41 3564995 16 58 1499442
+5 3 32 1991755 17 31 1398567
+6 37 39 309122 29 53 1065008
+7 2 7 265725 18 33 1591649
+8 16 131 6967577 14 29 1585553
+9 26 160 10179692 62 94 1289426
+10 11 106 3515522 17 45 855266
+11 25 274 14799622 23 34 1245296
+12 25 211 10259044 40 58 1300593
+13 12 172 9544418 19 50 873255
+14 8 94 5487759 19 36 917627
+15 34 267 16339510 92 116 2157988
+16 32 272 17296012 36 63 1815240
+17 29 353 20795191 16 63 3031932
+18 0 3 112654 23 42 943549
+19 15 134 7934079 27 54 988974
+20 16 16 280789 41 55 844676
+21 4 14 274241 33 50 1205335
+22 0 1 50786 28 44 1043796
+23 1 2 70224 27 58 1233384
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 30
+tz 141 1274 73962474
+us 50 91 3285449
+cn 19 99 2055780
+mw 15 92 5021700
+in 15 215 12809428
+de 10 68 3778561
+ro 8 101 5680229
+jp 7 37 2448301
+tw 7 40 3512997
+fr 7 7 98315
+bs 6 58 3769300
+id 6 93 5554011
+za 6 57 3810479
+gb 5 47 868895
+lk 4 54 3204195
+pt 1 1 14045
+no 1 1 57298
+br 1 1 14045
+cz 1 1 14045
+nl 1 1 14045
+by 1 1 14045
+sk 1 1 14045
+sc 0 3 112740
+ph 0 1 24541
+my 0 3 169296
+ni 0 1 50786
+th 0 1 56179
+dz 0 1 50257
+ar 0 1 56179
+sn 0 1 32347
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 8
+googlebot 314 7073122 20150630231817 0
+bot[\s_+:,\.\;\/\\-] 193 6890031 20150630220300 0
+spider 165 5759927 20150630144710 0
+bingpreview 45 3546048 20150611175020 0
+googlebot\-image 29 1512219 20150620020922 0
+php 16 786081 20150630082335 0
+robot 5 69103 20150629110847 0
+crawl 1 14045 20150607193126 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 9
+eot 17 5764054 0 0
+css 78 3953742 0 0
+png 1431 69619329 0 0
+ttf 89 27346000 0 0
+php 19 266855 0 0
+html 81 981226 0 0
+js 452 9332843 0 0
+jpg 78 10951349 0 0
+Unknown 107 2338609 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 14
+linuxandroid 472 43
+winxp 207 39
+winlong 59 57
+macosx6 63 5
+ios_iphone 33 3
+winphone 42 8
+linux 104 10
+win7 1160 129
+win8 1 0
+Unknown 44 3
+win8.1 105 10
+ios_ipad 60 6
+macosx8 1 0
+macosx7 1 0
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 31
+msie6.0 7 7
+safari7.0 58 5
+chrome40.0.2214.91 1 0
+chrome40.0.2214.115 1 0
+opera12.16 44 3
+chrome43.0.2357.124 136 20
+android 371 36
+firefox38.0 310 25
+chrome43.0.2357.121 1 0
+safari6.1.6 1 0
+chrome43.0.2357.130 502 55
+iphone 11 1
+msie8.0 38 36
+msie11.0 267 43
+chrome36.0.1985.143 44 4
+firefox33.0 52 4
+chrome43.0.2357.81 199 12
+firefox6.0.2 10 10
+mozilla 1 1
+firefox39.0 2 0
+firefox37.0 53 4
+msie10.0 42 8
+chrome37.0.2062.120 3 3
+safari5.1 33 3
+chrome43.0.2357.93 99 7
+safari8.0 1 0
+firefox3.6.3 2 2
+msie9.0 20 19
+chrome1.1.1.0 38 5
+firefox11.0 4 0
+chrome30.0.0.0 1 0
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Opera/9.80_(Android;_Opera_Mini/7.6.40234/36.2218;_U;_en)_Presto/2.12.423_Version/12.16 20150610125558
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 95 119
+From1 0 0
+From2 27 41
+From3 18 52
+From4 173 2140
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 3
+google 18 32
+baidu 8 8
+bing 1 1
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 6
+http://m.tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 8 42
+http://tupomoja.com/listings/company-profile/kai-limited-sewing-machines-distributor-in-tz 6 6
+http://hvd-store.com 1 1
+http://burger-imperia.com 1 1
+http://l.facebook.com/l.php 1 1
+http://pizza-tycoon.com 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 2
+kailimited 8
+kai+limited 2
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 3
+kailimited 8
+limited 2
+kai 2
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 4
+206 43 3093456
+400 1 1179
+301 1 0
+404 359 395975
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 137
+/forms/admin/scripts/fckeditor.2641/editor/fckeditor.html 1 -
+/javascript/editors/fckeditor/editor/fckeditor.html 1 -
+/documents/FileZilla.xml 1 -
+/biblioteca/marco/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/cms/_includes/fckeditor/editor/fckeditor.html 1 -
+/RTE_popup_file_atch.asp 1 -
+/cms/app/webroot/js/fckeditor/editor/fckeditor.html 1 -
+/CMS/RTE_popup_file_atch.asp 1 -
+/wysiwyg/fckeditor/editor/fckeditor.html 1 -
+/~documents/CMGA6/registration/public/fckeditor/editor/fckeditor.html 1 -
+/dropbox/Apps/softwarecookerbd/FileZilla.xml 1 -
+/Providers/HtmlEditorProviders/Fck/fckeditor/editor/fckeditor.html 1 -
+/system/ext/fckeditor/editor/fckeditor.html 1 -
+/stara/include/FCKeditor/editor/fckeditor.html 1 -
+/adm_gerencia/fckeditor/editor/fckeditor.html 1 -
+/assets/js/jquery.selectbox.min.js 2 -
+/webmanager/FCKeditor/editor/fckeditor.html 1 -
+/login.html 2 -
+/FCKeditor/editor/filemanager/connectors/test.html 1 -
+/filezilla-recupero-password/FileZilla.xml 1 -
+/download/FileZilla.xml 1 -
+/affiliate/affiliate53/fckeditor/editor/fckeditor.html 1 -
+/mt/mt-static/plugins/FCKeditor/fckeditor/editor/fckeditor.html 1 -
+/files/static/fckeditor/editor/fckeditor.html 1 -
+/eagle/FileZilla.xml 1 -
+/site/wp-admin/admin-ajax.php 18 -
+/bip/KW/fckeditor/editor/fckeditor.html 1 -
+/site/lib/FCKeditor/editor/fckeditor.html 1 -
+/script/fckeditor/editor/fckeditor.html 1 -
+/sites/all/libraries/fckeditor/editor/fckeditor.html 1 -
+/arriba/FileZilla.xml 1 -
+/lightbox/FileZilla.xml 1 -
+/nma2013/StephKENT/FileZilla.xml 1 -
+/common/fckeditor/editor/fckeditor.html 1 -
+/tts/FileZilla.xml 1 -
+/sites/all/modules/fckeditor/fckeditor/editor/fckeditor.html 1 -
+/web-files/fckeditor/editor/fckeditor.html 1 -
+/admin/rte/RTE_popup_file_atch.asp 1 -
+/controls/fckeditor/editor/fckeditor.html 1 -
+/site/index.php 18 -
+/wp-admin/admin-ajax.php 19 -
+/BACKUP/BeUnique/lata/Desktop/FileZilla.xml 1 -
+/js/fckeditor/ 1 -
+/admin/EDITOR/RTE_popup_file_atch.asp 1 -
+/k/FileZilla.xml 1 -
+/js/FCKeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/admin/MembersAreaManager/components/Editor/assetmanager/assetmanager.asp 1 -
+/ViK_baza/arhiv/FileZilla.xml 1 -
+/typo/FileZilla.xml 1 -
+/gbe/modules/content/admin/fckeditor/editor/fckeditor.html 1 -
+/assets/js/jquery.selectbox.min.css 1 -
+/webyep-system/program/opt/fckeditor/editor/fckeditor.html 1 -
+/module/00023/59/FCKeditor/editor/fckeditor.html 1 -
+/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/applications/ClassifiedListingsManager/components/AssetManager/assetmanager.asp 1 -
+/checkout.html 1 -
+/cmw/FileZilla.xml 1 -
+/glossary/fckeditor/editor/fckeditor.html 1 -
+/admin/libexterne/fckeditor/editor/fckeditor.html 1 -
+/puglia2/innova/assetmanager/assetmanager.asp 1 -
+/ccmail/fckeditor/editor/fckeditor.html 1 -
+/componentes3.7/fckeditor/editor/fckeditor.html 1 -
+/shopping_cart.html 2 -
+/themes/mantaTheme1/newsmail/templates/javaScript/fckeditor/editor/fckeditor.html 1 -
+/robots.txt 167 -
+/pliki/adm/fckeditor/editor/fckeditor.html 1 -
+/includes/phpEasyAdmin/form/textarea/editor/fckeditor.html 1 -
+/intranet/fckeditor/editor/fckeditor.html 1 -
+/blog/wp-content/plugins/fckeditor-for-wordpress-plugin/fckeditor/editor/fckeditor.html 1 -
+/customcontent/USDA_ECM_OVERVIEW/cvx06_sco01/FCKeditor/editor/fckeditor.html 1 -
+/plugins/fckeditor-spip-2/fckeditor/editor/fckeditor.html 1 -
+/ACG-NWL/assetmanager/assetmanager.asp 1 -
+/js/3rdparty/fckeditor/editor/fckeditor.html 1 -
+/FCKeditor/editor/filemanager/browser/default/connectors/test.html 1 -
+/js/FCKeditor/editor/filemanager/connectors/test.html 1 -
+/drupal/sites/all/modules/fckeditor/fckeditor/editor/fckeditor.html 1 -
+/utilities/external/fckeditor/editor/fckeditor.html 1 -
+/dadamail/dada/extras/packages/fckeditor/editor/fckeditor.html 1 -
+/shop/assets/js/fckeditor/editor/fckeditor.html 1 -
+/FCKeditor/editor/filemanager/connectors/uploadtest.html 1 -
+/FileZilla/filezilla.xml 1 -
+/sites/efeefe.no-ip.org/modules_bak/fckeditor/fckeditor/editor/fckeditor.html 1 -
+/script/fckeditor/ 1 -
+/cf/scripts/ajax/FCKeditor/editor/fckeditor.html 1 -
+/crm/include/fckeditor/editor/fckeditor.html 1 -
+/joshiken/html/mambots/editors/fckeditor/editor/fckeditor.html 1 -
+/portfolio/aui/FCKeditor/editor/fckeditor.html 1 -
+/Worship/FileZilla.xml 1 -
+/UI/Tools/FCKeditor/editor/fckeditor.html 1 -
+/tgda/FileZilla.xml 1 -
+/FCKeditor/editor/filemanager/upload/test.html 1 -
+/a 1 -
+/portlets/sisRapid/dream/libs/V2.56/vcl/FCKeditor/editor/fckeditor.html 1 -
+/frame/lib/fckeditor/editor/fckeditor.html 1 -
+/MYIMPDATA/FileZilla.xml 1 -
+/~cwcheng/C_Lan/fckeditor/editor/fckeditor.html 1 -
+/blog/FCKeditor/editor/fckeditor.html 1 -
+/jeunes/fckeditor/editor/fckeditor.html 1 -
+/inc/fckeditor/editor/fckeditor.html 1 -
+/kmustkjc/plugins/editors/fckeditor/editor/fckeditor.html 1 -
+/wp-content/plugins/fckeditor_for_wordpress/fckeditor/editor/fckeditor.html 1 -
+/PortableFileZilla/FileZilla/FileZilla.xml 1 -
+/fckeditor/ 1 -
+/distancelearning/sites/all/modules/fckeditor/fckeditor/editor/fckeditor.htm 1 -
+/html/editor/wp-content/plugins/fckeditor_for_wordpress/fckeditor/editor/fckeditor.html 1 -
+/js/FCKeditor/editor/filemanager/connectors/uploadtest.html 1 -
+/kaiseki/FileZillaPortable/Data/settings/filezilla.xml 1 -
+/Admin/fckeditor/editor/filemanager/connectors/test.html 1 -
+/images/banner/FileZilla.xml 1 -
+/config/FileZilla.xml 1 -
+/assetmanagerOLD/assetmanager.asp 1 -
+/inc/FCKeditor/ 1 -
+/GestaoProService/includes/fckeditor/editor/fckeditor.html 1 -
+/~pi/opiti/pppblog/FCKeditor/editor/fckeditor.html 1 -
+/adminicpsb/script/fckeditor/editor/fckeditor.html 1 -
+/~visionpl/typo/FileZilla.xml 1 -
+/system/lib/ext/fckeditor/editor/fckeditor.html 1 -
+/web_97/ftp/FileZilla.xml 1 -
+/js/FCKeditor/editor/filemanager/upload/test.html 1 -
+/user_data/packages/miyabunnew/fckeditor/editor/fckeditor.html 1 -
+/Link/FileZilla.xml 1 -
+/bscw_resources/javascript/FCKeditor/editor/fckeditor.html 1 -
+/FileZilla.xml 1 -
+/include/FCKeditor/ 1 -
+/modules/editor/fckeditor/editor/fckeditor.html 1 -
+/c4sql8-solidarieta/html/images_sys/fckeditor.o/editor/fckeditor.html 1 -
+/product_page.html 2 -
+/template/js_lib/fckeditor/editor/fckeditor.html 1 -
+/app/resources/javascript/FCKeditor/2.3.1/editor/fckeditor.html 1 -
+/common/third_party/FCKeditor/editor/fckeditor.html 1 -
+/newsite/FCKeditor/editor/fckeditor.html 1 -
+/codemis_cms/js/fckeditor/editor/fckeditor.html 1 -
+/libs/fckeditor/editor/fckeditor.html 1 -
+/allister/downloads/filezilla/FileZilla.xml 1 -
+/addon/FCKeditor/editor/fckeditor.html 1 -
+/admin/fckeditor/ 1 -
+/dekra/FCKeditor/editor/fckeditor.html 1 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 99
+98.126.176.86 36 38 295077 20150611065700
+196.41.39.126 15 156 6548219 20150629083339
+41.188.150.169 14 108 6067374 20150624130029
+41.222.179.153 13 169 10206448 20150613174622
+197.250.50.134 12 104 5692696 20150624122712
+41.207.245.158 10 43 3534832 20150609154940
+41.220.141.5 10 104 6034926 20150615164753
+41.221.36.2 10 63 4766925 20150607093035
+197.211.101.168 9 86 4924318 20150630091916
+41.222.181.191 8 66 4775703 20150630193418
+109.97.199.142 7 100 5666332 20150622174449
+202.83.18.132 7 101 5982672 20150630154755
+197.250.130.126 7 41 3513790 20150613160200
+43.249.185.52 7 37 2448301 20150619102846
+114.43.251.43 7 40 3512997 20150605043437
+195.154.146.225 6 6 84270 20150628150620
+41.59.28.57 6 100 5963051 20150624145916
+105.234.152.29 6 6 97382 20150630200447
+216.137.7.202 6 58 3769300 20150616165606
+41.59.29.69 6 41 149324 20150612100952
+93.181.45.165 5 63 3708336 20150619134808
+41.59.35.201 5 39 2501741 20150626165027
+117.220.145.9 5 58 3580403 20150628164845
+41.59.34.72 5 99 5949006 20150603122307
+41.207.245.190 5 8 1072344 20150612084610
+117.242.21.134 0 1 12140 
+54.167.165.72 1 1 13897 20150605022148
+197.250.130.201 1 1 14045 20150613204654
+69.195.124.83 1 1 14045 20150621121517
+144.76.94.107 1 1 14045 20150624204152
+85.25.111.149 1 1 14045 20150618065448
+5.10.68.188 1 1 14045 20150617013454
+117.216.0.15 0 1 12140 
+193.111.136.162 1 1 13897 20150630212323
+196.22.142.47 1 1 14045 20150617194718
+187.17.98.13 1 1 14045 20150617131557
+41.59.28.153 4 4 95032 20150615151629
+123.125.71.19 1 1 14045 20150627212051
+117.192.121.200 0 1 24541 
+197.96.203.83 0 1 56684 
+66.249.93.179 0 2 100514 
+154.120.93.201 0 1 12140 
+41.222.181.189 3 31 1967214 20150617053138
+76.164.208.154 1 5 646839 20150619090343
+85.214.16.223 1 1 14045 20150628092411
+216.69.245.101 2 2 28090 20150602205816
+220.181.108.121 1 1 14045 20150614152346
+186.1.11.210 0 1 50786 
+190.51.119.154 0 1 56179 
+41.59.27.14 3 44 2274169 20150602133037
+82.145.217.20 3 44 828941 20150610125558
+176.126.252.12 1 1 13897 20150626154840
+220.181.108.180 1 1 14045 20150627213107
+36.248.99.87 1 1 57298 20150602110706
+76.164.208.156 1 10 646174 20150619090326
+87.114.84.139 0 1 12160 
+76.164.208.155 1 12 860147 20150619090345
+66.249.93.184 0 1 126319 
+213.39.97.51 1 1 13897 20150604202551
+182.64.184.179 3 53 3197532 20150611113439
+112.198.99.206 0 1 24541 
+154.121.251.40 0 2 100600 
+68.168.111.27 1 1 14045 20150615230428
+120.164.26.39 3 42 2463339 20150605085651
+123.125.71.87 1 1 14045 20150614151351
+61.135.190.219 4 41 644496 20150630115818
+197.205.124.88 0 1 50257 
+81.25.33.148 1 1 14045 20150602204949
+41.82.3.127 0 1 32347 
+66.249.93.175 0 1 50257 
+123.125.71.98 1 1 14045 20150611201032
+80.172.241.22 1 1 14045 20150617034629
+5.196.76.176 1 1 14045 20150628084648
+99.8.170.222 0 1 51998 
+112.134.40.30 4 54 3204195 20150603080248
+76.164.208.157 2 11 325984 20150619090456
+105.229.81.100 5 55 3739750 20150617163412
+220.181.108.156 1 1 14045 20150611201237
+54.204.206.163 1 1 13897 20150622205516
+197.187.71.63 4 53 2835635 20150607193120
+195.154.227.174 1 1 14045 20150609201933
+109.189.183.83 1 1 57298 20150609202354
+183.171.228.132 0 3 169296 
+5.196.77.240 1 1 14045 20150602022403
+220.181.108.144 1 1 14045 20150611002320
+162.209.102.100 1 1 13897 20150619095925
+198.154.235.53 1 1 14045 20150601141522
+123.125.71.16 1 1 14045 20150611001731
+61.135.190.102 3 33 696762 20150630110245
+217.16.186.20 1 1 14045 20150617030541
+167.114.19.129 1 1 14045 20150601132048
+85.248.226.28 1 1 14045 20150623070346
+223.206.26.106 0 1 56179 
+61.135.190.103 1 11 232254 20150615115157
+123.125.71.36 1 1 14045 20150611170830
+220.181.108.139 1 1 14045 20150611171142
+36.74.91.141 3 51 3090672 20150620104906
+61.135.190.224 0 3 284520 
+74.50.47.210 0 1 56179 
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 30
+20150601 2 4 128690 2
+20150602 8 50 2419994 5
+20150603 9 153 9153201 2
+20150604 1 1 13897 1
+20150605 11 83 5990233 3
+20150606 1 11 232254 1
+20150607 16 128 7848859 4
+20150608 1 1 14045 1
+20150609 12 46 3732494 3
+20150610 3 44 828941 1
+20150611 45 97 3576879 8
+20150612 11 49 1221668 2
+20150613 21 211 13734283 3
+20150614 2 2 28090 2
+20150615 16 120 6376257 5
+20150616 8 70 4015599 3
+20150617 13 91 5777189 7
+20150618 1 1 14045 1
+20150619 18 141 8750192 7
+20150620 3 51 3090672 1
+20150621 2 12 246299 2
+20150622 9 112 5912483 3
+20150623 1 4 101532 1
+20150624 43 418 23819574 6
+20150625 3 31 497895 1
+20150626 7 44 2616621 3
+20150627 9 84 4922411 3
+20150628 8 62 3674536 4
+20150629 4 25 291399 2
+20150630 25 206 11523775 7
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+5mn-15mn 6
+0s-30s 65
+15mn-30mn 4
+30s-2mn 13
+2mn-5mn 5
+30mn-1h 1
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 15
+/ 81 981226 56 35
+/assets/fonts/Bitter.ttf 35 807972 1 2
+/assets/fonts/Segoeui.ttf 35 17073672 1 8
+/site/contactus 24 152961 3 9
+/site/industrialProducts 22 606354 8 3
+/assets/fonts/Segoeui-Bold.ttf 19 9464356 1 3
+/index.php 19 266855 18 18
+/site/domesticProducts 16 396875 1 4
+/site/allProducts 14 744486 3 6
+/site/aboutus 12 75117 1 0
+/site/otherProducts 10 278694 1 5
+/site 9 84122 0 0
+/assets/fonts/Segoeui.eot 7 3622878 0 0
+/assets/fonts/Bitter.eot 6 147984 0 0
+/assets/fonts/Segoeui-Bold.eot 4 1993192 0 1
+END_SIDER

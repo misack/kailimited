@@ -1,0 +1,1397 @@
+AWSTATS DATA FILE 7.8 (build 20200416)
+# If you remove this file, all statistics for date 202110 will be lost/reset.
+# Last config file used to build this data file was /home/kailimit/tmp/awstats/awstats.kailimited.co.tz.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2013                
+POS_TIME 2692                
+POS_VISITOR 27217               
+POS_DAY 41199               
+POS_DOMAIN 3593                
+POS_LOGIN 4385                
+POS_ROBOT 4540                
+POS_WORMS 5646                
+POS_EMAILSENDER 5777                
+POS_EMAILRECEIVER 5920                
+POS_SESSION 42087               
+POS_SIDER 42291               
+POS_FILETYPES 6055                
+POS_DOWNLOADS 6337                
+POS_OS 6697                
+POS_BROWSER 7169                
+POS_SCREENSIZE 10525               
+POS_UNKNOWNREFERER 10599               
+POS_UNKNOWNREFERERBROWSER 11205               
+POS_ORIGIN 11618               
+POS_SEREFERRALS 11763               
+POS_PAGEREFS 12039               
+POS_SEARCHWORDS 13352               
+POS_KEYWORDS 13504               
+POS_MISC 2355                
+POS_ERRORS 13563               
+POS_CLUSTER 4241                
+POS_SIDER_404 13709               
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20211101002330 97 25767 5921268191633
+FirstTime 20211001024730
+LastTime 20211031234921
+LastUpdate 20211101214315 97 0 96 0 0
+TotalVisits 377                 
+TotalUnique 319                 
+MonthHostsKnown 0                   
+MonthHostsUnknown 370                 
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+JavaEnabled 0 0 0
+PDFSupport 0 0 0
+TotalMisc 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+RealPlayerSupport 0 0 0
+QuickTimeSupport 0 0 0
+AddToFavourites 0 13 0
+DirectorSupport 0 0 0
+FlashSupport 0 0 0
+JavascriptDisabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 21 152 9994615 66 129 2618851
+1 20 175 12599835 54 175 6826946
+2 26 76 4247891 130 289 1181490
+3 15 105 7040699 24 73 1493635
+4 34 36 372079 157 311 794741
+5 36 66 3402092 155 200 1561845
+6 73 73 1147270 85 140 2239962
+7 17 85 5079375 40 78 971213
+8 50 181 10293119 30 96 1303493
+9 46 289 16254915 45 126 5195736
+10 35 169 9165988 27 62 855201
+11 71 453 30954333 52 102 2262116
+12 70 613 44693811 45 144 5141993
+13 44 439 22692751 56 202 8438272
+14 28 189 10189180 41 72 898923
+15 53 526 43701640 54 89 1372792
+16 42 582 43729276 41 89 1029783
+17 18 248 18078799 27 56 1024614
+18 25 238 17565463 40 86 2645683
+19 36 143 9042918 41 85 702071
+20 32 175 11120622 64 115 2297642
+21 20 113 7364167 48 101 2248368
+22 20 71 3057077 50 177 7766146
+23 77 93 2890659 50 144 1291800
+END_TIME
+
+# Domain - Pages - Hits - Bandwidth
+# The 25 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 38
+us 300 834 32220105
+tz 240 2525 184983900
+cn 116 238 7514339
+gb 27 167 10742505
+nl 25 116 13415970
+se 22 22 92552
+za 22 364 26755077
+ru 17 54 2901293
+it 15 15 81830
+ng 14 80 4805627
+in 14 86 6203440
+id 10 126 10236102
+il 10 10 90532
+au 8 98 7017917
+lr 7 7 24609
+eu 6 6 86085
+ca 6 6 19382
+fi 5 72 5229399
+ro 5 5 71712
+gr 4 129 10261291
+ua 4 4 57339
+ma 4 70 4890927
+ch 3 3 10248
+sc 3 3 9810
+ke 3 74 5639863
+ir 2 2 8238
+de 1 1 4119
+ug 0 1 155943
+cy 1 1 14322
+dk 3 3 21201
+lk 3 72 5828572
+bh 0 1 61041
+ae 3 61 3742569
+cl 3 3 8056
+be 1 27 1345532
+hn 2 2 6850
+zw 0 1 50786
+ao 0 1 69491
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 25 first Hits must be first (order not required for others)
+BEGIN_ROBOT 25
+baidu 448 26187430 20211030133947 0
+bingbot/ 306 18269580 20211031133247 0
+Googlebot/ 263 1309400 20211031232345 0
+no_user_agent 188 784621 20211031000944 0
+Googlebot\-Image/ 119 1881940 20211031224922 0
+AhrefsBot/ 47 170802 20211031104138 0
+facebookexternalhit/ 40 3777591 20211030230432 0
+bot[\s_+:,\.\;\/\\-] 36 139569 20211031223845 0
+DotBot/ 35 1759810 20211029145727 0
+Go\-http\-client/ 30 33420 20211031234924 0
+Apache\-HttpClient/ 20 68300 20211027005546 0
+bingpreview 19 4795720 20211031061932 0
+SemrushBot/ 17 75700 20211031115926 0
+MJ12bot/ 15 79573 20211004045650 0
+BLEXBot/ 10 36767 20211022214229 0
+MegaIndex\.ru/ 8 36031 20211001215340 0
+crawl 8 36053 20211021153420 0
+DuckDuckGo\-Favicons\-Bot/ 6 13587 20211027014821 0
+Velen 4 13660 20211012090005 0
+Mail\.RU_Bot/ 4 15068 20211013204514 0
+YandexBot/ 3 10245 20211029060909 0
+Dalvik/ 3 10251 20211025113808 0
+curl 1 3415 20211015094827 0
+survey 1 14507 20211030200517 0
+YisouSpider 1 50257 20211015011655 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 11
+ttf 219 74236716 0 0
+html 306 1612787 0 0
+txt 10 3058 0 0
+xml 5 5225 0 0
+cgi 78 371088 0 0
+Unknown 258 2574706 0 0
+jpg 1145 124529159 0 0
+png 2242 134190194 0 0
+js 818 5719259 0 0
+css 166 1373033 0 0
+php 43 63349 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 5
+/.well-known/pki-validation/83505C03CB24779617FD8BB5DA220017.txt 3 0 231
+/.well-known/pki-validation/F7CF23D77081E3C5D5283732CD450E80.txt 3 0 231
+/license.txt 2 0 2468
+/.well-known/pki-validation/1B842AD69F91C1F737D3D8E28020462B.txt 1 0 64
+/.well-known/pki-validation/009D2913F99C8D831418E2C3DB22FF66.txt 1 0 64
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 26
+ios_iphone 672 66
+androidnougat 142 28
+macosx11 1 1
+macosx10 4 4
+linux 169 67
+macosx9 19 17
+androidmarshmallow 287 14
+macosx13 21 10
+androidlollipop 5 4
+androidjellybean 137 14
+linuxubuntu 9 9
+macosx12 1 1
+win7 374 123
+macosx15 137 16
+androidoreo 148 20
+win8 27 27
+macosx14 98 10
+Unknown 68 57
+android 327 30
+win10 1468 273
+winxp 11 3
+win8.1 9 9
+androidpie 224 14
+macosx 46 16
+android10 883 76
+win2000 3 0
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 154
+chrome83.0.4103.61 21 11
+opera11.50 5 0
+chrome49.0.2623.75 6 3
+opera11.00 9 2
+chrome80.0.3987.116 1 0
+firefox33.0 1 1
+chrome74.0.3729.61 1 1
+firefox87.0 2 0
+chrome88.0.4324.192 2 2
+chrome91.0.4472.114 8 8
+firefox28.0 3 3
+chrome38.0.1025.166 137 14
+opera11.11 7 0
+chrome88.0.4324.146 1 0
+firefox24.0 1 1
+chrome85.0.4183.83 1 0
+mozilla 1 1
+chrome94.0.4606.85 141 15
+opera60.0.2254.59405 1 0
+chrome68.0.3440.106 3 3
+chrome83.0.4103.116 1 1
+chrome84.0.4147.125 1 0
+safari14.1.2 351 35
+chrome92.0.4515.131 3 3
+firefox93.0 209 9
+firefox82.0 4 0
+firefox86.0 1 0
+chrome88.0.4240.193 5 5
+chrome54.0.3107.67 1 1
+chrome79.0.3945.74 8 0
+chrome49.0.2623.112 4 0
+chrome62.0.3202.94 6 6
+chrome63.0.3239.26 2 2
+chrome89.0.4389.128 4 0
+chrome35.0.1916.47 3 3
+chrome74.0.2822.104 1 1
+chrome85.0.4183.121 3 0
+chrome69.0.3497.100 1 1
+chrome90.0.4430.93 4 4
+chrome79.0.3945.79 22 4
+chrome94.0.4606.71 777 60
+msie9.0 23 17
+firefox72.0 1 0
+chrome77.0.3865.92 1 0
+firefox76.0 3 0
+safari11.0 1 1
+chrome59.0.3071.125 63 21
+chrome57 2 2
+chrome75.0.1414.72 1 1
+msie7.0 15 15
+chrome83.0.4103.97 64 62
+firefox65.0 2 2
+opera10.00 5 0
+chrome45.0.2454.101 1 1
+chrome95.0.4638.54 105 9
+safari 145 14
+firefox11.0 5 3
+opera53.0.2907.99 2 2
+chrome71.0.3578.98 3 3
+opera65.0.3353.60478 25 3
+chrome42.0.2750.99 1 1
+chrome88.0.4324.182 1 0
+android 2 0
+chrome91.0.4472.77 78 10
+chrome39.0.2171.95 1 1
+safari14.1.1 69 5
+chrome87.0.4280.141 45 4
+chrome81.0.4044.113 1 1
+chrome92.0.4515.159 113 12
+firefox59.0 2 2
+chrome66.0.3359.126 1 0
+chrome95.0.4638.69 37 4
+chrome74.0.3729.131 2 2
+chrome73.0.3683.90 4 4
+chrome94.0.4606.80 79 6
+chrome81.0.4044.129 1 0
+chrome75.0.3770.100 3 3
+chrome80.0.3987.99 339 29
+chrome86.0.4240.111 1 0
+chrome80.0.3987.132 10 7
+chrome88.0.4324.181 73 3
+chrome94.0.4606.61 335 33
+chrome56.0.2924.87 76 5
+chrome66.0.3359.181 1 1
+chrome55.0.2883.91 123 5
+chrome47.0.2526.106 1 1
+chrome84.0.4147.105 6 0
+firefox57.0 4 4
+chrome86.0.4240.185 49 8
+firefox75.0 2 0
+firefox83.0 3 0
+chrome88.0.4324.190 1 0
+chrome80.0.3987.87 9 0
+chrome68.0.3427.1 91 0
+chrome83.0.4093.3 2 2
+safari15.0 25 4
+firefox62.0 5 5
+firefox79.0 1 0
+chrome83.0.4086.0 1 1
+chrome79.0.3945.117 2 1
+safari14.1 137 7
+opera10.54 3 0
+firefox78.0 2 0
+iphone 38 4
+firefox74.0 2 1
+chrome80.0.3987.149 41 41
+chrome94.0.4606.81 404 55
+opera10.10 6 1
+chrome72.0.3597.0 1 1
+chrome36.0.1985.125 16 14
+chrome74.0.3729.169 3 3
+chrome90.0.4430.72 9 2
+chrome75.0.3765.0 20 4
+chrome87.0.4280.101 39 4
+msie11.0 16 16
+chrome34.0.1847.137 1 1
+chrome84.0.4147.135 1 0
+opera55.0.2254.56857 1 0
+chrome81.0.4044.122 1 0
+msie8.0 9 9
+chrome78.0.3904.62 2 0
+chrome87.0.4280.66 2 0
+chrome91.0.4472.106 11 11
+chrome83.0.4103.24 4 4
+chrome76.0.3809.71 36 4
+opera54.0.2952.54 2 2
+chrome68.0.3440.84 2 2
+firefox84.0 17 16
+chrome93.0.4577.62 67 3
+chrome80.0.3987.106 1 0
+opera52.0.2871.99 52 52
+chrome83.0.4103.44 1 1
+chrome89.0.4389.114 1 0
+chrome74.0.3729.157 1 1
+safari9.0 5 5
+chrome86.0.4240.198 1 1
+Unknown 65 54
+chrome83.0.4103.143 1 1
+chrome78.0.3904.108 21 11
+chrome77.0.3865.90 2 2
+chrome81.0.4044.138 152 14
+chrome93.0.4577.82 49 5
+chrome90.0.4430.210 75 3
+opera54.0.2952.51 2 2
+chrome67.0.3396.99 2 2
+opera69.0.3686.7 2 2
+chrome87.0.4280.88 1 1
+chrome83.0.4103.106 107 11
+chrome80.0.3987.163 1 0
+firefox85.0 1 0
+firefox73.0 4 0
+firefox80.0 2 1
+msie5.01 3 0
+chrome85.0.4164.0 15 15
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 11
+Mozilla/5.0_(compatible;_CensysInspect/1.1;__https://about.censys.io/) 20211021231434
+WordPress/5.8.1;_https://kailimited.co.tz/wordpress 20211030083052
+Cpanel-HTTP-Client/1.0 20211001084333
+python-requests/2.25.1 20211028183926
+python-requests/2.23.0 20211023043919
+ALittle_Client 20211018085028
+Mozilla/5.0_AppleWebKit/537.36_(KHTML,_like_Gecko)_Chrome/74.0.3729.131_Safari/537.36 20211004052619
+python-requests/2.26.0 20211024211147
+COMODO_DCV 20211002053807
+okhttp/3.12.1 20211021125514
+User-Agent\ 20211025042058
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 9
+python-requests/2.26.0 20211024211147
+ALittle_Client 20211018085028
+python-requests/2.23.0 20211023043919
+Cpanel-HTTP-Client/1.0 20211001084333
+python-requests/2.25.1 20211028183926
+WordPress/5.8.1;_https://kailimited.co.tz/wordpress 20211030083052
+User-Agent\ 20211025042058
+okhttp/3.12.1 20211021125514
+COMODO_DCV 20211002053807
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 407 571
+From1 17 17
+From2 51 76
+From3 43 77
+From4 391 4549
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 7
+www_bing_com 1 1
+google_com 0 4
+www_google_com 48 62
+www_google_fr 1 2
+www_google_co_tz 0 1
+www_google_com_au 0 3
+www_google_lk 1 3
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 25 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 25
+http://globalwits.globalsou.com 11 11
+https://l.instagram.com 4 4
+http://mail.kailimited.co.tz 3 31
+http://mail.kailimited.co.tz/assets/css/style.css 3 9
+https://musicdj.info 2 2
+http://mail.kailimited.co.tz/./misc/ajax.js 1 1
+http://mail.kailimited.co.tz/core/CHANGELOG.txt 1 1
+https://flexmp3.uno 1 1
+http://mail.kailimited.co.tz/site 1 1
+http://instagram.com 1 1
+http://mail.kailimited.co.tz/./misc/tableheader.js 1 1
+http://mail.kailimited.co.tz/./core/misc/drupal.js 1 1
+https://mp3pro.info 1 1
+http://mail.kailimited.co.tz/CHANGELOG.txt 1 1
+http://mail.kailimited.co.tz/./core/misc/ajax.js 1 1
+http://mail.kailimited.co.tz/./core/misc/tabledrag.js 1 1
+http://lab.onsec.ru 1 1
+http://mail.kailimited.co.tz/./core/themes/claro/js/tabledrag.js 1 1
+http://mail.kailimited.co.tz/core/misc/drupal.js 1 1
+http://mail.kailimited.co.tz/./misc/tabledrag.js 1 1
+http://mail.kailimited.co.tz/./core/modules/views_ui/js/ajax.js 1 1
+http://mail.kailimited.co.tz/./core/themes/stable/js/ajax.js 1 1
+http://mail.kailimited.co.tz/./core/misc/tableheader.js 1 1
+http://mail.kailimited.co.tz/./misc/drupal.js 1 1
+http://mail.kailimited.co.tz/./core/themes/claro/js/ajax.js 1 1
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 25 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 5
+404 1209 1531564
+206 78 880375
+302 128 29199
+403 5 142875
+301 33 2945
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 426
+/API/DW/Dwplugin/TemplateManage/login_site.htm 2 -
+/contactus.htm 1 -
+/siteserver/upgrade/default.aspx 2 -
+/Admin/Images/LoginImages/admin_text.gif 2 -
+/fckeditor.js 2 -
+/images/Default_bg_002.gif 2 -
+/Chitoge.php 1 -
+/plugins/anchor/anchor.js 2 -
+/amdin/editor/php/upload_json.php 2 -
+/help/en/h_authenticate.html 2 -
+/list.php 2 -
+/Content/kindeditor/asp.net/upload_json.ashx 2 -
+/eams/static/scripts/grade/course/input.js 2 -
+/fckeditor/editor/filemanager/connectors/php/upload.php 1 -
+/clientscript/vbulletin_ajax_htmlloader.js 2 -
+/themes/default/graphics/horde-power1.png 2 -
+/themes/graphics/horde-power1.png 2 -
+/Public/kindeditor/asp.net/upload_json.ashx 2 -
+/mtqoeditor/asp/upload_json.asp 1 -
+/administrator/ 1 -
+/wp-login.php 53 -
+/images/branding/logo.gif 2 -
+/doku.php 2 -
+/addons/theme/stv1/_static/ts2/layout.css 2 -
+/ckeditor/ckfinder/install.txt 2 -
+/Include/EcsServerApi.js 2 -
+/plug/publish 2 -
+/manage/kindeditor/jsp/upload_json.jsp 2 -
+/app/images/login/toplogo.gif 2 -
+/contact-us.aspx 1 -
+/wakhmanage/editor/asp.net/upload_json.ashx 1 -
+/help/ch_gb/images/help-title.gif 2 -
+/yrxwamdin/editor/jsp/upload_json.jsp 1 -
+//blog/wp-content/plugins/523453244/991176.php 1 -
+/fbddPublic/kindeditor/asp.net/upload_json.ashx 1 -
+/contact-us.jsp 1 -
+/images/default/post_bt.gif 2 -
+/kindeditor.js 2 -
+/aulemanage/kindeditor/jsp/upload_json.jsp 1 -
+/misc/print.css 1 -
+/manage/editor/asp/upload_json.asp 2 -
+/digg.php 2 -
+/admin/login.aspx 2 -
+/next/img/logo.gif 2 -
+/contact.aspx 1 -
+/contact_us 1 -
+/blog/wp-admin/install.php 1 -
+/contactus.php 1 -
+/jcms/index_jcms.jsp 2 -
+/Content/kindeditor/php/upload_json.php 2 -
+/Ntalker/lawfirm.aspx 2 -
+/uc_server/control/admin/db.php 2 -
+/misc/ajax.js 1 -
+/tpl/login/user/images/login_bg_1.jpg 2 -
+/itramanage/editor/php/upload_json.php 1 -
+/amdin/kindeditor/asp/upload_json.asp 2 -
+/contact_us.asp 1 -
+/Site/Pages/WebResources.ashx/PoweredByKodakImage 2 -
+//old/wp-content/plugins/523453244/991176.php 1 -
+/images/login/eyoumail.gif 2 -
+/kindeditor/asp.net/upload_json.ashx 2 -
+/includes/general.js 2 -
+/customdir/images/english_logo.jpg 2 -
+/ckfinder/install.txt 2 -
+/phpmyadmin/docs.css 2 -
+/install 2 -
+//blog/wp-includes/css/css.php 1 -
+/licence.txt 2 -
+/Prompt/images/P_Wrong.gif 2 -
+/console/auth/reg_newuser.jsp 2 -
+/templates/jsn_glass_pro/ext/hikashop/jsn_ext_hikashop.css 2 -
+/imagesschool/style1/flash2.jpg 2 -
+/tszpContent/kindeditor/asp.net/upload_json.ashx 1 -
+/hyocmanage/kindeditor/asp.net/upload_json.ashx 1 -
+/adminsoft/templates/images/login_bg_top.jpg 2 -
+/jcms/index.jsp 2 -
+/jgneamdin/kindeditor/php/upload_json.php 1 -
+/max-templates/classic/styles/app.css 2 -
+/wp-admin/css/ 5 binance.com
+/archiver 2 -
+/Scripts/jquery/maticsoft.jquery.min.js 2 -
+/slvueditor/asp.net/upload_json.ashx 1 -
+/plugin.php 2 -
+/was/help.jsp 2 -
+/rodukindeditor/php/upload_json.php 1 -
+/Images/login/biaoti.jpg 2 -
+/whir_system/module/security/login.aspx 2 -
+/zkrzkindeditor/jsp/upload_json.jsp 1 -
+/fckeditor/editor/js/fckeditorcode_ie.js 2 -
+/admin.php 4 -
+/m 2 -
+/contact-us.html 1 -
+/contact-us.htm 1 -
+/docs/ 2 -
+/Content/kindeditor/jsp/upload_json.jsp 2 -
+/login/Jeecms.do 2 -
+/Public/Admin/Images/login_main_bg.jpg 2 -
+/coremail/common/help/images/helplogo_zh.gif 2 -
+/admin/SouthidcEditor/ewebeditor.asp 2 -
+/core/misc/drupal.js 2 -
+/advfile/ad12.js 2 -
+/template/home.htm 2 -
+/awwuPublic/editor/jsp/upload_json.jsp 1 -
+/bciskindeditor/asp/upload_json.asp 1 -
+/Editor.js 2 -
+/app/images/login/logo.png 2 -
+/rss.aspx 2 -
+/fckeditor/fckeditor.js 2 -
+/wp-links-opml.php 1 -
+/wp-content 2 -
+/product_page.html 8 -
+/contacts.html 1 -
+/admin 3 -
+/API/DW/Dwplugin/ThirdPartyTags/SiteFactory.xml 2 -
+/editor/jsp/upload_json.jsp 2 -
+/wp-includes/css/buttons.css 1 -
+/kindeditor/asp/upload_json.asp 2 -
+/Content/editor/asp/upload_json.asp 2 -
+/Template/Default/Skin/user/images/login_back.jpg 2 -
+/images/logo_product-cml.png 2 -
+/Images/login/mainlogo.gif 2 -
+/dufxPublic/kindeditor/jsp/upload_json.jsp 1 -
+/contacts 1 -
+/siteserver/login.aspx 2 -
+/archiver/ 2 -
+/Wq_StranJF.js 2 -
+/docs/DOCUMENTATION.txt 2 -
+/Help 2 -
+/script/login.js 2 -
+/plus/sitemap.html 2 -
+/extman/default/images/logo.gif 2 -
+/wordpress/wp-content/plugins/easy-wp-smtp/ 1 -
+/Content/editor/jsp/upload_json.jsp 2 -
+/fckeditor/editor/dtd/fck_dtd_test.html 2 -
+/weblog/ 2 -
+/contacts.php 1 -
+//blog/991176.php 1 -
+/Images/login/lefttu.jpg 2 -
+//wp/991176.php 1 -
+/images/login/logo.gif 2 -
+/Site/SystemThemes/7917A0869761B5458281E407AE0090F5/Images/ISBanner58px.jpg 2 -
+/themes/README.txt 1 -
+/misc/drupal.js 2 -
+/admin/js/IdSUtil.js 2 -
+/forum/ 2 -
+/assets/js/jquery.caroufredsel-6.2.0-packed.js 1 -
+/administrator/language/en-GB/install.xml 1 -
+/ckeditor/ckeditor.js 2 -
+/contact.htm 1 -
+/contactus 1 -
+/examples/index.html 2 -
+//wp-content/plugins/wp-1ogin_bak.php 1 -
+/common/help/images/helplogo_zh.gif 2 -
+/Public/kindeditor/asp/upload_json.asp 2 -
+/deptWebsiteAction.do 2 -
+/rss.php 2 -
+/xzrkContent/editor/asp.net/upload_json.ashx 1 -
+/kindeditor/php/upload_json.php 2 -
+/img/pic/login/top-left.jpg 2 -
+/plugins/filemanager/filemanager/js 2 -
+/web/wp-admin/install.php 1 -
+/docs.css 2 -
+/console/js/CTRSRequestParam.js 2 -
+//backup/wp-content/plugins/523453244/991176.php 1 -
+/console/include/not_login.htm 2 -
+/app/Tpl/fanwe_1/js/DD_belatedPNG_0.0.8a-min.js 2 -
+/contact_us.php 1 -
+/data/admin/ver.txt 2 -
+/examples/readonly.html 2 -
+/.env 6 -
+/images/logo_88x31.gif 2 -
+/changelog.txt 2 -
+/sites/default/files/ 5 binance.com
+/app/home/skins/default/style.css 2 -
+/editor/js/fckeditorcode_ie.js 2 -
+/addons/theme/stv2/_static/ts2/layout.css 2 -
+/wp-class.php 2 -
+/robots.txt 340 -
+/dxfoamdin/editor/asp.net/upload_json.ashx 1 -
+/jvaskindeditor/asp.net/upload_json.ashx 1 -
+/Content/editor/php/upload_json.php 2 -
+/salwContent/kindeditor/asp/upload_json.asp 1 -
+/security.txt 1 -
+/ayjceditor/php/upload_json.php 1 -
+//991176.php 1 -
+/kindeditor/jsp/upload_json.jsp 2 -
+/manage/editor/jsp/upload_json.jsp 2 -
+/composer.json 3 -
+/history.txt 2 -
+/system/Login.aspx 2 -
+/phpmyadmin/themes/original/img/logo_right.png 2 -
+/static/images/logo/webserver_small.gif 2 -
+/admin/login.asp 2 -
+/inc/rsd.php 2 -
+/files/ 5 binance.com
+/images/logo-white.png 2 -
+/business/images/index-gg1.jpg 2 -
+/assets/images/content/slide11.png 1 -
+/Public/editor/jsp/upload_json.jsp 2 -
+/API/DW/Dwplugin/TemplateManage/save_template.htm 2 -
+/editor/fckeditor.js 2 -
+/ewzoContent/editor/php/upload_json.php 1 -
+/js/ajax_x.js 2 -
+/.git/config 1 -
+/Admin/Login.aspx 2 -
+/wp-cron.php 2 -
+/contact 1 -
+/feed/ 2 -
+/include/install_ocx.aspx 2 -
+/images/ 5 binance.com
+/app/js/source/wcmlib/WCMConstants.js 2 -
+/humans.txt 6 -
+/admin/editor/ 2 -
+/admin/SouthidcEditor/ButtonImage/standard/componentmenu.gif 2 -
+/whir_system/login.aspx 2 -
+/ks_inc/ajax.js 2 -
+/site/wp-admin/install.php 1 -
+/maintlogin.jsp 2 -
+/inc/playerKinds.xml 2 -
+/default/images/logo.gif 2 -
+/contactus.html 1 -
+/manage/kindeditor/asp/upload_json.asp 2 -
+/editor/asp.net/upload_json.ashx 2 -
+/tools/rss.aspx 2 -
+/wcm/ 2 -
+/base/login/login.php 2 -
+/forum.php 2 -
+/js/header-rollup-554.js 1 -
+/contact_us.html 1 -
+/contact_us.htm 1 -
+/plus/heightsearch.php 2 -
+/issmall/ 2 -
+/admin/login.php 2 -
+/blog/wp-includes/wlwmanifest.xml 5 -
+/ymail/images/index_r1_c4.jpg 2 -
+/images/login/icon-up.gif 2 -
+/shopping_cart.html 9 -
+/coremail/common/help/images/helplogo.gif 2 -
+/manage/kindeditor/asp.net/upload_json.ashx 2 -
+/apps/admin/_static/image/login_box_bg.png 2 -
+/contact.asp 1 -
+/include/dialog/config.php 2 -
+/ids/admin/login.jsp 2 -
+/fckeditor/fckconfig.js 2 -
+/gxdmamdin/kindeditor/asp.net/upload_json.ashx 1 -
+/amdin/editor/asp.net/upload_json.ashx 2 -
+/Error.aspx 2 -
+/administrator/manifests/files/joomla.xml 2 -
+/wscmmanage/kindeditor/php/upload_json.php 1 -
+/forums/list.page 2 -
+/User/Login.aspx 2 -
+/app/login.jsp 2 -
+/custom/SkinTemplate/skin/public/images/sys-logo-1caitong-180.jpg 2 -
+/ids/admin/userhome/forgetPwd.jsp 2 -
+/new/wp-admin/install.php 1 -
+/js/admin.js 3 -
+/bencandy.php 2 -
+/login.html 21 -
+/editor/asp/upload_json.asp 2 -
+/CuteSoft_Client/CuteEditor/ImageEditor/listfiles.aspx 2 -
+/phpmyadmin/ 2 -
+/UserCenter/css/admin/bgimg/admin_all_bg.png 2 -
+/manage/editor/asp.net/upload_json.ashx 2 -
+/hjnlPublic/kindeditor/php/upload_json.php 1 -
+/amdin/editor/asp/upload_json.asp 2 -
+/.well-known/security.txt 1 -
+/contactus.asp 1 -
+/contact.jsp 1 -
+/orhcPublic/kindeditor/asp/upload_json.asp 1 -
+/contactus.aspx 1 -
+//wp/wp-includes/css/css.php 1 -
+/admin/view/javascript/common.js 1 -
+/skin/frontend/default/modern/css/styles.css 2 -
+/common/common.js 2 -
+/contact-us.asp 1 -
+/wp-includes/wlwmanifest.xml 3 -
+/lxgxmanage/editor/jsp/upload_json.jsp 1 -
+/ywzuPublic/editor/asp/upload_json.asp 1 -
+/ads.txt 6 -
+/contacts.aspx 1 -
+/images/login_Name.jpg 2 -
+/License.txt 2 -
+/contact_us.jsp 1 -
+/web/wp-includes/wlwmanifest.xml 5 -
+//wp-admin/wp-1ogin_bak.php 1 -
+/help/user/index.html 2 -
+/common/help/images/helplogo.gif 2 -
+/test_404_page/ 2 -
+/contact-us 1 -
+/e/master/login.aspx 2 -
+/master/login.aspx 2 -
+/checkout.html 9 -
+/vmlzmanage/kindeditor/asp/upload_json.asp 1 -
+/extern.php 2 -
+/contact_us.aspx 1 -
+/webbuilder/script/locale/wb-lang-zh_CN.js 2 -
+/xafbmanage/editor/asp/upload_json.asp 1 -
+/Content/kindeditor/asp/upload_json.asp 2 -
+/ckeditor/ckfinder/ckfinder.html 2 -
+/zdumPublic/editor/asp.net/upload_json.ashx 1 -
+/acqdamdin/kindeditor/asp/upload_json.asp 1 -
+/media/com_hikashop/js/hikashop.js 2 -
+/cgi/index.cgi 2 -
+//wp/wp-content/plugins/523453244/991176.php 1 -
+/auth/login 2 -
+/FCK/fckeditor.js 2 -
+/default/css/em_css.css 2 -
+/CuteSoft_Client/CuteEditor/Images/log.gif 2 -
+/plugins/system/debug/debug.xml 1 -
+/Public/kindeditor/jsp/upload_json.jsp 2 -
+/admin/template/article_more/config.htm 2 -
+/system/skins/default/system.login.htm 2 -
+/asp.net/README.txt 2 -
+/themes/default/default.css 2 -
+/nobody/mobile.htm 2 -
+/Install/logo.gif 2 -
+/inc/Templates/rss.xslt 2 -
+/templates/index.html 1 -
+/was5/web/index.jsp 2 -
+/contact.php 1 -
+/ycportal/js/wbTextBox/showimg.jsp 2 -
+/console/js/CWCMDialogHead.js 2 -
+/manage/kindeditor/php/upload_json.php 2 -
+//wp-content/wp-1ogin_bak.php 1 -
+/Public/kindeditor/php/upload_json.php 2 -
+/CuteSoft_Client/CuteEditor/Style/IE.css 2 -
+//old/wp-includes/css/css.php 1 -
+/wp/ 4 -
+/manage/editor/php/upload_json.php 2 -
+/vlocContent/editor/asp/upload_json.asp 1 -
+/Content/editor/asp.net/upload_json.ashx 2 -
+/CHANGELOG.txt 2 -
+/member/space/company/info.txt 2 -
+/jddneditor/jsp/upload_json.jsp 1 -
+/editor/php/upload_json.php 2 -
+/amdin/editor/jsp/upload_json.jsp 2 -
+/was/main.html 2 -
+/xsrsContent/editor/jsp/upload_json.jsp 1 -
+/fckeditor/license.txt 2 -
+/images/login9/login_33.jpg 2 -
+/archive/archive.css 2 -
+/contact.html 1 -
+/web2/login_template/1.files/Logo1.jpg 2 -
+/language/index.html 2 -
+/assets/js/selectbox.js 1 -
+/FCK/editor/js/fckeditorcode_ie.js 2 -
+/index.cgi 2 -
+/Public/editor/asp/upload_json.asp 2 -
+/bbs/ 2 -
+//wp-content/plugins/523453244/991176.php 1 -
+/system/language/zh-cn.xml 2 -
+/blog/ 6 -
+/wp-includes 1 www.google.com
+/admin/SouthidcEditor/Dialog/dialog.js 2 -
+/images/editor/separator.gif 1 -
+/README.txt 2 -
+/logo/logo_jw.png 2 -
+/template/1/bluewise/_files/jspxcms.css 2 -
+/404.jpg 2 -
+/wp-includes/js/jquery/jquery.js 1 -
+/script/valid_formdata.js 2 -
+/back/scripts/jspxcms_choose.js 2 -
+/images/2_11.gif 2 -
+/Admin/Images/LoginImages/admin_top.gif 2 -
+/public/about.html 2 -
+/style/default/hdwiki.css 2 -
+/images/zh-CN/logo.ico 2 -
+/contacts.htm 1 -
+/contact-us.php 1 -
+/pub/skins/pmwiki/pmwiki.css 2 -
+/API/DW/Dwplugin/TemplateManage/manage_site.htm 2 -
+/system/Update.aspx 2 -
+/plus/download.php 2 -
+/admin/controller/extension/extension/ 5 binance.com
+/lang/en.js 2 -
+/examples/file-manager.html 2 -
+/rlstContent/kindeditor/php/upload_json.php 1 -
+/uploads/ 5 binance.com
+/public/js/ipb.js 2 -
+/kindeditor-min.js 2 -
+/plus/rssmap.html 2 -
+/Admin/Common/HelpLinks.xml 2 -
+/admin/admin_login.php 2 -
+/amdin/kindeditor/php/upload_json.php 2 -
+/ckfinder/ckfinder.html 2 -
+/admin/start/index.php 2 -
+/administrator/help/en-GB/toc.json 1 -
+/readme.html 2 -
+/qkmoamdin/editor/asp/upload_json.asp 1 -
+/fpxuamdin/editor/php/upload_json.php 1 -
+/helpnew/faq/faq_simple_zh_CN.jsp 2 -
+/contacts.jsp 1 -
+/CuteSoft_Client/CuteEditor/Help/default.htm 2 -
+//wp-includes/css/css.php 1 -
+/Public/editor/asp.net/upload_json.ashx 2 -
+/api/api_user.xml 2 -
+/admin/includes/general.js 1 -
+/amdin/kindeditor/asp.net/upload_json.ashx 2 -
+/js/buttons.js 2 -
+/admin/inc/xml.xslt 2 -
+/pub/guiedit/guiedit.js 2 -
+/contacts.asp 1 -
+/Search.html 2 -
+/static/hgicon.png 2 -
+/contactus.jsp 1 -
+//wp-includes/wp-1ogin_bak.php 1 -
+/feed.asp 2 -
+/amdin/kindeditor/jsp/upload_json.jsp 2 -
+/stylesheet.css 2 -
+/hpulContent/kindeditor/jsp/upload_json.jsp 1 -
+/datacenter/downloadApp/showDownload.do 2 -
+/vendor/phpunit/phpunit/build.xml 1 -
+/images/hwem.css 2 -
+/.well-known/ 5 binance.com
+/xprdamdin/kindeditor/jsp/upload_json.jsp 1 -
+/data/images/wap_logo.gif 2 -
+/new_gb/help/images/usage/3.3.gif 2 -
+/tpl/user/tpl1/css/skins/blue.css 2 -
+/admin/ 2 -
+/owa/auth/logon.aspx 1 -
+/include/dedeajax2.js 2 -
+//old/991176.php 1 -
+//wp-1ogin_bak.php 1 -
+/admin/index.php 3 -
+/dialog/dialog.js 2 -
+/API/DW/Dwplugin/SystemLabel/SiteConfig.htm 2 -
+END_SIDER_404
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 25 first Hits must be first (order not required for others)
+BEGIN_VISITOR 370
+67.225.129.56 39 47 1166 20211030083052
+14.120.109.225 32 32 956520 20211007062131
+185.15.220.209 17 106 13182122 20211004084555
+222.65.233.69 16 16 239130 20211019060958
+208.100.26.235 15 15 63017 20211013081827
+54.39.29.64 14 14 200814 20211031140135
+41.59.63.150 11 11 45309 20211013140210
+139.210.4.142 11 11 45309 20211013063603
+41.59.197.92 10 100 7041783 20211002102856
+2.56.59.43 10 10 90532 20211026204817
+104.248.157.130 10 10 90532 20211026190305
+41.59.55.115 9 62 3602485 20211002104350
+197.250.197.92 9 104 7818217 20211011201703
+115.213.84.120 9 9 253452 20211018062234
+113.80.227.68 8 8 239130 20211018060814
+5.133.192.192 8 8 36031 20211007102158
+69.164.220.103 8 8 36053 20211018113118
+93.158.90.83 8 8 36031 20211006052915
+202.67.110.86 8 98 7017917 20211031032353
+54.80.126.99 8 127 36065 20211003135232
+197.250.103.194 8 49 2411874 20211011092907
+168.253.119.220 7 7 24609 20211013001436
+102.36.145.1 7 121 9988623 20211004182309
+41.222.181.151 7 75 5670715 20211025114458
+197.250.230.151 7 70 5231187 20211014121147
+156.146.36.81 1 1 14470 20211026012437
+171.13.14.15 0 2 4723 
+54.189.20.182 1 1 3415 20211017235952
+162.142.125.196 1 1 3415 20211021231434
+54.213.94.26 1 1 3415 20211006232059
+138.199.56.239 2 2 28695 20211014230155
+208.100.26.248 1 1 4207 20211012114030
+156.146.36.72 2 2 6879 20211017040109
+196.249.103.178 4 105 8472165 20211025020808
+159.242.228.108 1 1 2276 20211021152657
+196.188.51.240 3 65 4722760 20211023135640
+42.236.10.93 0 9 707080 
+54.244.9.140 1 1 3415 20211024233736
+156.158.128.123 5 76 6079868 20211010165001
+34.213.36.73 2 2 6830 20211019230925
+104.168.149.102 1 1 4119 20211012180423
+34.221.223.199 1 1 3415 20211014234704
+34.133.111.72 2 2 6838 20211009234210
+206.189.235.210 2 2 6850 20211008023433
+111.162.146.241 1 1 3415 20211025235009
+27.115.124.70 0 1 1114 
+112.66.98.59 1 1 3418 20211021132924
+41.204.146.254 4 38 2393920 20211029125514
+88.150.240.248 5 39 2393920 20211029165509
+42.236.10.75 0 7 162025 
+66.249.93.26 2 7 553361 20211021121532
+23.88.105.166 1 1 3415 20211027152144
+66.249.93.201 1 4 111529 20211004191437
+94.198.41.136 4 4 12552 20211030125048
+208.100.26.243 3 3 10256 20211021003620
+197.250.224.26 6 79 6146905 20211030121846
+130.255.166.223 1 1 3415 20211016081035
+54.245.48.93 1 1 3415 20211016232937
+84.198.56.124 1 27 1345532 20211022182846
+185.232.21.123 2 2 28695 20211021221008
+197.153.137.174 4 70 4890927 20211031173952
+35.245.188.175 3 3 22878 20211013124920
+171.13.14.76 1 4 39680 20211027145226
+180.163.220.3 0 1 1114 
+185.220.100.247 1 1 14322 20211009234437
+152.89.246.67 3 3 10248 20211015043423
+66.249.83.21 0 4 128295 
+194.33.45.48 1 1 4119 20211012215814
+196.249.103.157 1 1 3415 20211008201710
+54.69.230.11 1 1 3415 20211001233334
+18.236.161.23 1 1 3415 20211007233921
+192.71.42.108 1 1 3415 20211008163952
+194.33.45.49 1 1 4119 20211013043703
+92.99.227.110 3 60 3681528 20211016151942
+66.249.83.217 1 20 908678 20211025015647
+102.221.44.148 2 2 6830 20211006191817
+212.102.33.183 4 4 12552 20211019201609
+41.59.84.127 4 44 2824734 20211017151535
+197.250.194.192 5 135 10762648 20211028174935
+197.210.84.77 2 17 1571007 20211015071459
+157.55.39.183 0 3 40445 
+218.56.69.8 1 1 3418 20211002061344
+121.5.226.36 1 1 4119 20211013152732
+34.212.83.87 1 1 3415 20211013233627
+18.217.62.80 2 2 6833 20211031170613
+34.223.214.63 1 1 4119 20211012233217
+37.120.133.168 3 3 43017 20211021024112
+161.97.154.167 1 1 3415 20211016155402
+156.146.63.144 1 1 3418 20211021234720
+125.123.143.238 2 2 14322 20211027060132
+172.94.109.46 4 4 11382 20211007030417
+197.250.229.253 5 76 6141398 20211030143916
+185.209.179.240 1 1 3419 20211015072523
+52.37.66.67 1 1 3415 20211023232635
+209.205.218.43 1 1 0 20211014102756
+66.249.83.215 2 18 1529908 20211014090605
+34.221.119.124 1 1 3415 20211011233430
+78.129.237.113 5 39 2393920 20211014164544
+138.199.63.98 2 2 28695 20211013205936
+85.17.88.170 2 2 8238 20211012094313
+84.247.48.10 2 2 28695 20211029230900
+171.13.14.75 2 9 1253847 20211027145235
+54.190.10.43 1 1 3415 20211003230214
+41.59.51.31 4 37 2393130 20211030105259
+80.87.202.244 0 3 311967 
+34.72.0.176 4 4 13664 20211013220131
+66.249.93.199 1 1 3415 20211031110223
+18.236.230.195 1 1 3415 20211024232825
+45.129.18.38 1 1 0 20211029185619
+35.188.63.26 1 1 0 20211021053921
+113.31.114.242 1 1 3415 20211017220400
+45.129.18.94 1 1 0 20211012011901
+85.203.44.174 1 1 3418 20211028141104
+34.107.68.50 2 2 6830 20211028183926
+66.249.93.234 3 17 639480 20211025020810
+41.75.221.183 5 69 5089744 20211014113538
+41.222.180.160 4 38 2393923 20211025133425
+180.163.220.68 0 4 113197 
+197.250.228.220 1 1 3418 20211031100308
+54.184.225.15 1 1 3415 20211008235156
+42.236.10.114 0 5 95569 
+212.102.33.180 2 2 6879 20211004121955
+37.113.11.121 1 1 14470 20211021140006
+41.59.193.194 5 38 2395408 20211008125823
+192.71.224.240 1 1 3415 20211028183918
+66.249.83.19 0 12 901640 
+197.210.227.102 2 14 1061555 20211014103403
+41.59.51.45 2 3 7950 20211023080755
+93.158.92.155 1 1 3415 20211003080719
+180.163.220.67 0 1 1114 
+39.101.140.2 2 2 3415 20211022004511
+41.188.131.86 4 37 2393130 20211016173733
+54.212.93.139 1 1 3415 20211011001049
+66.249.81.166 2 2 541868 20211025020811
+156.158.129.47 1 45 4093278 20211028121339
+18.236.103.232 1 1 3415 20211008235127
+34.221.30.177 1 1 3415 20211006000310
+195.181.168.178 2 2 6879 20211015210324
+54.218.75.88 1 1 3415 20211005000035
+54.202.226.26 1 1 3415 20211018231533
+66.249.93.28 5 10 1580294 20211021121533
+196.196.220.62 1 1 4119 20211013102010
+197.250.101.248 4 39 2395034 20211014090608
+66.249.83.67 0 5 305361 
+197.250.194.136 5 19 2293913 20211019211654
+197.250.100.225 5 48 3475132 20211017190140
+102.41.225.68 0 1 185744 
+39.173.116.3 1 1 3415 20211026141402
+110.191.213.71 2 2 5691 20211002130257
+223.78.155.75 1 1 3418 20211010045613
+54.213.243.64 2 2 6830 20211017235947
+34.219.61.186 1 1 3415 20211006000300
+41.59.51.150 2 88 7771211 20211011155222
+61.129.251.193 4 4 30504 20211013063547
+197.237.132.198 3 74 5639863 20211021125451
+104.237.255.141 0 1 180929 
+41.222.177.189 2 20 1625827 20211026211804
+54.188.213.253 1 1 3415 20211013234839
+35.162.177.8 1 1 4119 20211012233143
+54.245.179.210 1 1 3415 20211021231003
+197.210.54.134 1 12 838554 20211014103403
+197.250.228.194 1 1 3418 20211029123317
+34.132.108.121 2 2 6836 20211018225239
+197.210.79.57 1 1 3415 20211010064605
+8.208.96.152 2 2 15252 20211013063607
+180.163.220.5 0 15 840534 
+212.102.33.179 4 4 12552 20211021050926
+41.75.220.127 4 24 1205935 20211028102738
+196.103.175.226 3 71 5636842 20211006131957
+54.190.133.125 1 1 3415 20211013233732
+213.136.93.171 1 1 4119 20211013143133
+45.129.18.162 1 1 0 20211019184916
+41.220.141.134 1 1 4119 20211013124924
+34.219.122.14 1 1 3415 20211030232052
+66.249.83.196 3 7 601623 20211011092904
+41.210.147.88 0 1 155943 
+34.211.67.95 1 1 3415 20211028233657
+159.223.67.47 5 5 45266 20211027135419
+18.236.255.17 1 1 3415 20211025232356
+196.244.4.129 2 2 5691 20211009054834
+103.147.184.90 1 1 3415 20211008034630
+66.249.83.213 2 21 1549268 20211014090605
+41.222.177.229 6 77 5424016 20211027111110
+37.19.223.250 2 2 28695 20211014043157
+42.236.10.78 0 9 389114 
+93.158.90.70 1 1 3415 20211002064642
+41.75.222.218 3 67 4724667 20211012003548
+42.236.10.106 0 3 10976 
+64.246.161.42 1 1 3418 20211030153444
+49.37.43.250 1 1 14470 20211004123445
+27.115.124.45 0 5 128306 
+159.223.123.20 2 2 6850 20211027234350
+185.14.97.147 1 1 14322 20211009234423
+181.214.29.182 3 3 8056 20211021101638
+156.157.67.166 3 35 1893889 20211006191149
+41.222.179.231 4 25 1207049 20211022092845
+54.190.127.232 1 1 3415 20211013234915
+196.41.37.30 2 2 6830 20211030110718
+54.189.41.194 1 1 3415 20211014234635
+66.249.83.113 1 5 751889 20211025015647
+66.249.83.17 0 4 354307 
+196.249.102.174 1 1 4119 20211012161903
+54.191.135.224 1 1 3415 20211020231957
+152.70.252.5 3 31 1756712 20211009122716
+66.249.83.69 0 5 450143 
+66.249.93.27 2 6 58533 20211021121531
+23.228.109.147 3 3 36270 20211018085028
+104.254.92.219 4 4 12552 20211014061437
+171.13.14.20 1 1 24484 20211027145234
+23.227.140.189 1 1 3419 20211015074234
+41.59.51.204 4 37 2393130 20211015084011
+84.17.42.25 1 1 14322 20211031233759
+34.211.253.92 1 1 3415 20211007233902
+41.222.177.246 3 28 3093642 20211029050452
+197.221.255.146 0 1 50786 
+144.168.227.110 2 2 5691 20211028210824
+154.160.5.218 0 1 69491 
+196.249.100.100 4 25 1207049 20211024204110
+45.153.160.137 1 1 14322 20211009234424
+196.112.97.193 3 66 4797500 20211026154305
+197.250.97.30 0 1 108573 
+207.46.158.197 1 6 636418 20211009122714
+197.250.229.229 5 81 6546385 20211003155939
+64.246.165.150 1 1 3418 20211010205739
+175.157.243.114 3 72 5828572 20211028123429
+47.88.11.18 1 1 7626 20211013063604
+35.167.55.219 1 1 3415 20211031234921
+169.255.184.94 1 1 3415 20211022144414
+34.216.253.183 1 1 3415 20211016234419
+41.59.210.90 1 1 4119 20211013124919
+154.74.127.108 5 36 3534106 20211026194220
+87.202.72.212 4 129 10261291 20211011112354
+152.67.83.238 2 2 6833 20211004052619
+66.249.93.254 3 4 61807 20211025151723
+52.36.195.248 1 1 3415 20211020232025
+185.220.102.242 1 1 14322 20211009234440
+41.59.55.217 1 53 5022250 20211015162810
+41.59.51.182 5 38 2396548 20211005130217
+157.55.39.2 0 1 892 
+196.249.103.107 3 29 1802654 20211008204934
+34.219.11.213 1 1 3415 20211018231559
+34.210.101.3 1 1 3415 20211009233532
+171.13.14.17 0 3 105653 
+45.133.172.94 2 2 28695 20211022023614
+194.110.13.148 1 1 14322 20211022064253
+23.19.127.179 1 1 3415 20211025042051
+163.172.138.72 3 74 5819678 20211011121009
+41.222.57.233 5 69 5226543 20211008091320
+205.169.39.30 4 36 2392013 20211002213656
+34.222.30.142 1 1 3415 20211025232322
+197.250.199.79 5 46 3133947 20211015214137
+52.12.237.58 1 1 3415 20211028233708
+34.220.31.114 1 1 3415 20211027234031
+168.61.172.62 2 2 6833 20211023013908
+41.75.220.103 5 39 2397351 20211021121528
+81.69.191.124 1 1 3415 20211021125906
+45.129.18.139 1 1 0 20211016054103
+156.146.36.108 4 4 12552 20211014154527
+66.249.93.252 1 2 5233 20211013145056
+125.84.239.62 1 1 3415 20211006112229
+104.224.28.65 2 2 6846 20211021034136
+195.181.170.237 1 1 14322 20211020111617
+66.249.81.173 1 2 21206 20211025020810
+197.210.85.64 5 18 600028 20211015080809
+197.250.103.189 4 37 2393127 20211029131956
+27.115.124.38 0 4 229202 
+93.158.91.187 1 1 3415 20211021032107
+94.158.36.183 1 1 14322 20211004022640
+34.212.178.138 1 1 3415 20211015230948
+92.98.68.92 0 1 61041 
+116.9.31.217 1 1 0 20211020152239
+34.218.81.46 1 1 3415 20211006231922
+106.55.160.125 7 9 26281 20211017025806
+54.186.24.214 1 1 3415 20211023232656
+34.221.205.128 1 1 3415 20211030231951
+41.222.181.191 5 122 9319586 20211002165020
+156.158.128.166 0 1 50154 
+34.217.56.122 1 1 3415 20211026233353
+66.249.93.230 4 12 636880 20211025015645
+41.59.51.208 1 1 3418 20211006095405
+54.212.234.135 1 1 3415 20211026233410
+191.102.132.97 2 2 6850 20211025133307
+62.171.142.36 3 3 43410 20211031192806
+197.210.79.218 2 7 238050 20211015081513
+54.244.214.204 1 1 3415 20211005000314
+66.249.83.115 1 5 380019 20211025015642
+5.63.10.206 2 2 8238 20211012161319
+212.102.57.7 2 2 28695 20211020152011
+185.209.179.224 4 37 2393131 20211015071655
+208.100.26.237 1 1 3415 20211025120612
+138.199.59.174 2 2 28695 20211022181240
+197.210.227.233 1 11 493018 20211014103403
+157.55.39.126 0 1 1167 
+188.72.101.173 4 4 12541 20211027084853
+185.9.19.144 1 1 520 20211030083047
+68.183.23.112 2 2 6850 20211001085732
+5.62.23.12 4 4 12552 20211030121447
+208.100.26.244 3 3 6833 20211027233112
+209.120.227.2 1 1 7626 20211013124920
+66.249.83.198 2 9 544216 20211011092440
+41.59.51.175 1 2 4532 20211009110503
+42.236.10.117 0 3 3426 
+40.77.167.88 0 1 1220 
+130.61.28.109 0 4 59593 
+124.235.138.212 1 1 4119 20211012145518
+34.211.211.246 1 1 3415 20211027234405
+42.236.10.125 0 1 1114 
+185.209.178.54 2 2 5697 20211015072245
+54.188.141.42 1 1 3415 20211019230757
+36.32.3.76 1 1 3415 20211018192501
+205.169.39.252 5 33 1275898 20211014112739
+54.69.178.236 1 1 3415 20211019230807
+197.250.225.32 0 1 61192 
+84.17.48.203 2 2 6830 20211027221456
+197.186.25.179 5 49 3550791 20211014132914
+208.100.26.249 2 2 6830 20211018100258
+66.249.83.194 2 11 60098 20211011092904
+66.249.83.117 0 7 581084 
+212.104.236.30 0 1 191730 
+54.191.153.25 1 1 3415 20211031234648
+23.81.48.210 1 1 2359 20211025042058
+35.86.96.23 1 1 3415 20211021230812
+41.222.179.24 2 14 2470457 20211026231621
+157.46.117.119 4 137 10846608 20211018165601
+82.145.209.157 0 1 57715 
+197.250.198.31 1 1 3415 20211001070843
+45.130.83.181 5 77 6142538 20211025082546
+82.156.185.91 0 1 14506 
+42.236.10.84 0 6 134807 
+5.62.43.112 4 4 12552 20211028183209
+102.222.84.255 1 1 4119 20211013104129
+47.90.203.159 3 3 22878 20211013063601
+74.208.28.226 1 1 3415 20211024211147
+208.100.26.236 1 1 3419 20211027213022
+180.163.220.4 0 7 388386 
+197.250.225.95 1 1 4119 20211013114356
+66.249.83.71 0 4 190963 
+34.217.69.9 1 1 3415 20211015230923
+171.13.14.12 0 1 946 
+109.161.146.51 0 1 61041 
+102.128.79.29 0 1 50786 
+41.75.220.19 3 25 1633733 20211011224031
+171.8.173.3 1 1 0 20211008050948
+66.249.93.236 2 6 552570 20211025020812
+197.250.224.38 5 71 5228450 20211024165614
+35.85.57.121 1 1 3415 20211001233403
+198.199.97.10 1 1 3415 20211022085246
+41.222.181.68 1 19 938788 20211015084700
+109.191.198.125 1 1 3415 20211024195103
+63.141.240.26 1 1 2278 20211010175508
+192.99.18.122 2 2 6830 20211029060825
+119.29.90.49 7 9 26274 20211023043849
+197.187.126.144 4 37 2393375 20211025162426
+41.75.210.246 1 1 14470 20211025113806
+66.249.81.169 0 1 248 
+3.144.214.91 3 3 10245 20211021070519
+41.59.53.89 6 78 6073982 20211010190036
+82.181.252.140 5 72 5229399 20211017005654
+34.217.12.73 1 1 3415 20211003230149
+185.129.3.194 0 1 99303 
+54.188.134.188 1 1 3415 20211018000022
+27.115.124.6 0 19 986837 
+196.249.99.146 0 1 108573 
+208.72.21.141 1 1 2276 20211025042055
+54.244.41.173 1 1 3415 20211011233459
+121.5.145.96 0 2 15496 
+18.237.19.181 1 1 3415 20211011001018
+52.40.165.185 1 1 3415 20211009233758
+156.158.129.6 1 1 4119 20211012234022
+196.45.157.254 1 1 4119 20211013144455
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 31
+20211001 43 230 20372921 13
+20211002 21 221 14735775 8
+20211003 17 212 6607017 6
+20211004 23 141 10573211 11
+20211005 10 72 3745525 4
+20211006 32 133 7854555 13
+20211007 38 42 1037754 7
+20211008 21 173 11076679 10
+20211009 17 53 2476537 13
+20211010 15 160 12236962 6
+20211011 43 508 36981648 16
+20211012 18 82 4785928 14
+20211013 79 79 365846 31
+20211014 54 390 24870660 18
+20211015 35 246 16435396 15
+20211016 12 103 6244261 7
+20211017 27 180 11680074 8
+20211018 39 175 11727238 13
+20211019 31 46 2748417 9
+20211020 7 11 178224 6
+20211021 46 165 10383037 24
+20211022 22 70 2744263 11
+20211023 15 80 4767229 6
+20211024 14 101 6463629 7
+20211025 50 461 33210869 23
+20211026 39 163 12602725 15
+20211027 32 121 7149084 15
+20211028 25 288 21929169 12
+20211029 27 153 10385264 12
+20211030 29 246 16234651 11
+20211031 28 185 12074026 13
+END_DAY
+
+# Session range - Number of visits
+BEGIN_SESSION 6
+30s-2mn 19
+15mn-30mn 1
+5mn-15mn 11
+0s-30s 330
+30mn-1h 6
+2mn-5mn 10
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 25 first Pages must be first (order not required for others)
+BEGIN_SIDER 31
+/ 301 1606512 260 166
+/assets/fonts/Segoeui.ttf 84 43460256 4 27
+/cgi-sys/suspendedpage.cgi 78 371088 35 35
+/assets/fonts/Bitter.ttf 77 1885268 9 6
+/assets/fonts/Segoeui-Bold.ttf 58 28891192 3 23
+/site/sendInquiry 47 325360 6 33
+/site/contactus 46 131483 12 15
+/site/domesticProducts 39 422699 11 10
+/site/industrialProducts 34 372510 9 16
+/wordpress/wp-cron.php 30 0 13 13
+/site/allProducts 23 666740 4 6
+/site 17 131012 1 2
+/site/otherProducts 16 237192 3 9
+/site/aboutus 15 66624 1 1
+/index.php 12 62829 2 4
+/wordpress/wp-includes/wlwmanifest.xml 5 5225 0 0
+/wordpress/wp-json/wp/v2/users/ 5 6275 0 4
+/site/domesticproducts 3 47134 0 0
+/site/otherproducts 3 36178 0 2
+/site/allproducts 3 94506 0 0
+/site/industrialproducts 3 42692 0 0
+/.well-known/acme-challenge/66YTMO63JVCM2DI6J-3AM_GFOSGR3BBE 1 64 0 0
+/.well-known/acme-challenge/421DZ6UV6AE7A99NOP92M3S7IWNFI1SP 1 64 0 1
+/.well-known/acme-challenge/SDN9CX5AIOGTTY6WB0Z6QHYRB5HVI4KX 1 64 0 0
+/wordpress/wp-admin/install.php 1 520 1 1
+/.well-known/acme-challenge/UP2HS8Y1Z113OFMA6WWVDFPFZ3DRKZSX 1 64 1 0
+/.well-known/acme-challenge/NMSF9MLFDS2C9HXN19U6HAALY_5KI76M 1 64 0 0
+/.well-known/acme-challenge/KSOHNO8P8F6KYWD8SVPEJU9__4QM8KJJ 1 64 0 1
+/.well-known/acme-challenge/-XJUAXB1-7_QKFRVC0AOFGHE40Y2T85T 1 64 0 1
+/.well-known/acme-challenge/PVRECZ0CIEJ3RI3DDJ8QTGZH-BP6HA6C 1 64 1 0
+/.well-known/acme-challenge/3GRQ07AV0JK1M233FRN9B7O2PEV4Y7MD 1 64 1 0
+END_SIDER
