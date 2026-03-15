@@ -7,3 +7,11 @@ application/cache/*
 application/logs/*
 !application/logs/index.html
 !application/logs/.htaccess
+
+
+# Backups and temporary files
+backup_legacy/
+error_log
+phpinfo.php
+*.zip
+*.tar.gz

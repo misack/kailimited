@@ -1,8 +1,18 @@
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Backend extends CI_Controller {
+
+    public $kai_model;
+    public $session;
+    public $load;
+    public $input;
+    public $uri;
+    public $upload;
+    public $form_validation;
+
     function __construct(){
         parent::__construct();
+        $this->load->model('Kai_model', 'kai_model');
         $this->is_logged_in();
     }
     

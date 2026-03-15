@@ -1,9 +1,17 @@
 <?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 class Site extends CI_Controller {
+    
+    public $kai_model;
+    public $form_validation;
+    public $email;
+    public $session;
+    public $input;
+    public $load;
  
     function __construct(){
         parent::__construct();
+        $this->load->model('Kai_model', 'kai_model');
         $this->load->helper('phone_helper');
         $this->load->library('form_validation');
     }
